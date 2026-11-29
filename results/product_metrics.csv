@@ -34,3 +34,18 @@ Agentic TS,CCN,1.88,1,41,2.18,,966
 Agentic TS,TOKEN_COUNT,154.62,4,34031,859.02,,966
 Agentic TS,FUNCTION_NAME_LENGTH,11.36,1,37,3.73,,966
 Agentic TS,UNIQUE_TOKENS,,,,,15723,966
+Chat JS extracted functions,NLOC,7.73,1,324,12.71,,17937
+Chat JS extracted functions,CCN,1.86,1,57,2.17,,17937
+Chat JS extracted functions,TOKEN_COUNT,96.54,2,8568,219.83,,17937
+Chat JS extracted functions,FUNCTION_NAME_LENGTH,11.22,1,39,2.51,,17937
+Chat JS extracted functions,UNIQUE_TOKENS,,,,,26271,17937
+Chat TS extracted functions,NLOC,7.74,1,182,9.91,,5401
+Chat TS extracted functions,CCN,1.88,1,38,2.09,,5401
+Chat TS extracted functions,TOKEN_COUNT,91.51,3,2595,161.15,,5401
+Chat TS extracted functions,FUNCTION_NAME_LENGTH,11.29,1,40,2.67,,5401
+Chat TS extracted functions,UNIQUE_TOKENS,,,,,13415,5401
+CodeSearchNet extracted functions,NLOC,9.89,1,603,13.33,,19086
+CodeSearchNet extracted functions,CCN,2.98,1,492,5.11,,19086
+CodeSearchNet extracted functions,TOKEN_COUNT,125.25,3,14601,268.84,,19086
+CodeSearchNet extracted functions,FUNCTION_NAME_LENGTH,12.08,1,48,4.30,,19086
+CodeSearchNet extracted functions,UNIQUE_TOKENS,,,,,32438,19086
