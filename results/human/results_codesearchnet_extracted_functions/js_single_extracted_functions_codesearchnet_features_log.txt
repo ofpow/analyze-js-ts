@@ -1,0 +1,45 @@
+19086 snippets (javascript, single)
+tree-sitter parse errors: 260 (1.36%) - features are still extracted from the valid parts
+
+Snippets by highest ES version used:
+  none     14348 (75.2%)
+  ES2015    4385 (23.0%)
+  ES2017     144 (0.8%)
+  ES2018     155 (0.8%)
+  ES2019       3 (0.0%)
+  ES2020       7 (0.0%)
+  ES2021       3 (0.0%)
+  ES2022       3 (0.0%)
+  ES2023       1 (0.0%)
+  ES2025      37 (0.2%)
+
+Snippets by era:
+  ES2015-2016    4385 (23.0%)
+  ES2017-2019     302 (1.6%)
+  ES2020+          51 (0.3%)
+  pre-ES2015    14348 (75.2%)
+
+Content kind (non-'code' = probably not JS, mislabelled in the dataset):
+  code          19067 (99.9%)
+  shell_like       19 (0.1%)
+
+Most imported modules:
+  fs                        14
+  path                      8
+  progress                  3
+  aws-sdk                   3
+  ora                       3
+  clean-css                 3
+  vm                        2
+  text!LiveDevelopment      2
+  js-yaml                   2
+  child_process             1
+  vinyl                     1
+  through2                  1
+  gulp-git                  1
+  timers                    1
+  @octokit/rest             1
+
+Written: ./js_single_extracted_functions_codesearchnet_features_long.csv
+         ./js_single_extracted_functions_codesearchnet_snippets.csv
+         ./js_single_extracted_functions_codesearchnet_feature_catalog.csv

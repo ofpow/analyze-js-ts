@@ -1,0 +1,25 @@
+j
+excluded rules ['detect-object-injection']: 10828 raw findings removed
+merged same-location findings: 456 -> 355
+scanned: 19086 (100%)
+clean: 18621 (97.56%)
+defective: 339 (1.78%)
+errors: 126 (0.66%)
+issues: 355
+
+Final Unified CWE Set (without duplicates): 21
+
+Top 10 CWEs by occurrence (across all severities):
+ 1. CWE-185: 157
+ 2. CWE-1333: Inefficient Regular Expression Complexity: 72
+ 3. CWE-95: 46
+ 4. CWE-134: Use of Externally-Controlled Format String: 36
+ 5. CWE-327: 26
+ 6. CWE-338: 24
+ 7. CWE-208: 12
+ 8. CWE-915: Improperly Controlled Modification of Dynamically-Determined Object Attributes: 11
+ 9. CWE-943: 11
+10. CWE-209: 9
+WARNING 289
+ERROR 30
+INFO 36

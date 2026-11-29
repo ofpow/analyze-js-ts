@@ -1,4 +1,4 @@
-j
+js codesearchnet original
 scanned: 10000 (100%)
 clean: 7121 (71.21%)
 defective: 2874 (28.74%)

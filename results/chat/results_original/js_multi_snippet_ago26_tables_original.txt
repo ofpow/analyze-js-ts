@@ -1,4 +1,4 @@
-j
+js web ai original
 scanned: 8825 (100%)
 clean: 5201 (58.93%)
 defective: 1780 (20.17%)

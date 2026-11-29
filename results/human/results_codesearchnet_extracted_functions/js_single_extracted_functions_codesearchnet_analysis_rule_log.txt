@@ -1,0 +1,65 @@
+Semgrep files: 1 | scanned: 19086 | errors: 126 | findings (CWE, dedup): 4554
+
+[1] Error bias - features over-represented in snippets Semgrep could not analyze (q<0.05):
+               feature es_version  n_with_feature  error_rate_with  error_rate_without  odds_ratio    q_bh
+   http_request_client        api              45           0.0889             0.00641        16.7 0.00299
+template_interpolation     ES2015             804           0.0174             0.00613        2.96 0.00799
+      template_literal     ES2015             830           0.0169             0.00613        2.86 0.00799
+             let_const     ES2015            2613           0.0119             0.00577        2.09 0.00799
+    shorthand_property     ES2015             487           0.0205             0.00624        3.49  0.0086
+                 await     ES2017             132           0.0379             0.00638        6.69 0.00941
+
+[2] By highest ES version used:
+max_es_version  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+          none      14348             0.00558       14268        0.232             14.1           9
+        ES2015       4385             0.00935        4344        0.221             13.9          10
+        ES2017        144              0.0278         140        0.229             8.95          16
+        ES2018        155             0.00645         154        0.201             4.32          27
+        ES2019          3                   0           3        0.333             22.2          13
+        ES2020          7                   0           7        0.143             3.26          32
+        ES2021          3                   0           3        0.667             17.9          34
+        ES2022          3                   0           3            1             29.1          41
+        ES2023          1                   0           1            1             33.3          30
+        ES2025         37                   0          37        0.324              7.5          19
+
+[2b] By era:
+     es_era  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+ES2015-2016       4385             0.00935        4344        0.221             13.9          10
+ES2017-2019        302              0.0166         297        0.215             5.99          20
+    ES2020+         51                   0          51        0.373             8.83          21
+ pre-ES2015      14348             0.00558       14268        0.232             14.1           9
+
+[2c] By content kind (non-'code' snippets are likely not JS):
+content_kind  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+        code      19067             0.00661       18941         0.23             13.7          10
+  shell_like         19                   0          19            0                0           3
+
+[3] Strongest positive associations feature -> rule (q<0.05, OR>1):
+                                               target                feature es_version  n_both  odds_ratio  odds_ratio_adj_loc      q_bh
+                       node_insecure_random_generator            math_random        api      24    1.86e+06                 NaN  1.52e-77
+javascript-crypto-rule-node_insecure_random_generator            math_random        api      24    1.86e+06                 NaN  1.52e-77
+                            detect-non-literal-regexp regexp_constructor_dyn        api     101    1.53e+06                 NaN 2.53e-266
+                           detect-non-literal-require       commonjs_require     legacy      32    1.79e+04                 NaN  4.48e-74
+                                   node_timing_attack            set_methods     ES2025       2         139                 NaN   0.00367
+                             prototype-pollution-loop        rest_parameters     ES2015       2        79.5                 NaN   0.00853
+javascript-crypto-rule-node_insecure_random_generator      user_input_source        api       2        48.3                 NaN    0.0172
+                       node_insecure_random_generator      user_input_source        api       2        48.3                 NaN    0.0172
+                           detect-non-literal-require      path_join_resolve        api      11        36.3                  31  3.57e-11
+                             prototype-pollution-loop             json_parse        api       2        29.9                 NaN    0.0399
+                           detect-non-literal-require     child_process_exec        api       2        27.9                 NaN    0.0399
+                           detect-non-literal-require        fs_dynamic_path        api       9        24.8                20.7  4.77e-08
+                                            regex_dos          dom_html_sink        api       5        23.6                9.25   0.00015
+                            detect-non-literal-regexp         regex_flag_u_y     ES2015       3        18.8                 NaN    0.0135
+                                            regex_dos regexp_constructor_dyn        api       4        15.3                 NaN   0.00462
+                           detect-non-literal-require              let_const     ES2015      22        13.7                  13  5.02e-11
+                            detect-non-literal-regexp template_interpolation     ES2015      28         9.2                6.66  3.51e-14
+                            detect-non-literal-regexp       template_literal     ES2015      28        8.89                6.44  6.98e-14
+                            detect-non-literal-regexp     default_parameters     ES2015       4        7.49                 NaN    0.0387
+                            detect-non-literal-regexp      path_join_resolve        api       9         6.9                4.91  0.000463
+                           detect-non-literal-require template_interpolation     ES2015       7        6.81                5.32   0.00462
+       javascript-database-rule-node_nosqli_injection         arrow_function     ES2015       6        6.63                7.85    0.0292
+                           detect-non-literal-require       template_literal     ES2015       7        6.58                5.14   0.00525
+                            detect-non-literal-regexp        fs_dynamic_path        api       9        6.28                4.44  0.000857
+                                  unsafe-formatstring    function_expression     legacy      32        5.77                6.18  0.000582
+
+All tables written to feature_analysis/

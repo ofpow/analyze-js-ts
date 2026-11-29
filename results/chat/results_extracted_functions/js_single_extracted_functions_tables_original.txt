@@ -1,4 +1,4 @@
-j
+js web ai extracted functions
 scanned: 17937 (100%)
 clean: 15778 (87.96%)
 defective: 1814 (10.11%)
