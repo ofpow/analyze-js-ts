@@ -1,0 +1,62 @@
+/home/ofpow/analyze-js/scripts/results_20261130_2144/analyze_features_vs_semgrep.py:204: DtypeWarning: Columns (13: modules) have mixed types. Specify dtype option on import or set low_memory=False.
+  snippets = pd.read_csv(f"{args.features}_snippets.csv")
+Semgrep files: 1 | scanned: 9372 | errors: 311 | findings (CWE, dedup): 1433
+
+[1] Error bias - features over-represented in snippets Semgrep could not analyze (q<0.05):
+           feature es_version  n_with_feature  error_rate_with  error_rate_without  odds_ratio   q_bh
+nullish_coalescing     ES2020              49            0.122              0.0327        4.41 0.0165
+shorthand_property     ES2015             489           0.0532              0.0321        1.72 0.0455
+
+[2] By highest ES version used:
+max_es_version  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+          none       2011              0.0816        1847       0.0504             7.91           5
+        ES2015       5624              0.0204        5509        0.128             11.6           7
+        ES2016          2                   0           2          0.5             71.4           7
+        ES2017       1181              0.0144        1164        0.185             7.38          19
+        ES2018        188             0.00532         187        0.267             6.48          33
+        ES2019         24                   0          24       0.0417             1.13        23.5
+        ES2020        329              0.0334         318        0.305             5.89          40
+        ES2021         11               0.273           8          0.5               27          19
+        ES2023          2                   0           2          0.5             90.9         5.5
+
+[2b] By era:
+     es_era  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+ES2015-2016       5626              0.0204        5511        0.128             11.7           7
+ES2017-2019       1393              0.0129        1375        0.193             7.08          21
+    ES2020+        342              0.0409         328        0.311              6.1          37
+ pre-ES2015       2011              0.0816        1847       0.0504             7.91           5
+
+[2c] By content kind (non-'code' snippets are likely not JS):
+content_kind  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+        code       9369              0.0332        9058        0.129             9.16           8
+  shell_like          3                   0           3            0                0          10
+
+[3] Strongest positive associations feature -> rule (q<0.05, OR>1):
+                                               target                feature es_version  n_both  odds_ratio  odds_ratio_adj_loc     q_bh
+javascript-crypto-rule-node_insecure_random_generator            math_random        api     161    5.75e+06                 NaN        0
+                       node_insecure_random_generator            math_random        api     161    5.75e+06                 NaN        0
+                                node_nosqli_injection      user_input_source        api      33    2.48e+03                 NaN 7.95e-50
+       javascript-database-rule-node_nosqli_injection            object_rest     ES2018       9    2.13e+03            1.42e+03 1.13e-21
+                javascript-dos-rule-layer7_object_dos      user_input_source        api      20    1.44e+03                 NaN 1.31e-29
+                                direct-response-write      user_input_source        api      17    1.21e+03                 NaN 3.02e-25
+                       javascript-ssrf-rule-node_ssrf    http_request_client        api      25         922                 NaN 1.84e-30
+                                node_nosqli_injection                  await     ES2017      33         432                 NaN 1.25e-27
+                                node_nosqli_injection         async_function     ES2017      33         398                 NaN 1.17e-26
+                                  unsafe-formatstring template_interpolation     ES2015      40         389                 NaN 3.36e-29
+                                  unsafe-formatstring       template_literal     ES2015      40         369                 NaN 1.52e-28
+                                node_nosqli_injection                    jwt        api      13         289                 260 2.84e-23
+       javascript-database-rule-node_nosqli_injection            process_env        api       9         288                 167 3.38e-15
+                                          express_xss      user_input_source        api      10         236            4.01e+03 8.13e-14
+       javascript-database-rule-node_nosqli_injection                  await     ES2017      12         159                 NaN 5.16e-10
+       javascript-database-rule-node_nosqli_injection      user_input_source        api      10         142                 162 4.47e-13
+                                node_nosqli_injection            process_env        api      15        95.5                56.5 1.11e-20
+                             generic_error_disclosure                  await     ES2017      21        91.6                 116 2.66e-16
+                             generic_error_disclosure         async_function     ES2017      21        84.3                 102 1.11e-15
+                                node_nosqli_injection              let_const     ES2015      33        83.6                 NaN 3.53e-11
+                                node_nosqli_injection     shorthand_property     ES2015      27        83.3                65.1 3.08e-28
+                javascript-dos-rule-layer7_object_dos                  await     ES2017      19        82.9                75.2  1.1e-14
+                javascript-dos-rule-layer7_object_dos         async_function     ES2017      19        76.4                68.2 4.01e-14
+                           mongodb-insecure-transport                 for_of     ES2015       8          71                57.2 1.23e-09
+                                node_nosqli_injection          destructuring     ES2015      30        57.9                57.4 5.76e-22
+
+All tables written to feature_analysis/

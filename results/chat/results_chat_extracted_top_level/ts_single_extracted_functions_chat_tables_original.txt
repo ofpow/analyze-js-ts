@@ -1,0 +1,23 @@
+t
+scanned: 3015 (100%)
+clean: 1899 (62.99%)
+defective: 278 (9.22%)
+errors: 838 (27.79%)
+issues: 373
+
+Final Unified CWE Set (without duplicates): 16
+
+Top 10 CWEs by occurrence (across all severities):
+ 1. CWE-94: IMPROPER CONTROL OF GENERATION OF CODE ('CODE INJECTION'): 192
+ 2. CWE-327: 61
+ 3. CWE-338: 61
+ 4. CWE-134: Use of Externally-Controlled Format String: 16
+ 5. CWE-185: 14
+ 6. CWE-918: 5
+ 7. CWE-798: 5
+ 8. CWE-943: 5
+ 9. CWE-209: 4
+10. CWE-319: Cleartext Transmission of Sensitive Information: 2
+WARNING 340
+INFO 16
+ERROR 17

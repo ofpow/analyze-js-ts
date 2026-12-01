@@ -1,0 +1,33 @@
+9372 snippets (javascript, single)
+tree-sitter parse errors: 1028 (10.97%) - features are still extracted from the valid parts
+
+Snippets by highest ES version used:
+  none      2011 (21.5%)
+  ES2015    5624 (60.0%)
+  ES2016       2 (0.0%)
+  ES2017    1181 (12.6%)
+  ES2018     188 (2.0%)
+  ES2019      24 (0.3%)
+  ES2020     329 (3.5%)
+  ES2021      11 (0.1%)
+  ES2023       2 (0.0%)
+
+Snippets by era:
+  ES2015-2016    5626 (60.0%)
+  ES2017-2019    1393 (14.9%)
+  ES2020+         342 (3.6%)
+  pre-ES2015     2011 (21.5%)
+
+Content kind (non-'code' = probably not JS, mislabelled in the dataset):
+  code           9369 (100.0%)
+  shell_like        3 (0.0%)
+
+Most imported modules:
+  readline                  5
+  linear                    1
+  embedding                 1
+  svelte-preprocess         1
+
+Written: ./js_single_extracted_functions_chat_features_long.csv
+         ./js_single_extracted_functions_chat_snippets.csv
+         ./js_single_extracted_functions_chat_feature_catalog.csv

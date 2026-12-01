@@ -1,0 +1,62 @@
+/home/ofpow/analyze-js/scripts/results_20261130_2144/analyze_features_vs_semgrep.py:204: DtypeWarning: Columns (13: modules) have mixed types. Specify dtype option on import or set low_memory=False.
+  snippets = pd.read_csv(f"{args.features}_snippets.csv")
+Semgrep files: 1 | scanned: 9372 | errors: 311 | findings (CWE, dedup): 1433
+
+[1] Error bias - features over-represented in snippets Semgrep could not analyze (q<0.05):
+           feature es_version  n_with_feature  error_rate_with  error_rate_without  odds_ratio   q_bh
+nullish_coalescing     ES2020              49            0.122              0.0327        4.41 0.0165
+shorthand_property     ES2015             489           0.0532              0.0321        1.72 0.0455
+
+[2] By highest ES version used:
+max_es_version  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+          none       2011              0.0816        1847       0.0504             7.91           5
+        ES2015       5624              0.0204        5509        0.128             11.6           7
+        ES2016          2                   0           2          0.5             71.4           7
+        ES2017       1181              0.0144        1164        0.185             7.38          19
+        ES2018        188             0.00532         187        0.267             6.48          33
+        ES2019         24                   0          24       0.0417             1.13        23.5
+        ES2020        329              0.0334         318        0.305             5.89          40
+        ES2021         11               0.273           8          0.5               27          19
+        ES2023          2                   0           2          0.5             90.9         5.5
+
+[2b] By era:
+     es_era  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+ES2015-2016       5626              0.0204        5511        0.128             11.7           7
+ES2017-2019       1393              0.0129        1375        0.193             7.08          21
+    ES2020+        342              0.0409         328        0.311              6.1          37
+ pre-ES2015       2011              0.0816        1847       0.0504             7.91           5
+
+[2c] By content kind (non-'code' snippets are likely not JS):
+content_kind  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+        code       9369              0.0332        9058        0.129             9.16           8
+  shell_like          3                   0           3            0                0          10
+
+[3] Strongest positive associations feature -> cwe (q<0.05, OR>1):
+ target                feature es_version  n_both  odds_ratio  odds_ratio_adj_loc     q_bh
+CWE-327            math_random        api     161    5.75e+06                 NaN        0
+CWE-338            math_random        api     161    5.75e+06                 NaN        0
+CWE-606      user_input_source        api      20    1.44e+03                 NaN  8.7e-30
+CWE-918    http_request_client        api      25         922                 NaN 1.15e-30
+CWE-943      user_input_source        api      43         672                 678 9.65e-63
+CWE-943                  await     ES2017      45         593                 NaN 8.07e-38
+CWE-134 template_interpolation     ES2015      40         389                 NaN 2.36e-29
+CWE-134       template_literal     ES2015      40         369                 NaN  1.1e-28
+CWE-943            object_rest     ES2018       9         204                 113 2.43e-15
+CWE-943                    jwt        api      13         182                 168 2.99e-21
+CWE-798    secret_like_literal        api       7         169                 140 8.16e-12
+CWE-943            process_env        api      24         147                  87 2.07e-35
+CWE-943              let_const     ES2015      45         114                 NaN 2.92e-15
+CWE-943         async_function     ES2017      43         104                89.4 5.05e-32
+CWE-209                  await     ES2017      21        91.6                 116 2.78e-16
+CWE-209         async_function     ES2017      21        84.3                 102 1.16e-15
+CWE-606                  await     ES2017      19        82.9                75.2  1.1e-14
+CWE-606         async_function     ES2017      19        76.4                68.2 4.01e-14
+CWE-295                 for_of     ES2015       8          71                57.2 1.29e-09
+CWE-295     shorthand_property     ES2015       9        51.3                48.1 4.97e-09
+CWE-606              let_const     ES2015      20          51                 NaN 7.71e-07
+CWE-943          destructuring     ES2015      40        49.4                39.5 1.61e-28
+CWE-295                  await     ES2017      11        48.6                69.6 3.46e-08
+CWE-185              let_const     ES2015      18          46                 NaN 3.56e-06
+CWE-295         async_function     ES2017      11        44.8                60.4 6.42e-08
+
+All tables written to feature_analysis/

@@ -1,0 +1,28 @@
+3015 snippets (typescript, single)
+tree-sitter parse errors: 959 (31.81%) - features are still extracted from the valid parts
+
+Snippets by highest ES version used:
+  none       582 (19.3%)
+  ES2015    1396 (46.3%)
+  ES2016       1 (0.0%)
+  ES2017     541 (17.9%)
+  ES2018     124 (4.1%)
+  ES2019     105 (3.5%)
+  ES2020     258 (8.6%)
+  ES2021       6 (0.2%)
+  ES2024       2 (0.1%)
+
+Snippets by era:
+  ES2015-2016    1397 (46.3%)
+  ES2017-2019     770 (25.5%)
+  ES2020+         266 (8.8%)
+  pre-ES2015      582 (19.3%)
+
+Content kind (non-'code' = probably not JS, mislabelled in the dataset):
+  code           3015 (100.0%)
+
+Most imported modules:
+
+Written: ./ts_single_extracted_functions_chat_features_long.csv
+         ./ts_single_extracted_functions_chat_snippets.csv
+         ./ts_single_extracted_functions_chat_feature_catalog.csv

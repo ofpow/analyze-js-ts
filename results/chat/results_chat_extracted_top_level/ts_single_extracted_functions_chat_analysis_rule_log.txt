@@ -1,0 +1,58 @@
+Semgrep files: 1 | scanned: 3015 | errors: 838 | findings (CWE, dedup): 372
+
+[1] Error bias - features over-represented in snippets Semgrep could not analyze (q<0.05):
+          feature es_version  n_with_feature  error_rate_with  error_rate_without  odds_ratio     q_bh
+await_in_fragment     ES2017             114                1                0.25         688 1.54e-65
+
+[2] By highest ES version used:
+max_es_version  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+          none        582               0.637         211       0.0616             15.4           5
+        ES2015       1396               0.212        1100        0.139             16.6           8
+        ES2016          1                   0           1            1             34.5          29
+        ES2017        541               0.216         424       0.0778             3.22          16
+        ES2018        124               0.105         111        0.198             8.27        15.5
+        ES2019        105               0.019         103      0.00971            0.619          12
+        ES2020        258                0.14         222        0.234             8.76        17.5
+        ES2021          6               0.167           5          0.6               22          16
+        ES2024          2                   1           0          NaN              NaN          60
+
+[2b] By era:
+     es_era  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+ES2015-2016       1397               0.212        1101         0.14             16.7           8
+ES2017-2019        770               0.171         638       0.0878             3.85          15
+    ES2020+        266               0.147         227        0.242             9.18          18
+ pre-ES2015        582               0.637         211       0.0616             15.4           5
+
+[2c] By content kind (non-'code' snippets are likely not JS):
+content_kind  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+        code       3015               0.278        2177        0.128             9.69           9
+
+[3] Strongest positive associations feature -> rule (q<0.05, OR>1):
+                                               target                feature es_version  n_both  odds_ratio  odds_ratio_adj_loc      q_bh
+javascript-crypto-rule-node_insecure_random_generator            math_random        api      61    5.21e+05                 NaN 3.98e-118
+                       node_insecure_random_generator            math_random        api      61    5.21e+05                 NaN 3.98e-118
+       javascript-database-rule-node_nosqli_injection    function_expression     legacy       3         263                 NaN  3.38e-05
+                                  unsafe-formatstring template_interpolation     ES2015      16         167                 NaN  1.91e-11
+                                  unsafe-formatstring       template_literal     ES2015      16         156                 NaN  3.85e-11
+       javascript-database-rule-node_nosqli_injection             ts_as_cast         ts       5         111                 NaN  9.72e-05
+                       javascript-ssrf-rule-node_ssrf    http_request_client        api       5        78.7                 NaN  0.000359
+       javascript-database-rule-node_nosqli_injection                    jwt        api       2        71.5                 NaN   0.00798
+                       javascript-ssrf-rule-node_ssrf                  await     ES2017       5        36.3                 NaN   0.00575
+       javascript-database-rule-node_nosqli_injection                  await     ES2017       5        36.3                 NaN   0.00575
+                       javascript-ssrf-rule-node_ssrf         async_function     ES2017       5        32.3                 NaN   0.00798
+       javascript-database-rule-node_nosqli_injection         async_function     ES2017       5        32.3                 NaN   0.00798
+                       javascript-ssrf-rule-node_ssrf          object_spread     ES2018       3        23.8                 NaN    0.0105
+                       javascript-ssrf-rule-node_ssrf            ts_generics         ts       4          20                 NaN   0.00907
+                       javascript-ssrf-rule-node_ssrf      optional_chaining     ES2020       3          16                 NaN    0.0253
+javascript-crypto-rule-node_insecure_random_generator        fs_dynamic_path        api       5        15.2                10.7  0.000958
+                       node_insecure_random_generator        fs_dynamic_path        api       5        15.2                10.7  0.000958
+                       javascript-ssrf-rule-node_ssrf template_interpolation     ES2015       4        14.6                 NaN    0.0209
+javascript-crypto-rule-node_insecure_random_generator     default_parameters     ES2015      13        14.3                  12  1.54e-08
+                       node_insecure_random_generator     default_parameters     ES2015      13        14.3                  12  1.54e-08
+                       javascript-ssrf-rule-node_ssrf       template_literal     ES2015       4        13.7                 NaN     0.025
+                              detect-object-injection      computed_property     ES2015      16        11.9                13.2  1.54e-08
+                              detect-object-injection            ts_non_null         ts      19           9                5.65  1.43e-08
+                              detect-object-injection                 for_of     ES2015      28        8.12                4.93  1.89e-11
+                              detect-object-injection         map_set_symbol     ES2015       8        7.91                4.76  0.000998
+
+All tables written to feature_analysis/
