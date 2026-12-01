@@ -71,21 +71,34 @@ def analyze_code(code: str, language: str):
 lang_count = {}
 
 def print_stats(metrics_by_field, tokens_by_field):
-    for field, metrics in metrics_by_field.items():
-        print(f"\nStats for {field}:")
-        for key in ["nloc", "ccn", "token_count", "function_name_length", "halstead_n1", "halstead_n2", "halstead_vocab", "halstead_length", "halstead_volume", "halstead_difficulty", "halstead_effort"]:
-            values = [m[key] for m in metrics]
-            print(f"  {key.upper():20} | Avg: {statistics.mean(values):8.2f} | Min: {min(values):3} | Max: {max(values):12.2f} | Std: {statistics.stdev(values):8.2f}" if len(values) > 1 else f"  {key.upper():20} | Only one value: {values[0]}")
-        print(f"  {'UNIQUE_TOKENS':20} | Total: {len(tokens_by_field[field])}")
-        print(f"  {'NSAMPLES':20} | Total: {lang_count[field]}")
+    writer = csv.writer(sys.stdout)
 
-    all_metrics = [m for metrics in metrics_by_field.values() for m in metrics]
-    all_tokens = set().union(*tokens_by_field.values())
-    print(f"\nAggregated Stats across ALL models:")
-    for key in ["nloc", "ccn", "token_count", "function_name_length"]:
-        values = [m[key] for m in all_metrics]
-        print(f"  {key.upper():20} | Avg: {statistics.mean(values):6.2f} | Min: {min(values):3} | Max: {max(values):3} | Std: {statistics.stdev(values):6.2f}")
-    print(f"  {'UNIQUE_TOKENS':20} | Total: {len(all_tokens)}")
+    writer.writerow(["language", "metric", "avg", "min", "max", "std", "total"])
+
+    for field, metrics in metrics_by_field.items():
+        keys = [
+            "nloc", "ccn", "token_count", "function_name_length",
+            "halstead_n1", "halstead_n2", "halstead_vocab",
+            "halstead_length", "halstead_volume",
+            "halstead_difficulty", "halstead_effort"
+        ]
+
+        for key in keys:
+            values = [m[key] for m in metrics]
+
+            writer.writerow([
+                field,
+                key.upper(),
+                round(statistics.mean(values), 2),
+                round(min(values), 2),
+                round(max(values), 2),
+                round(statistics.stdev(values), 2) if len(values) > 1 else 0,
+                ""
+            ])
+
+        writer.writerow([field, "UNIQUE_TOKENS", "", "", "", "", len(tokens_by_field[field])])
+
+        writer.writerow([field, "NSAMPLES", "", "", "", "", lang_count[field]])
 
 def main():
     metrics_by_field = defaultdict(list)
