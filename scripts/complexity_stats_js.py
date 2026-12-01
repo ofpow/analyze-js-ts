@@ -2,9 +2,11 @@ import csv
 import tiktoken
 import lizard
 import statistics
+from pprint import pprint
 from collections import defaultdict
 from tqdm import tqdm
 import sys
+import math
 
 max_int = sys.maxsize
 while True:
@@ -16,9 +18,16 @@ while True:
 
 ENC = tiktoken.encoding_for_model("gpt-4")
 
-def analyze_code(code: str):
+extensions = lizard.get_extensions(['halstead'])
+analyzer = lizard.FileAnalyzer(extensions)
+def analyze_code(code: str, language: str):
     lines = code.splitlines()
-    analysis = lizard.analyze_file.analyze_source_code("temp.js", code)
+    if language == 'javascript':
+        extension = 'js'
+    elif language == 'typescript':
+        extension = 'ts'
+
+    analysis = analyzer.analyze_source_code(f"temp.{extension}", code)
     function_metrics = []
     token_set = set()
 
@@ -27,11 +36,33 @@ def analyze_code(code: str):
             snippet = "\n".join(lines[func.start_line - 1 : func.end_line])
             tokens = ENC.encode(snippet)
             token_set.update(tokens)
+
+            n1 = len(func._halstead_operators)
+            n2 = len(func._halstead_operands)
+            N1 = sum(func._halstead_operators.values())
+            N2 = sum(func._halstead_operands.values())
+
+            vocab = n1 + n2
+            length = N1 + N2
+
+            volume = length * math.log2(vocab)
+            difficulty = (n1 / 2) * (N2 / n2) if n2 > 0 else 0
+            effort = volume * difficulty
+
             function_metrics.append({
                 "nloc": func.nloc,
                 "ccn": func.cyclomatic_complexity,
                 "token_count": len(tokens),
                 "function_name_length": len(func.name),
+                "halstead_n1": n1,
+                "halstead_n2": n2,
+                "halstead_N1": N1,
+                "halstead_N2": N2,
+                "halstead_vocab": vocab,
+                "halstead_length": length,
+                "halstead_volume": volume,
+                "halstead_difficulty": difficulty,
+                "halstead_effort": effort
             })
         except Exception as e:
             print(f"Skipping a function due to error: {e}")
@@ -42,9 +73,9 @@ lang_count = {}
 def print_stats(metrics_by_field, tokens_by_field):
     for field, metrics in metrics_by_field.items():
         print(f"\nStats for {field}:")
-        for key in ["nloc", "ccn", "token_count", "function_name_length"]:
+        for key in ["nloc", "ccn", "token_count", "function_name_length", "halstead_n1", "halstead_n2", "halstead_vocab", "halstead_length", "halstead_volume", "halstead_difficulty", "halstead_effort"]:
             values = [m[key] for m in metrics]
-            print(f"  {key.upper():20} | Avg: {statistics.mean(values):6.2f} | Min: {min(values):3} | Max: {max(values):3} | Std: {statistics.stdev(values):6.2f}" if len(values) > 1 else f"  {key.upper():20} | Only one value: {values[0]}")
+            print(f"  {key.upper():20} | Avg: {statistics.mean(values):8.2f} | Min: {min(values):3} | Max: {max(values):12.2f} | Std: {statistics.stdev(values):8.2f}" if len(values) > 1 else f"  {key.upper():20} | Only one value: {values[0]}")
         print(f"  {'UNIQUE_TOKENS':20} | Total: {len(tokens_by_field[field])}")
         print(f"  {'NSAMPLES':20} | Total: {lang_count[field]}")
 
@@ -66,7 +97,7 @@ def main():
         for snippet in tqdm(snippets):
             if snippet['linguaggio'].casefold() == 'javascript' or snippet['linguaggio'].casefold() == 'typescript':
                 lang_count[snippet['linguaggio']] = lang_count.get(snippet['linguaggio'], 0) + 1
-                metrics, tokens = analyze_code(snippet['codice_risposta'])
+                metrics, tokens = analyze_code(snippet['codice_risposta'], snippet['linguaggio'].casefold())
                 metrics_by_field[snippet['linguaggio']].extend(metrics)
                 tokens_by_field[snippet['linguaggio']].update(tokens)
 
