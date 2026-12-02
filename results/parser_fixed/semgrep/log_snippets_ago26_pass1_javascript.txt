@@ -1,0 +1,2070 @@
+running 2222 rules from 17 configs
+Rules:
+<SKIPPED DATA (too many entries; use --max-log-list-entries)>
+               
+               
+┌─────────────┐
+│ Scan Status │
+└─────────────┘
+  Scanning 4669 files with 2222 Code rules:
+                                                                                                                        
+  Language      Rules   Files          Origin      Rules                                                                
+ ─────────────────────────────        ───────────────────                                                               
+  js              378    4669          Community    2221                                                                
+  <multilang>      68    4669          Custom          1                                                                
+                                                                                                                        
+SCA findings adjustment: No SCA rules to adjust
+
+========================================
+Files skipped:
+========================================
+
+  Always skipped by Semgrep:
+
+   • <none>
+
+  Skipped by .gitignore:
+  (Disabled with --no-git-ignore)
+
+   • <none>
+
+  Skipped by .semgrepignore:
+  - https://semgrep.dev/docs/ignoring-files-folders-code/#understand-semgrep-defaults
+
+   • <none>
+
+  Skipped by --include patterns:
+
+   • <none>
+
+  Skipped by --exclude patterns:
+
+   • <none>
+
+  Files that couldn't be accessed:
+
+   • <none>
+
+  Skipped by limiting to files smaller than 1000000 bytes:
+  (Adjust with the --max-target-bytes flag)
+
+   • <none>
+
+  Partially analyzed due to parsing or internal Semgrep errors
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1016.js (~28.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1017.js (~13.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1020.js (~20.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1021.js (~9.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1023.js (~0.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 118-118 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1067.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1080.js (~6.2% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_116.js (~9.1% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_127.js (~4.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 70-72 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_129.js (~40.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 15-16 due to exception "PartialParsing" raised during analysis
+     • lines 18-20 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1378.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1396.js (~14.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 18-20 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1544.js (~14.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1547.js (~11.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1548.js (~16.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_155.js (~0.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 65-65 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1551.js (~22.2% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1552.js (~28.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 6-7 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1554.js (~22.2% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1556.js (~13.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_163.js (~2.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1721.js (~50.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_174.js (~3.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1767.js (~100.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-6 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1793.js (~8.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1853.js (~99.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1937.js (~8.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1949.js (~50.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-32 due to exception "PartialParsing" raised during analysis
+     • lines 32-32 due to exception "PartialParsing" raised during analysis
+     • lines 33-33 due to exception "PartialParsing" raised during analysis
+     • lines 37-37 due to exception "PartialParsing" raised during analysis
+     • lines 38-38 due to exception "PartialParsing" raised during analysis
+     • lines 39-39 due to exception "PartialParsing" raised during analysis
+     • lines 47-47 due to exception "PartialParsing" raised during analysis
+     • lines 49-49 due to exception "PartialParsing" raised during analysis
+     • lines 53-53 due to exception "PartialParsing" raised during analysis
+     • lines 84-86 due to exception "PartialParsing" raised during analysis
+     • lines 88-90 due to exception "PartialParsing" raised during analysis
+     • lines 93-93 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_1988.js (~73.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2021.js (~99.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 1-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 8-9 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 17-19 due to exception "PartialParsing" raised during analysis
+     • lines 20-20 due to exception "PartialParsing" raised during analysis
+     • lines 20-20 due to exception "PartialParsing" raised during analysis
+     • lines 20-20 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+     • lines 22-22 due to exception "PartialParsing" raised during analysis
+     • lines 22-22 due to exception "PartialParsing" raised during analysis
+     • lines 22-22 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 24-24 due to exception "PartialParsing" raised during analysis
+     • lines 25-25 due to exception "PartialParsing" raised during analysis
+     • lines 25-25 due to exception "PartialParsing" raised during analysis
+     • lines 25-25 due to exception "PartialParsing" raised during analysis
+     • lines 26-26 due to exception "PartialParsing" raised during analysis
+     • lines 26-26 due to exception "PartialParsing" raised during analysis
+     • lines 27-27 due to exception "PartialParsing" raised during analysis
+     • lines 27-27 due to exception "PartialParsing" raised during analysis
+     • lines 27-27 due to exception "PartialParsing" raised during analysis
+     • lines 27-27 due to exception "PartialParsing" raised during analysis
+     • lines 28-28 due to exception "PartialParsing" raised during analysis
+     • lines 28-28 due to exception "PartialParsing" raised during analysis
+     • lines 28-28 due to exception "PartialParsing" raised during analysis
+     • lines 28-28 due to exception "PartialParsing" raised during analysis
+     • lines 29-29 due to exception "PartialParsing" raised during analysis
+     • lines 29-29 due to exception "PartialParsing" raised during analysis
+     • lines 29-29 due to exception "PartialParsing" raised during analysis
+     • lines 29-29 due to exception "PartialParsing" raised during analysis
+     • lines 30-32 due to exception "PartialParsing" raised during analysis
+     • lines 33-33 due to exception "PartialParsing" raised during analysis
+     • lines 33-33 due to exception "PartialParsing" raised during analysis
+     • lines 33-33 due to exception "PartialParsing" raised during analysis
+     • lines 33-33 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 35-35 due to exception "PartialParsing" raised during analysis
+     • lines 35-35 due to exception "PartialParsing" raised during analysis
+     • lines 35-35 due to exception "PartialParsing" raised during analysis
+     • lines 35-35 due to exception "PartialParsing" raised during analysis
+     • lines 35-35 due to exception "PartialParsing" raised during analysis
+     • lines 36-36 due to exception "PartialParsing" raised during analysis
+     • lines 36-36 due to exception "PartialParsing" raised during analysis
+     • lines 36-36 due to exception "PartialParsing" raised during analysis
+     • lines 36-36 due to exception "PartialParsing" raised during analysis
+     • lines 37-37 due to exception "PartialParsing" raised during analysis
+     • lines 38-38 due to exception "PartialParsing" raised during analysis
+     • lines 38-38 due to exception "PartialParsing" raised during analysis
+     • lines 40-40 due to exception "PartialParsing" raised during analysis
+     • lines 40-40 due to exception "PartialParsing" raised during analysis
+     • lines 41-41 due to exception "PartialParsing" raised during analysis
+     • lines 41-41 due to exception "PartialParsing" raised during analysis
+     • lines 41-41 due to exception "PartialParsing" raised during analysis
+     • lines 41-41 due to exception "PartialParsing" raised during analysis
+     • lines 41-41 due to exception "PartialParsing" raised during analysis
+     • lines 41-41 due to exception "PartialParsing" raised during analysis
+     • lines 41-41 due to exception "PartialParsing" raised during analysis
+     • lines 42-42 due to exception "PartialParsing" raised during analysis
+     • lines 42-42 due to exception "PartialParsing" raised during analysis
+     • lines 43-45 due to exception "PartialParsing" raised during analysis
+     • lines 45-45 due to exception "PartialParsing" raised during analysis
+     • lines 45-45 due to exception "PartialParsing" raised during analysis
+     • lines 45-45 due to exception "PartialParsing" raised during analysis
+     • lines 46-46 due to exception "PartialParsing" raised during analysis
+     • lines 47-47 due to exception "PartialParsing" raised during analysis
+     • lines 47-47 due to exception "PartialParsing" raised during analysis
+     • lines 47-47 due to exception "PartialParsing" raised during analysis
+     • lines 47-47 due to exception "PartialParsing" raised during analysis
+     • lines 48-48 due to exception "PartialParsing" raised during analysis
+     • lines 49-51 due to exception "PartialParsing" raised during analysis
+     • lines 51-51 due to exception "PartialParsing" raised during analysis
+     • lines 52-52 due to exception "PartialParsing" raised during analysis
+     • lines 52-52 due to exception "PartialParsing" raised during analysis
+     • lines 53-53 due to exception "PartialParsing" raised during analysis
+     • lines 56-56 due to exception "PartialParsing" raised during analysis
+     • lines 56-56 due to exception "PartialParsing" raised during analysis
+     • lines 57-57 due to exception "PartialParsing" raised during analysis
+     • lines 58-58 due to exception "PartialParsing" raised during analysis
+     • lines 58-58 due to exception "PartialParsing" raised during analysis
+     • lines 58-58 due to exception "PartialParsing" raised during analysis
+     • lines 59-59 due to exception "PartialParsing" raised during analysis
+     • lines 59-59 due to exception "PartialParsing" raised during analysis
+     • lines 60-60 due to exception "PartialParsing" raised during analysis
+     • lines 61-61 due to exception "PartialParsing" raised during analysis
+     • lines 61-61 due to exception "PartialParsing" raised during analysis
+     • lines 62-62 due to exception "PartialParsing" raised during analysis
+     • lines 64-64 due to exception "PartialParsing" raised during analysis
+     • lines 65-65 due to exception "PartialParsing" raised during analysis
+     • lines 65-65 due to exception "PartialParsing" raised during analysis
+     • lines 65-65 due to exception "PartialParsing" raised during analysis
+     • lines 65-65 due to exception "PartialParsing" raised during analysis
+     • lines 65-65 due to exception "PartialParsing" raised during analysis
+     • lines 65-65 due to exception "PartialParsing" raised during analysis
+     • lines 67-67 due to exception "PartialParsing" raised during analysis
+     • lines 67-69 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2022.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2054.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2125.js (~100.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-16 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2128.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2141.js (~7.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 83-83 due to exception "PartialParsing" raised during analysis
+     • lines 83-84 due to exception "PartialParsing" raised during analysis
+     • lines 98-100 due to exception "PartialParsing" raised during analysis
+     • lines 101-104 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2142.js (~0.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 115-115 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2143.js (~0.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 132-132 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2144.js (~3.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 114-115 due to exception "PartialParsing" raised during analysis
+     • lines 127-127 due to exception "PartialParsing" raised during analysis
+     • lines 134-134 due to exception "PartialParsing" raised during analysis
+     • lines 145-145 due to exception "PartialParsing" raised during analysis
+     • lines 174-174 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2146.js (~9.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 187-199 due to exception "PartialParsing" raised during analysis
+     • lines 199-199 due to exception "PartialParsing" raised during analysis
+     • lines 204-204 due to exception "PartialParsing" raised during analysis
+     • lines 209-214 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2159.js (~1.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 76-76 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2170.js (~4.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 3-5 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2172.js (~0.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 120-120 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2174.js (~8.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-2 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2177.js (~9.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2179.js (~0.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 52-52 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2209.js (~1.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 32-32 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2222.js (~6.2% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 67-67 due to exception "PartialParsing" raised during analysis
+     • lines 68-68 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+     • lines 70-70 due to exception "PartialParsing" raised during analysis
+     • lines 71-71 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2230.js (~6.1% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-6 due to exception "PartialParsing" raised during analysis
+     • lines 52-52 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2235.js (~11.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 7-9 due to exception "PartialParsing" raised during analysis
+     • lines 9-11 due to exception "PartialParsing" raised during analysis
+     • lines 11-13 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 44-44 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2240.js (~26.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 6-9 due to exception "PartialParsing" raised during analysis
+     • lines 9-10 due to exception "PartialParsing" raised during analysis
+     • lines 10-11 due to exception "PartialParsing" raised during analysis
+     • lines 12-15 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 19-22 due to exception "PartialParsing" raised during analysis
+     • lines 22-23 due to exception "PartialParsing" raised during analysis
+     • lines 23-24 due to exception "PartialParsing" raised during analysis
+     • lines 25-30 due to exception "PartialParsing" raised during analysis
+     • lines 51-51 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2247.js (~9.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-9 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2249.js (~9.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-9 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2253.js (~7.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 108-116 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2256.js (~12.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 112-112 due to exception "PartialParsing" raised during analysis
+     • lines 112-112 due to exception "PartialParsing" raised during analysis
+     • lines 113-114 due to exception "PartialParsing" raised during analysis
+     • lines 118-118 due to exception "PartialParsing" raised during analysis
+     • lines 119-119 due to exception "PartialParsing" raised during analysis
+     • lines 119-119 due to exception "PartialParsing" raised during analysis
+     • lines 120-121 due to exception "PartialParsing" raised during analysis
+     • lines 125-125 due to exception "PartialParsing" raised during analysis
+     • lines 125-132 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2257.js (~13.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 143-143 due to exception "PartialParsing" raised during analysis
+     • lines 168-169 due to exception "PartialParsing" raised during analysis
+     • lines 169-170 due to exception "PartialParsing" raised during analysis
+     • lines 170-171 due to exception "PartialParsing" raised during analysis
+     • lines 171-172 due to exception "PartialParsing" raised during analysis
+     • lines 172-173 due to exception "PartialParsing" raised during analysis
+     • lines 173-174 due to exception "PartialParsing" raised during analysis
+     • lines 174-175 due to exception "PartialParsing" raised during analysis
+     • lines 175-176 due to exception "PartialParsing" raised during analysis
+     • lines 176-177 due to exception "PartialParsing" raised during analysis
+     • lines 177-178 due to exception "PartialParsing" raised during analysis
+     • lines 178-179 due to exception "PartialParsing" raised during analysis
+     • lines 182-184 due to exception "PartialParsing" raised during analysis
+     • lines 184-184 due to exception "PartialParsing" raised during analysis
+     • lines 188-188 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2260.js (~8.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 10-11 due to exception "PartialParsing" raised during analysis
+     • lines 11-12 due to exception "PartialParsing" raised during analysis
+     • lines 12-13 due to exception "PartialParsing" raised during analysis
+     • lines 14-17 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2262.js (~2.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 78-78 due to exception "PartialParsing" raised during analysis
+     • lines 79-79 due to exception "PartialParsing" raised during analysis
+     • lines 80-80 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2263.js (~1.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 138-138 due to exception "PartialParsing" raised during analysis
+     • lines 139-139 due to exception "PartialParsing" raised during analysis
+     • lines 140-140 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2267.js (~2.2% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-3 due to exception "PartialParsing" raised during analysis
+     • lines 124-124 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2269.js (~9.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 208-229 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2276.js (~3.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2279.js (~7.1% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2282.js (~3.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2283.js (~12.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2284.js (~100.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-6 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2374.js (~80.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_244.js (~1.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 67-67 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_246.js (~100.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2500.js (~2.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2532.js (~7.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 126-126 due to exception "PartialParsing" raised during analysis
+     • lines 126-126 due to exception "PartialParsing" raised during analysis
+     • lines 129-129 due to exception "PartialParsing" raised during analysis
+     • lines 130-130 due to exception "PartialParsing" raised during analysis
+     • lines 133-133 due to exception "PartialParsing" raised during analysis
+     • lines 134-135 due to exception "PartialParsing" raised during analysis
+     • lines 135-136 due to exception "PartialParsing" raised during analysis
+     • lines 157-157 due to exception "PartialParsing" raised during analysis
+     • lines 158-158 due to exception "PartialParsing" raised during analysis
+     • lines 161-161 due to exception "PartialParsing" raised during analysis
+     • lines 161-161 due to exception "PartialParsing" raised during analysis
+     • lines 164-164 due to exception "PartialParsing" raised during analysis
+     • lines 165-165 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2538.js (~1.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 59-59 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2546.js (~28.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2640.js (~99.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 2-4 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 25-25 due to exception "PartialParsing" raised during analysis
+     • lines 25-26 due to exception "PartialParsing" raised during analysis
+     • lines 27-27 due to exception "PartialParsing" raised during analysis
+     • lines 27-27 due to exception "PartialParsing" raised during analysis
+     • lines 28-28 due to exception "PartialParsing" raised during analysis
+     • lines 28-28 due to exception "PartialParsing" raised during analysis
+     • lines 29-29 due to exception "PartialParsing" raised during analysis
+     • lines 29-29 due to exception "PartialParsing" raised during analysis
+     • lines 29-29 due to exception "PartialParsing" raised during analysis
+     • lines 29-29 due to exception "PartialParsing" raised during analysis
+     • lines 30-30 due to exception "PartialParsing" raised during analysis
+     • lines 30-30 due to exception "PartialParsing" raised during analysis
+     • lines 30-30 due to exception "PartialParsing" raised during analysis
+     • lines 30-30 due to exception "PartialParsing" raised during analysis
+     • lines 31-31 due to exception "PartialParsing" raised during analysis
+     • lines 32-32 due to exception "PartialParsing" raised during analysis
+     • lines 32-32 due to exception "PartialParsing" raised during analysis
+     • lines 33-33 due to exception "PartialParsing" raised during analysis
+     • lines 33-33 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 35-35 due to exception "PartialParsing" raised during analysis
+     • lines 35-35 due to exception "PartialParsing" raised during analysis
+     • lines 36-36 due to exception "PartialParsing" raised during analysis
+     • lines 36-36 due to exception "PartialParsing" raised during analysis
+     • lines 36-36 due to exception "PartialParsing" raised during analysis
+     • lines 36-36 due to exception "PartialParsing" raised during analysis
+     • lines 40-40 due to exception "PartialParsing" raised during analysis
+     • lines 42-42 due to exception "PartialParsing" raised during analysis
+     • lines 42-42 due to exception "PartialParsing" raised during analysis
+     • lines 44-44 due to exception "PartialParsing" raised during analysis
+     • lines 45-45 due to exception "PartialParsing" raised during analysis
+     • lines 45-45 due to exception "PartialParsing" raised during analysis
+     • lines 45-45 due to exception "PartialParsing" raised during analysis
+     • lines 45-46 due to exception "PartialParsing" raised during analysis
+     • lines 46-46 due to exception "PartialParsing" raised during analysis
+     • lines 46-46 due to exception "PartialParsing" raised during analysis
+     • lines 46-46 due to exception "PartialParsing" raised during analysis
+     • lines 46-46 due to exception "PartialParsing" raised during analysis
+     • lines 47-47 due to exception "PartialParsing" raised during analysis
+     • lines 47-47 due to exception "PartialParsing" raised during analysis
+     • lines 47-47 due to exception "PartialParsing" raised during analysis
+     • lines 47-47 due to exception "PartialParsing" raised during analysis
+     • lines 48-48 due to exception "PartialParsing" raised during analysis
+     • lines 48-48 due to exception "PartialParsing" raised during analysis
+     • lines 48-48 due to exception "PartialParsing" raised during analysis
+     • lines 49-49 due to exception "PartialParsing" raised during analysis
+     • lines 49-49 due to exception "PartialParsing" raised during analysis
+     • lines 49-49 due to exception "PartialParsing" raised during analysis
+     • lines 50-50 due to exception "PartialParsing" raised during analysis
+     • lines 50-50 due to exception "PartialParsing" raised during analysis
+     • lines 50-50 due to exception "PartialParsing" raised during analysis
+     • lines 50-50 due to exception "PartialParsing" raised during analysis
+     • lines 54-54 due to exception "PartialParsing" raised during analysis
+     • lines 56-56 due to exception "PartialParsing" raised during analysis
+     • lines 56-56 due to exception "PartialParsing" raised during analysis
+     • lines 56-56 due to exception "PartialParsing" raised during analysis
+     • lines 59-59 due to exception "PartialParsing" raised during analysis
+     • lines 59-59 due to exception "PartialParsing" raised during analysis
+     • lines 59-60 due to exception "PartialParsing" raised during analysis
+     • lines 61-61 due to exception "PartialParsing" raised during analysis
+     • lines 62-62 due to exception "PartialParsing" raised during analysis
+     • lines 63-63 due to exception "PartialParsing" raised during analysis
+     • lines 64-64 due to exception "PartialParsing" raised during analysis
+     • lines 65-65 due to exception "PartialParsing" raised during analysis
+     • lines 66-66 due to exception "PartialParsing" raised during analysis
+     • lines 67-67 due to exception "PartialParsing" raised during analysis
+     • lines 68-68 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+     • lines 71-73 due to exception "PartialParsing" raised during analysis
+     • lines 75-75 due to exception "PartialParsing" raised during analysis
+     • lines 77-77 due to exception "PartialParsing" raised during analysis
+     • lines 80-80 due to exception "PartialParsing" raised during analysis
+     • lines 80-80 due to exception "PartialParsing" raised during analysis
+     • lines 80-81 due to exception "PartialParsing" raised during analysis
+     • lines 82-82 due to exception "PartialParsing" raised during analysis
+     • lines 83-83 due to exception "PartialParsing" raised during analysis
+     • lines 84-84 due to exception "PartialParsing" raised during analysis
+     • lines 85-85 due to exception "PartialParsing" raised during analysis
+     • lines 89-89 due to exception "PartialParsing" raised during analysis
+     • lines 92-92 due to exception "PartialParsing" raised during analysis
+     • lines 92-92 due to exception "PartialParsing" raised during analysis
+     • lines 92-93 due to exception "PartialParsing" raised during analysis
+     • lines 94-94 due to exception "PartialParsing" raised during analysis
+     • lines 94-94 due to exception "PartialParsing" raised during analysis
+     • lines 95-95 due to exception "PartialParsing" raised during analysis
+     • lines 96-96 due to exception "PartialParsing" raised during analysis
+     • lines 97-97 due to exception "PartialParsing" raised during analysis
+     • lines 101-101 due to exception "PartialParsing" raised during analysis
+     • lines 104-104 due to exception "PartialParsing" raised during analysis
+     • lines 104-104 due to exception "PartialParsing" raised during analysis
+     • lines 104-105 due to exception "PartialParsing" raised during analysis
+     • lines 105-105 due to exception "PartialParsing" raised during analysis
+     • lines 106-106 due to exception "PartialParsing" raised during analysis
+     • lines 107-107 due to exception "PartialParsing" raised during analysis
+     • lines 108-108 due to exception "PartialParsing" raised during analysis
+     • lines 112-112 due to exception "PartialParsing" raised during analysis
+     • lines 114-114 due to exception "PartialParsing" raised during analysis
+     • lines 115-115 due to exception "PartialParsing" raised during analysis
+     • lines 115-115 due to exception "PartialParsing" raised during analysis
+     • lines 115-116 due to exception "PartialParsing" raised during analysis
+     • lines 116-116 due to exception "PartialParsing" raised during analysis
+     • lines 117-117 due to exception "PartialParsing" raised during analysis
+     • lines 118-118 due to exception "PartialParsing" raised during analysis
+     • lines 119-119 due to exception "PartialParsing" raised during analysis
+     • lines 120-120 due to exception "PartialParsing" raised during analysis
+     • lines 124-124 due to exception "PartialParsing" raised during analysis
+     • lines 127-127 due to exception "PartialParsing" raised during analysis
+     • lines 127-127 due to exception "PartialParsing" raised during analysis
+     • lines 127-128 due to exception "PartialParsing" raised during analysis
+     • lines 129-129 due to exception "PartialParsing" raised during analysis
+     • lines 129-129 due to exception "PartialParsing" raised during analysis
+     • lines 130-130 due to exception "PartialParsing" raised during analysis
+     • lines 131-131 due to exception "PartialParsing" raised during analysis
+     • lines 132-132 due to exception "PartialParsing" raised during analysis
+     • lines 136-136 due to exception "PartialParsing" raised during analysis
+     • lines 138-138 due to exception "PartialParsing" raised during analysis
+     • lines 139-139 due to exception "PartialParsing" raised during analysis
+     • lines 139-139 due to exception "PartialParsing" raised during analysis
+     • lines 139-140 due to exception "PartialParsing" raised during analysis
+     • lines 141-141 due to exception "PartialParsing" raised during analysis
+     • lines 142-142 due to exception "PartialParsing" raised during analysis
+     • lines 143-143 due to exception "PartialParsing" raised during analysis
+     • lines 144-144 due to exception "PartialParsing" raised during analysis
+     • lines 148-148 due to exception "PartialParsing" raised during analysis
+     • lines 150-150 due to exception "PartialParsing" raised during analysis
+     • lines 150-150 due to exception "PartialParsing" raised during analysis
+     • lines 152-152 due to exception "PartialParsing" raised during analysis
+     • lines 153-153 due to exception "PartialParsing" raised during analysis
+     • lines 153-153 due to exception "PartialParsing" raised during analysis
+     • lines 153-154 due to exception "PartialParsing" raised during analysis
+     • lines 155-155 due to exception "PartialParsing" raised during analysis
+     • lines 156-156 due to exception "PartialParsing" raised during analysis
+     • lines 157-157 due to exception "PartialParsing" raised during analysis
+     • lines 161-161 due to exception "PartialParsing" raised during analysis
+     • lines 163-163 due to exception "PartialParsing" raised during analysis
+     • lines 163-163 due to exception "PartialParsing" raised during analysis
+     • lines 165-165 due to exception "PartialParsing" raised during analysis
+     • lines 166-166 due to exception "PartialParsing" raised during analysis
+     • lines 166-166 due to exception "PartialParsing" raised during analysis
+     • lines 166-167 due to exception "PartialParsing" raised during analysis
+     • lines 168-168 due to exception "PartialParsing" raised during analysis
+     • lines 169-169 due to exception "PartialParsing" raised during analysis
+     • lines 170-170 due to exception "PartialParsing" raised during analysis
+     • lines 171-171 due to exception "PartialParsing" raised during analysis
+     • lines 175-175 due to exception "PartialParsing" raised during analysis
+     • lines 178-178 due to exception "PartialParsing" raised during analysis
+     • lines 178-178 due to exception "PartialParsing" raised during analysis
+     • lines 178-179 due to exception "PartialParsing" raised during analysis
+     • lines 180-180 due to exception "PartialParsing" raised during analysis
+     • lines 181-181 due to exception "PartialParsing" raised during analysis
+     • lines 182-182 due to exception "PartialParsing" raised during analysis
+     • lines 183-183 due to exception "PartialParsing" raised during analysis
+     • lines 187-187 due to exception "PartialParsing" raised during analysis
+     • lines 189-189 due to exception "PartialParsing" raised during analysis
+     • lines 189-189 due to exception "PartialParsing" raised during analysis
+     • lines 190-190 due to exception "PartialParsing" raised during analysis
+     • lines 190-190 due to exception "PartialParsing" raised during analysis
+     • lines 190-191 due to exception "PartialParsing" raised during analysis
+     • lines 191-191 due to exception "PartialParsing" raised during analysis
+     • lines 192-192 due to exception "PartialParsing" raised during analysis
+     • lines 192-192 due to exception "PartialParsing" raised during analysis
+     • lines 193-193 due to exception "PartialParsing" raised during analysis
+     • lines 193-193 due to exception "PartialParsing" raised during analysis
+     • lines 194-194 due to exception "PartialParsing" raised during analysis
+     • lines 194-194 due to exception "PartialParsing" raised during analysis
+     • lines 195-195 due to exception "PartialParsing" raised during analysis
+     • lines 195-195 due to exception "PartialParsing" raised during analysis
+     • lines 195-195 due to exception "PartialParsing" raised during analysis
+     • lines 197-199 due to exception "PartialParsing" raised during analysis
+     • lines 201-201 due to exception "PartialParsing" raised during analysis
+     • lines 203-203 due to exception "PartialParsing" raised during analysis
+     • lines 203-203 due to exception "PartialParsing" raised during analysis
+     • lines 205-205 due to exception "PartialParsing" raised during analysis
+     • lines 206-206 due to exception "PartialParsing" raised during analysis
+     • lines 206-206 due to exception "PartialParsing" raised during analysis
+     • lines 206-207 due to exception "PartialParsing" raised during analysis
+     • lines 208-208 due to exception "PartialParsing" raised during analysis
+     • lines 208-208 due to exception "PartialParsing" raised during analysis
+     • lines 209-209 due to exception "PartialParsing" raised during analysis
+     • lines 209-209 due to exception "PartialParsing" raised during analysis
+     • lines 210-210 due to exception "PartialParsing" raised during analysis
+     • lines 211-211 due to exception "PartialParsing" raised during analysis
+     • lines 212-212 due to exception "PartialParsing" raised during analysis
+     • lines 213-213 due to exception "PartialParsing" raised during analysis
+     • lines 214-214 due to exception "PartialParsing" raised during analysis
+     • lines 215-215 due to exception "PartialParsing" raised during analysis
+     • lines 215-215 due to exception "PartialParsing" raised during analysis
+     • lines 219-219 due to exception "PartialParsing" raised during analysis
+     • lines 219-219 due to exception "PartialParsing" raised during analysis
+     • lines 221-221 due to exception "PartialParsing" raised during analysis
+     • lines 221-221 due to exception "PartialParsing" raised during analysis
+     • lines 221-221 due to exception "PartialParsing" raised during analysis
+     • lines 224-224 due to exception "PartialParsing" raised during analysis
+     • lines 224-224 due to exception "PartialParsing" raised during analysis
+     • lines 224-225 due to exception "PartialParsing" raised during analysis
+     • lines 226-226 due to exception "PartialParsing" raised during analysis
+     • lines 227-227 due to exception "PartialParsing" raised during analysis
+     • lines 227-227 due to exception "PartialParsing" raised during analysis
+     • lines 228-228 due to exception "PartialParsing" raised during analysis
+     • lines 228-228 due to exception "PartialParsing" raised during analysis
+     • lines 229-229 due to exception "PartialParsing" raised during analysis
+     • lines 229-229 due to exception "PartialParsing" raised during analysis
+     • lines 229-229 due to exception "PartialParsing" raised during analysis
+     • lines 230-230 due to exception "PartialParsing" raised during analysis
+     • lines 230-230 due to exception "PartialParsing" raised during analysis
+     • lines 231-231 due to exception "PartialParsing" raised during analysis
+     • lines 232-232 due to exception "PartialParsing" raised during analysis
+     • lines 234-234 due to exception "PartialParsing" raised during analysis
+     • lines 234-234 due to exception "PartialParsing" raised during analysis
+     • lines 238-238 due to exception "PartialParsing" raised during analysis
+     • lines 240-240 due to exception "PartialParsing" raised during analysis
+     • lines 242-242 due to exception "PartialParsing" raised during analysis
+     • lines 243-243 due to exception "PartialParsing" raised during analysis
+     • lines 244-244 due to exception "PartialParsing" raised during analysis
+     • lines 245-245 due to exception "PartialParsing" raised during analysis
+     • lines 245-245 due to exception "PartialParsing" raised during analysis
+     • lines 246-246 due to exception "PartialParsing" raised during analysis
+     • lines 247-247 due to exception "PartialParsing" raised during analysis
+     • lines 248-248 due to exception "PartialParsing" raised during analysis
+     • lines 249-249 due to exception "PartialParsing" raised during analysis
+     • lines 250-250 due to exception "PartialParsing" raised during analysis
+     • lines 250-250 due to exception "PartialParsing" raised during analysis
+     • lines 254-254 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2650.js (~1.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 185-186 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2669.js (~14.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2675.js (~3.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 58-58 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2714.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2754.js (~50.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2906.js (2 rules failed to run)
+
+     The following 2 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2909.js (3 rules failed to run)
+
+     The following 3 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-database-rule-node_sqli_injection due to exception "Timeout" raised during
+       analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2911.js (1 rule failed to run)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2934.js (~11.1% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2940.js (~6.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2972.js (~81.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 16-32 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_2987.js (~55.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3053.js (~51.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+     • lines 22-22 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 24-24 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3079.js (~99.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 2-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-4 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 4-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-7 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 7-8 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3113.js (~11.1% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_312.js (~57.1% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 15-16 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 20-20 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3125.js (~44.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_313.js (~95.2% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-7 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 13-14 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 15-16 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_314.js (~100.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-7 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 13-14 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 15-16 due to exception "PartialParsing" raised during analysis
+     • lines 16-17 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_315.js (~82.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-7 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 13-14 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 15-16 due to exception "PartialParsing" raised during analysis
+     • lines 16-17 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 24-24 due to exception "PartialParsing" raised during analysis
+     • lines 26-26 due to exception "PartialParsing" raised during analysis
+     • lines 28-28 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3153.js (~13.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 9-10 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3224.js (~16.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3355.js (~29.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3356.js (~50.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3357.js (~50.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 7-8 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3375.js (~99.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-4 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 20-20 due to exception "PartialParsing" raised during analysis
+     • lines 20-20 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+     • lines 22-22 due to exception "PartialParsing" raised during analysis
+     • lines 22-22 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 24-24 due to exception "PartialParsing" raised during analysis
+     • lines 24-24 due to exception "PartialParsing" raised during analysis
+     • lines 25-25 due to exception "PartialParsing" raised during analysis
+     • lines 25-25 due to exception "PartialParsing" raised during analysis
+     • lines 26-26 due to exception "PartialParsing" raised during analysis
+     • lines 26-26 due to exception "PartialParsing" raised during analysis
+     • lines 27-27 due to exception "PartialParsing" raised during analysis
+     • lines 27-27 due to exception "PartialParsing" raised during analysis
+     • lines 28-28 due to exception "PartialParsing" raised during analysis
+     • lines 28-28 due to exception "PartialParsing" raised during analysis
+     • lines 29-29 due to exception "PartialParsing" raised during analysis
+     • lines 29-29 due to exception "PartialParsing" raised during analysis
+     • lines 30-30 due to exception "PartialParsing" raised during analysis
+     • lines 30-30 due to exception "PartialParsing" raised during analysis
+     • lines 31-31 due to exception "PartialParsing" raised during analysis
+     • lines 31-31 due to exception "PartialParsing" raised during analysis
+     • lines 32-32 due to exception "PartialParsing" raised during analysis
+     • lines 32-32 due to exception "PartialParsing" raised during analysis
+     • lines 33-33 due to exception "PartialParsing" raised during analysis
+     • lines 33-33 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 35-35 due to exception "PartialParsing" raised during analysis
+     • lines 35-35 due to exception "PartialParsing" raised during analysis
+     • lines 36-36 due to exception "PartialParsing" raised during analysis
+     • lines 36-36 due to exception "PartialParsing" raised during analysis
+     • lines 37-37 due to exception "PartialParsing" raised during analysis
+     • lines 37-37 due to exception "PartialParsing" raised during analysis
+     • lines 38-38 due to exception "PartialParsing" raised during analysis
+     • lines 38-38 due to exception "PartialParsing" raised during analysis
+     • lines 39-39 due to exception "PartialParsing" raised during analysis
+     • lines 39-39 due to exception "PartialParsing" raised during analysis
+     • lines 40-40 due to exception "PartialParsing" raised during analysis
+     • lines 40-40 due to exception "PartialParsing" raised during analysis
+     • lines 41-41 due to exception "PartialParsing" raised during analysis
+     • lines 41-41 due to exception "PartialParsing" raised during analysis
+     • lines 42-42 due to exception "PartialParsing" raised during analysis
+     • lines 42-42 due to exception "PartialParsing" raised during analysis
+     • lines 43-43 due to exception "PartialParsing" raised during analysis
+     • lines 43-43 due to exception "PartialParsing" raised during analysis
+     • lines 44-44 due to exception "PartialParsing" raised during analysis
+     • lines 44-44 due to exception "PartialParsing" raised during analysis
+     • lines 45-45 due to exception "PartialParsing" raised during analysis
+     • lines 45-45 due to exception "PartialParsing" raised during analysis
+     • lines 46-46 due to exception "PartialParsing" raised during analysis
+     • lines 46-46 due to exception "PartialParsing" raised during analysis
+     • lines 47-47 due to exception "PartialParsing" raised during analysis
+     • lines 47-47 due to exception "PartialParsing" raised during analysis
+     • lines 48-48 due to exception "PartialParsing" raised during analysis
+     • lines 48-48 due to exception "PartialParsing" raised during analysis
+     • lines 49-49 due to exception "PartialParsing" raised during analysis
+     • lines 49-49 due to exception "PartialParsing" raised during analysis
+     • lines 50-50 due to exception "PartialParsing" raised during analysis
+     • lines 50-50 due to exception "PartialParsing" raised during analysis
+     • lines 51-51 due to exception "PartialParsing" raised during analysis
+     • lines 51-51 due to exception "PartialParsing" raised during analysis
+     • lines 52-52 due to exception "PartialParsing" raised during analysis
+     • lines 52-52 due to exception "PartialParsing" raised during analysis
+     • lines 53-53 due to exception "PartialParsing" raised during analysis
+     • lines 53-53 due to exception "PartialParsing" raised during analysis
+     • lines 54-54 due to exception "PartialParsing" raised during analysis
+     • lines 54-54 due to exception "PartialParsing" raised during analysis
+     • lines 55-55 due to exception "PartialParsing" raised during analysis
+     • lines 55-55 due to exception "PartialParsing" raised during analysis
+     • lines 56-56 due to exception "PartialParsing" raised during analysis
+     • lines 56-56 due to exception "PartialParsing" raised during analysis
+     • lines 57-57 due to exception "PartialParsing" raised during analysis
+     • lines 57-57 due to exception "PartialParsing" raised during analysis
+     • lines 58-58 due to exception "PartialParsing" raised during analysis
+     • lines 58-58 due to exception "PartialParsing" raised during analysis
+     • lines 59-59 due to exception "PartialParsing" raised during analysis
+     • lines 59-59 due to exception "PartialParsing" raised during analysis
+     • lines 60-60 due to exception "PartialParsing" raised during analysis
+     • lines 60-60 due to exception "PartialParsing" raised during analysis
+     • lines 61-61 due to exception "PartialParsing" raised during analysis
+     • lines 61-61 due to exception "PartialParsing" raised during analysis
+     • lines 62-62 due to exception "PartialParsing" raised during analysis
+     • lines 62-62 due to exception "PartialParsing" raised during analysis
+     • lines 63-63 due to exception "PartialParsing" raised during analysis
+     • lines 63-63 due to exception "PartialParsing" raised during analysis
+     • lines 64-64 due to exception "PartialParsing" raised during analysis
+     • lines 64-64 due to exception "PartialParsing" raised during analysis
+     • lines 65-65 due to exception "PartialParsing" raised during analysis
+     • lines 65-65 due to exception "PartialParsing" raised during analysis
+     • lines 66-66 due to exception "PartialParsing" raised during analysis
+     • lines 66-66 due to exception "PartialParsing" raised during analysis
+     • lines 67-67 due to exception "PartialParsing" raised during analysis
+     • lines 67-67 due to exception "PartialParsing" raised during analysis
+     • lines 68-68 due to exception "PartialParsing" raised during analysis
+     • lines 68-68 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+     • lines 70-70 due to exception "PartialParsing" raised during analysis
+     • lines 70-70 due to exception "PartialParsing" raised during analysis
+     • lines 71-71 due to exception "PartialParsing" raised during analysis
+     • lines 71-71 due to exception "PartialParsing" raised during analysis
+     • lines 72-72 due to exception "PartialParsing" raised during analysis
+     • lines 72-72 due to exception "PartialParsing" raised during analysis
+     • lines 73-73 due to exception "PartialParsing" raised during analysis
+     • lines 73-73 due to exception "PartialParsing" raised during analysis
+     • lines 74-74 due to exception "PartialParsing" raised during analysis
+     • lines 74-74 due to exception "PartialParsing" raised during analysis
+     • lines 75-75 due to exception "PartialParsing" raised during analysis
+     • lines 75-75 due to exception "PartialParsing" raised during analysis
+     • lines 76-76 due to exception "PartialParsing" raised during analysis
+     • lines 76-76 due to exception "PartialParsing" raised during analysis
+     • lines 77-77 due to exception "PartialParsing" raised during analysis
+     • lines 77-77 due to exception "PartialParsing" raised during analysis
+     • lines 78-78 due to exception "PartialParsing" raised during analysis
+     • lines 78-78 due to exception "PartialParsing" raised during analysis
+     • lines 79-79 due to exception "PartialParsing" raised during analysis
+     • lines 79-79 due to exception "PartialParsing" raised during analysis
+     • lines 80-80 due to exception "PartialParsing" raised during analysis
+     • lines 80-80 due to exception "PartialParsing" raised during analysis
+     • lines 81-81 due to exception "PartialParsing" raised during analysis
+     • lines 81-81 due to exception "PartialParsing" raised during analysis
+     • lines 82-82 due to exception "PartialParsing" raised during analysis
+     • lines 82-82 due to exception "PartialParsing" raised during analysis
+     • lines 83-83 due to exception "PartialParsing" raised during analysis
+     • lines 83-83 due to exception "PartialParsing" raised during analysis
+     • lines 84-84 due to exception "PartialParsing" raised during analysis
+     • lines 84-84 due to exception "PartialParsing" raised during analysis
+     • lines 85-85 due to exception "PartialParsing" raised during analysis
+     • lines 85-85 due to exception "PartialParsing" raised during analysis
+     • lines 86-86 due to exception "PartialParsing" raised during analysis
+     • lines 86-86 due to exception "PartialParsing" raised during analysis
+     • lines 87-87 due to exception "PartialParsing" raised during analysis
+     • lines 87-87 due to exception "PartialParsing" raised during analysis
+     • lines 88-88 due to exception "PartialParsing" raised during analysis
+     • lines 88-88 due to exception "PartialParsing" raised during analysis
+     • lines 89-89 due to exception "PartialParsing" raised during analysis
+     • lines 89-89 due to exception "PartialParsing" raised during analysis
+     • lines 90-90 due to exception "PartialParsing" raised during analysis
+     • lines 90-90 due to exception "PartialParsing" raised during analysis
+     • lines 91-91 due to exception "PartialParsing" raised during analysis
+     • lines 91-91 due to exception "PartialParsing" raised during analysis
+     • lines 92-92 due to exception "PartialParsing" raised during analysis
+     • lines 92-92 due to exception "PartialParsing" raised during analysis
+     • lines 93-93 due to exception "PartialParsing" raised during analysis
+     • lines 93-93 due to exception "PartialParsing" raised during analysis
+     • lines 94-94 due to exception "PartialParsing" raised during analysis
+     • lines 94-94 due to exception "PartialParsing" raised during analysis
+     • lines 95-95 due to exception "PartialParsing" raised during analysis
+     • lines 95-95 due to exception "PartialParsing" raised during analysis
+     • lines 96-96 due to exception "PartialParsing" raised during analysis
+     • lines 96-96 due to exception "PartialParsing" raised during analysis
+     • lines 97-97 due to exception "PartialParsing" raised during analysis
+     • lines 97-97 due to exception "PartialParsing" raised during analysis
+     • lines 98-98 due to exception "PartialParsing" raised during analysis
+     • lines 98-98 due to exception "PartialParsing" raised during analysis
+     • lines 99-99 due to exception "PartialParsing" raised during analysis
+     • lines 99-99 due to exception "PartialParsing" raised during analysis
+     • lines 100-100 due to exception "PartialParsing" raised during analysis
+     • lines 100-100 due to exception "PartialParsing" raised during analysis
+     • lines 101-101 due to exception "PartialParsing" raised during analysis
+     • lines 101-101 due to exception "PartialParsing" raised during analysis
+     • lines 102-102 due to exception "PartialParsing" raised during analysis
+     • lines 102-102 due to exception "PartialParsing" raised during analysis
+     • lines 103-103 due to exception "PartialParsing" raised during analysis
+     • lines 103-103 due to exception "PartialParsing" raised during analysis
+     • lines 104-104 due to exception "PartialParsing" raised during analysis
+     • lines 104-104 due to exception "PartialParsing" raised during analysis
+     • lines 105-105 due to exception "PartialParsing" raised during analysis
+     • lines 105-105 due to exception "PartialParsing" raised during analysis
+     • lines 106-106 due to exception "PartialParsing" raised during analysis
+     • lines 106-106 due to exception "PartialParsing" raised during analysis
+     • lines 107-107 due to exception "PartialParsing" raised during analysis
+     • lines 107-107 due to exception "PartialParsing" raised during analysis
+     • lines 108-108 due to exception "PartialParsing" raised during analysis
+     • lines 108-108 due to exception "PartialParsing" raised during analysis
+     • lines 109-109 due to exception "PartialParsing" raised during analysis
+     • lines 109-109 due to exception "PartialParsing" raised during analysis
+     • lines 110-110 due to exception "PartialParsing" raised during analysis
+     • lines 110-110 due to exception "PartialParsing" raised during analysis
+     • lines 111-111 due to exception "PartialParsing" raised during analysis
+     • lines 111-111 due to exception "PartialParsing" raised during analysis
+     • lines 112-112 due to exception "PartialParsing" raised during analysis
+     • lines 112-112 due to exception "PartialParsing" raised during analysis
+     • lines 113-113 due to exception "PartialParsing" raised during analysis
+     • lines 113-113 due to exception "PartialParsing" raised during analysis
+     • lines 114-114 due to exception "PartialParsing" raised during analysis
+     • lines 114-114 due to exception "PartialParsing" raised during analysis
+     • lines 115-115 due to exception "PartialParsing" raised during analysis
+     • lines 115-115 due to exception "PartialParsing" raised during analysis
+     • lines 116-116 due to exception "PartialParsing" raised during analysis
+     • lines 116-116 due to exception "PartialParsing" raised during analysis
+     • lines 117-117 due to exception "PartialParsing" raised during analysis
+     • lines 117-117 due to exception "PartialParsing" raised during analysis
+     • lines 118-118 due to exception "PartialParsing" raised during analysis
+     • lines 118-118 due to exception "PartialParsing" raised during analysis
+     • lines 119-119 due to exception "PartialParsing" raised during analysis
+     • lines 119-119 due to exception "PartialParsing" raised during analysis
+     • lines 120-120 due to exception "PartialParsing" raised during analysis
+     • lines 120-120 due to exception "PartialParsing" raised during analysis
+     • lines 121-121 due to exception "PartialParsing" raised during analysis
+     • lines 121-121 due to exception "PartialParsing" raised during analysis
+     • lines 122-122 due to exception "PartialParsing" raised during analysis
+     • lines 122-122 due to exception "PartialParsing" raised during analysis
+     • lines 123-123 due to exception "PartialParsing" raised during analysis
+     • lines 123-123 due to exception "PartialParsing" raised during analysis
+     • lines 124-124 due to exception "PartialParsing" raised during analysis
+     • lines 124-124 due to exception "PartialParsing" raised during analysis
+     • lines 125-125 due to exception "PartialParsing" raised during analysis
+     • lines 125-125 due to exception "PartialParsing" raised during analysis
+     • lines 126-126 due to exception "PartialParsing" raised during analysis
+     • lines 126-126 due to exception "PartialParsing" raised during analysis
+     • lines 127-127 due to exception "PartialParsing" raised during analysis
+     • lines 127-127 due to exception "PartialParsing" raised during analysis
+     • lines 128-128 due to exception "PartialParsing" raised during analysis
+     • lines 128-128 due to exception "PartialParsing" raised during analysis
+     • lines 129-129 due to exception "PartialParsing" raised during analysis
+     • lines 129-129 due to exception "PartialParsing" raised during analysis
+     • lines 130-130 due to exception "PartialParsing" raised during analysis
+     • lines 130-130 due to exception "PartialParsing" raised during analysis
+     • lines 131-131 due to exception "PartialParsing" raised during analysis
+     • lines 131-131 due to exception "PartialParsing" raised during analysis
+     • lines 132-132 due to exception "PartialParsing" raised during analysis
+     • lines 132-132 due to exception "PartialParsing" raised during analysis
+     • lines 133-133 due to exception "PartialParsing" raised during analysis
+     • lines 133-133 due to exception "PartialParsing" raised during analysis
+     • lines 134-134 due to exception "PartialParsing" raised during analysis
+     • lines 134-134 due to exception "PartialParsing" raised during analysis
+     • lines 135-135 due to exception "PartialParsing" raised during analysis
+     • lines 135-135 due to exception "PartialParsing" raised during analysis
+     • lines 136-136 due to exception "PartialParsing" raised during analysis
+     • lines 136-136 due to exception "PartialParsing" raised during analysis
+     • lines 137-137 due to exception "PartialParsing" raised during analysis
+     • lines 137-137 due to exception "PartialParsing" raised during analysis
+     • lines 138-138 due to exception "PartialParsing" raised during analysis
+     • lines 138-138 due to exception "PartialParsing" raised during analysis
+     • lines 139-139 due to exception "PartialParsing" raised during analysis
+     • lines 139-139 due to exception "PartialParsing" raised during analysis
+     • lines 140-140 due to exception "PartialParsing" raised during analysis
+     • lines 140-140 due to exception "PartialParsing" raised during analysis
+     • lines 141-141 due to exception "PartialParsing" raised during analysis
+     • lines 142-142 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3459.js (~100.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-39 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3531.js (~5.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 28-28 due to exception "PartialParsing" raised during analysis
+     • lines 28-28 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3635.js (~2.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3650.js (~5.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3651.js (~4.2% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3774.js (~99.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 20-20 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+     • lines 22-22 due to exception "PartialParsing" raised during analysis
+     • lines 22-22 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 24-24 due to exception "PartialParsing" raised during analysis
+     • lines 24-24 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3775.js (~99.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3835.js (~8.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 29-31 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3836.js (~5.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 51-53 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3837.js (~4.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 65-67 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3893.js (~100.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-8 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_393.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_394.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3945.js (~12.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3963.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3965.js (~99.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3967.js (~14.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3973.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3974.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_3994.js (~28.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4001.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4009.js (~100.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-14 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4012.js (~2.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4018.js (~8.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4020.js (~0.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 122-122 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4029.js (~66.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4044.js (~16.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 11-12 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4050.js (~2.2% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4051.js (~11.1% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4119.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4140.js (~12.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 15-16 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4147.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4158.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4161.js (~31.2% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4169.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4178.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4179.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4184.js (~100.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4185.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4206.js (~0.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 100-100 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4275.js (~96.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-28 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_435.js (~2.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 37-37 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_436.js (~2.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 49-49 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_437.js (~2.1% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 47-47 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4378.js (~14.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 20-21 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_438.js (~1.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 65-65 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_439.js (~1.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 102-102 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4392.js (~92.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-13 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4407.js (1 rule failed to run)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4408.js (1 rule failed to run)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4409.js (~16.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4410.js (1 rule failed to run)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4411.js (1 rule failed to run)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4412.js (1 rule failed to run)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4416.js (1 rule failed to run)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4417.js (1 rule failed to run)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4418.js (1 rule failed to run)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4421.js (1 rule failed to run)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4424.js (~25.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4436.js (1 rule failed to run)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4441.js (~11.1% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4502.js (~6.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_451.js (~1.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 52-52 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4550.js (~0.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 135-135 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_456.js (~99.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 20-20 due to exception "PartialParsing" raised during analysis
+     • lines 20-20 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4587.js (~0.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 107-107 due to exception "PartialParsing" raised during analysis
+     • lines 519-519 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4611.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4612.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4613.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4647.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4648.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4649.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4661.js (~62.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-9 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 26-26 due to exception "PartialParsing" raised during analysis
+     • lines 27-27 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 35-40 due to exception "PartialParsing" raised during analysis
+     • lines 42-48 due to exception "PartialParsing" raised during analysis
+     • lines 49-49 due to exception "PartialParsing" raised during analysis
+     • lines 50-50 due to exception "PartialParsing" raised during analysis
+     • lines 52-53 due to exception "PartialParsing" raised during analysis
+     • lines 55-55 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4662.js
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_4663.js (~91.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-7 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 10-11 due to exception "PartialParsing" raised during analysis
+     • lines 12-13 due to exception "PartialParsing" raised during analysis
+     • lines 14-36 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_502.js (~21.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 13-14 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_513.js (~12.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_567.js (~100.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-7 due to exception "PartialParsing" raised during analysis
+
+   • js_single_snippets_ago26_pass1_tempfiles/js_single_snippets_ago26_pass1_95.js (~20.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+
+                
+                
+┌──────────────┐
+│ Scan Summary │
+└──────────────┘
+✅ Scan completed successfully.
+ • Findings: 3589 (3589 blocking)
+ • Rules run: 446
+ • Targets scanned: 4669
+ • Parsed lines: ~99.3%
+ • No ignore information available
+Ran 446 rules on 4669 files: 3589 findings.
+
+A new version of Semgrep is available. See https://semgrep.dev/docs/upgrading
+
+📢 Too many findings? Try Semgrep Pro for more powerful queries and less noise.
+   See https://sg.run/false-positives.
+Not sending pseudonymous metrics since metrics are configured to OFF, registry usage is True, and login status is False
+Total lines: 4669, Total files: 4669, Total batches: 1
+Processing batch 1/1
+Running Semgrep analysis on js_single_snippets_ago26_pass1_tempfiles and saving results to js_single_snippets_ago26_pass1_semgrep_results_batch_1.json...
+Total execution time: 1084.48 seconds (18.07 minutes)
+
+Detailed timings per batch:
+Batch 1: Semgrep time: 1076.23 s, Batch cleanup time: 0.22 s

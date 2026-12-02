@@ -1,0 +1,2 @@
+content_kind,n_scanned,semgrep_error_rate,n_analyzed,defect_rate,issues_per_kloc,median_loc
+code,563,0.216696269982238,441,0.1655328798185941,9.588695432752965,13.0

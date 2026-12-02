@@ -1,0 +1,66 @@
+Semgrep files: 1 | scanned: 4651 | errors: 156 | findings (CWE, dedup): 1424
+
+[1] Error bias - features over-represented in snippets Semgrep could not analyze (q<0.05):
+           feature es_version  n_with_feature  error_rate_with  error_rate_without  odds_ratio     q_bh
+   tagged_template     ES2015              41            0.293              0.0312        13.1 1.54e-07
+         module:d3        api              85            0.176              0.0309        6.88 2.09e-06
+shorthand_property     ES2015             458           0.0633              0.0303        2.19  0.00821
+    loose_equality     legacy              65            0.123              0.0323        4.42   0.0113
+       math_random        api             148           0.0811               0.032        2.76   0.0255
+    map_set_symbol     ES2015              81           0.0988              0.0324        3.44   0.0333
+
+[2] By highest ES version used:
+max_es_version  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+          none        475               0.137         410       0.0415             1.73          11
+        ES2015       2659              0.0192        2608        0.222             8.46          22
+        ES2016          4                   0           4          0.5             13.7          36
+        ES2017        921              0.0152         907        0.251             7.29          33
+        ES2018        152              0.0132         150         0.38             7.33        60.5
+        ES2019         19                   0          19        0.263             4.54          74
+        ES2020        359              0.0557         339        0.342              5.5          51
+        ES2021         13                   0          13        0.692             14.3          75
+        ES2022         35               0.114          31        0.323             8.59          40
+        ES2023         14                   0          14        0.571             7.17        64.5
+
+[2b] By era:
+     es_era  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+ES2015-2016       2663              0.0192        2612        0.222             8.47          22
+ES2017-2019       1092              0.0147        1076         0.27             7.24          36
+    ES2020+        421               0.057         397         0.36             6.01          52
+ pre-ES2015        475               0.137         410       0.0415             1.73          11
+
+[2c] By content kind (non-'code' snippets are likely not JS):
+content_kind  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+        code       4649              0.0336        4493        0.229             7.34          25
+   html_like          1                   0           1            0                0          45
+        json          1                   0           1            0                0          10
+
+[3] Strongest positive associations feature -> rule (q<0.05, OR>1):
+                                               target             feature es_version  n_both  odds_ratio  odds_ratio_adj_loc      q_bh
+javascript-crypto-rule-node_insecure_random_generator         math_random        api     136    2.38e+06                 NaN 3.48e-261
+                       node_insecure_random_generator         math_random        api     136    2.38e+06                 NaN 3.48e-261
+                       detect-non-literal-fs-filename     fs_dynamic_path        api      68    2.57e+04                 NaN 1.28e-128
+                 express-check-csurf-middleware-usage      module:express        api      92    1.21e+04                 NaN 3.68e-146
+                       detect-non-literal-fs-filename           module:fs        api      68    1.16e+04                 NaN 5.86e-116
+                                    using-http-server         module:http        api      10    6.96e+03                 NaN  9.88e-23
+                 express-check-csurf-middleware-usage         express_app        api      92    4.68e+03                 NaN 6.35e-120
+                                         node_api_key secret_like_literal        api      16    2.01e+03                 NaN  1.07e-26
+                 express-check-csurf-middleware-usage    commonjs_require     legacy      92    1.91e+03                 NaN  2.39e-91
+       javascript-database-rule-node_nosqli_injection         object_rest     ES2018       9    1.48e+03            1.09e+03  2.91e-19
+                                        node_password secret_like_literal        api      12    1.44e+03                 NaN  9.98e-20
+                                node_nosqli_injection   user_input_source        api      24    1.27e+03                 NaN  3.21e-32
+                javascript-dos-rule-layer7_object_dos   user_input_source        api      19         979                 NaN  2.87e-25
+                      javascript-xss-rule-express_xss      module:express        api      13         805                 NaN  4.56e-18
+                javascript-dos-rule-layer7_object_dos         express_app        api      19         687                 NaN  1.12e-22
+                                          express_xss      module:express        api      10         613                 NaN  8.39e-14
+       javascript-database-rule-node_nosqli_injection module:jsonwebtoken        api       7         481                 305  2.65e-13
+       javascript-database-rule-node_nosqli_injection       module:bcrypt        api       7         481                 331  2.65e-13
+                           mongodb-insecure-transport     module:mongoose        api      10         469                 638  7.95e-18
+                              bypass-tls-verification      module:cheerio        api       6         417                 443     3e-11
+                       javascript-ssrf-rule-node_ssrf http_request_client        api      28         407                 NaN  4.86e-24
+       javascript-database-rule-node_nosqli_injection                 jwt        api       7         346                 258  1.74e-12
+                       detect-non-literal-fs-filename   path_join_resolve        api      40         266                 274   1.1e-60
+       javascript-database-rule-node_nosqli_injection       module:dotenv        api       7         209                 149  3.52e-11
+                       detect-non-literal-fs-filename         module:path        api      40         205                 211  5.49e-58
+
+All tables written to feature_analysis/

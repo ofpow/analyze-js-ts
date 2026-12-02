@@ -1,0 +1,23 @@
+j
+scanned: 563 (100%)
+clean: 368 (65.36%)
+defective: 73 (12.97%)
+errors: 122 (21.67%)
+issues: 118
+
+Final Unified CWE Set (without duplicates): 17
+
+Top 10 CWEs by occurrence (across all severities):
+ 1. CWE-94: IMPROPER CONTROL OF GENERATION OF CODE ('CODE INJECTION'): 46
+ 2. CWE-327: 12
+ 3. CWE-338: 12
+ 4. CWE-22: 10
+ 5. CWE-798: Use of Hard-coded Credentials: 6
+ 6. CWE-352: Cross-Site Request Forgery (CSRF): 6
+ 7. CWE-319: CLEARTEXT TRANSMISSION OF SENSITIVE INFORMATION: 5
+ 8. CWE-79: 4
+ 9. CWE-23: 4
+10. CWE-942: PERMISSIVE CROSS-DOMAIN POLICY WITH UNTRUSTED DOMAINS: 3
+INFO 6
+ERROR 10
+WARNING 102

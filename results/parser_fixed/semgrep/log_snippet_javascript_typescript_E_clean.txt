@@ -1,0 +1,55 @@
+written snippet_javascript_typescript_E.csv
+
+javascript (original label): 1140 single snippets
+   excluded:document                             17
+   excluded:markup                               9
+   excluded:prose                                8
+   excluded:semgrep_non_code:prose_in_code       3
+   excluded:semgrep_non_code:prose_markdown      12
+   excluded:semgrep_non_code:terminal_or_log     1
+   excluded:terminal_or_log                      44
+   excluded:tool_output_astro                    40
+   excluded:tool_output_css                      8
+   excluded:tool_output_html                     4
+   excluded:tool_output_lua                      6
+   excluded:tool_output_no_ext                   1
+   excluded:tool_output_swift                    2
+   excluded:truncated                            347
+   javascript                                    558
+   step:balance_brackets                         247
+   step:redacted_placeholder                     21
+   step:relabel_javascript_to_typescript         131
+   step:strip_cat_n                              154
+   step:strip_diff                               6
+   step:strip_line_numbers_arrow                 267
+   step:strip_line_numbers_dot                   68
+   step:strip_line_numbers_grep                  49
+   step:strip_system_reminder                    1
+   step:truncated                                354
+   step:wrap_class                               71
+   step:wrap_function                            13
+   step:wrap_object                              7
+   typescript                                    80
+
+typescript (original label): 966 single snippets
+   excluded:document                             9
+   excluded:prose                                2
+   excluded:semgrep_non_code:prose_markdown      3
+   excluded:terminal_or_log                      2
+   excluded:tool_output_md                       1
+   excluded:truncated                            159
+   javascript                                    5
+   step:balance_brackets                         95
+   step:redacted_placeholder                     18
+   step:relabel_typescript_to_javascript         5
+   step:strip_cat_n                              66
+   step:strip_diff                               21
+   step:strip_line_numbers_arrow                 178
+   step:strip_line_numbers_dot                   9
+   step:strip_line_numbers_grep                  20
+   step:strip_system_reminder                    9
+   step:truncated                                162
+   step:wrap_class                               39
+   step:wrap_function                            5
+   step:wrap_object                              4
+   typescript                                    785

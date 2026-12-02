@@ -1,0 +1,44 @@
+563 snippets (javascript, single)
+tree-sitter parse errors: 142 (25.22%) - features are still extracted from the valid parts
+
+Snippets by highest ES version used:
+  none       174 (30.9%)
+  ES2015     242 (43.0%)
+  ES2016       2 (0.4%)
+  ES2017      96 (17.1%)
+  ES2018      18 (3.2%)
+  ES2019       3 (0.5%)
+  ES2020      18 (3.2%)
+  ES2021       4 (0.7%)
+  ES2022       5 (0.9%)
+  ES2024       1 (0.2%)
+
+Snippets by era:
+  ES2015-2016     244 (43.3%)
+  ES2017-2019     117 (20.8%)
+  ES2020+          28 (5.0%)
+  pre-ES2015      174 (30.9%)
+
+Content kind (non-'code' = probably not JS, mislabelled in the dataset):
+  code            563 (100.0%)
+
+Most imported modules:
+  path                      12
+  react                     12
+  fs                        11
+  express                   8
+  node-fetch                5
+  lucide-react              3
+  react-router-dom          3
+  zustand                   3
+  http                      3
+  date-fns                  3
+  ink-spinner               3
+  @tnyoffice/logger         3
+  @tailwindcss/postcss      2
+  axios                     2
+  web-push                  2
+
+Written: ./js_single_snippet_javascript_typescript_E_features_long.csv
+         ./js_single_snippet_javascript_typescript_E_snippets.csv
+         ./js_single_snippet_javascript_typescript_E_feature_catalog.csv

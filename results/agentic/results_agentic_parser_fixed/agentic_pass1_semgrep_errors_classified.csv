@@ -1,0 +1,252 @@
+riga_id,linguaggio,snippet_id,semgrep_error_type,error_line,category,group
+24211,javascript,449,Syntax error,1,starts_mid_code,incomplete
+36057,javascript,530,Syntax error,1,unexplained,unexplained
+34838,javascript,522,Syntax error,1,starts_mid_code,incomplete
+21887,javascript,410,Syntax error,1,unexplained,unexplained
+36069,javascript,531,Syntax error,1,starts_mid_code,incomplete
+21884,javascript,409,Syntax error,1,unexplained,unexplained
+13215,javascript,256,Syntax error,1,unexplained,unexplained
+13210,javascript,251,Syntax error,1,unexplained,unexplained
+13212,javascript,253,Syntax error,1,unexplained,unexplained
+13211,javascript,252,Syntax error,1,unexplained,unexplained
+13216,javascript,257,Syntax error,1,unexplained,unexplained
+22548,javascript,418,Syntax error,2,unexplained,unexplained
+32264,javascript,509,Syntax error,1,unexplained,unexplained
+39618,javascript,573,Syntax error,1,starts_mid_code,incomplete
+11810,javascript,186,Syntax error,1,unexplained,unexplained
+38235,javascript,557,Syntax error,1,unexplained,unexplained
+21791,javascript,408,Syntax error,2,unexplained,unexplained
+151,javascript,1,Syntax error,2,prose_markdown,non_code
+12457,javascript,228,Syntax error,1,unexplained,unexplained
+13606,javascript,263,Syntax error,1,prose_markdown,non_code
+40552,javascript,579,Syntax error,1,unexplained,unexplained
+31667,javascript,497,Syntax error,1,unexplained,unexplained
+32989,javascript,514,Syntax error,1,unexplained,unexplained
+37953,javascript,553,Syntax error,1,unexplained,unexplained
+28902,javascript,481,Syntax error,1,unexplained,unexplained
+29688,javascript,489,Syntax error,1,unexplained,unexplained
+38238,javascript,558,Syntax error,1,unexplained,unexplained
+38848,javascript,567,Syntax error,1,unexplained,unexplained
+38849,javascript,568,Syntax error,1,unexplained,unexplained
+29463,javascript,487,Syntax error,1,unexplained,unexplained
+36240,javascript,534,Syntax error,1,unexplained,unexplained
+35416,javascript,526,Syntax error,1,unexplained,unexplained
+37873,javascript,550,Syntax error,1,unexplained,unexplained
+12476,javascript,230,Syntax error,1,unexplained,unexplained
+21895,javascript,411,Syntax error,1,unexplained,unexplained
+24587,javascript,451,Syntax error,1,unexplained,unexplained
+22510,javascript,417,Syntax error,1,unexplained,unexplained
+25397,javascript,463,Syntax error,1,unexplained,unexplained
+12455,javascript,227,Syntax error,1,unexplained,unexplained
+36944,javascript,537,Syntax error,1,unexplained,unexplained
+31455,javascript,494,Syntax error,1,unexplained,unexplained
+23025,javascript,432,Syntax error,1,starts_mid_code,incomplete
+26556,javascript,472,Syntax error,1,starts_mid_code,incomplete
+22509,javascript,416,Syntax error,1,starts_mid_code,incomplete
+24201,javascript,448,Syntax error,1,starts_mid_code,incomplete
+717,javascript,10,PartialParsing,1,unexplained,unexplained
+8422,javascript,120,PartialParsing,3,unexplained,unexplained
+8859,javascript,127,PartialParsing,1,unexplained,unexplained
+8955,javascript,129,PartialParsing,2,prose_markdown,non_code
+824,javascript,13,PartialParsing,1,unexplained,unexplained
+9100,javascript,130,PartialParsing,2,prose_markdown,non_code
+839,javascript,14,PartialParsing,1,unexplained,unexplained
+9738,javascript,153,PartialParsing,1,unexplained,unexplained
+10244,javascript,172,PartialParsing,1,unexplained,unexplained
+11684,javascript,184,PartialParsing,1,terminal_or_log,non_code
+12364,javascript,205,PartialParsing,1,starts_mid_code,incomplete
+12474,javascript,229,PartialParsing,2,unexplained,unexplained
+12625,javascript,234,PartialParsing,3,unexplained,unexplained
+12662,javascript,236,PartialParsing,8,unexplained,unexplained
+12968,javascript,240,PartialParsing,2,unexplained,unexplained
+13203,javascript,247,PartialParsing,14,unbalanced_end,incomplete
+1068,javascript,25,PartialParsing,2,unbalanced_end,incomplete
+13213,javascript,254,PartialParsing,13,unexplained,unexplained
+13214,javascript,255,PartialParsing,12,unexplained,unexplained
+13217,javascript,258,PartialParsing,13,unexplained,unexplained
+13218,javascript,259,PartialParsing,17,unexplained,unexplained
+13818,javascript,271,PartialParsing,11,unexplained,unexplained
+13819,javascript,272,PartialParsing,5,jsx_fragment,incomplete
+14053,javascript,278,PartialParsing,1,unexplained,unexplained
+14613,javascript,285,PartialParsing,1,ts_syntax_in_js,incomplete
+15120,javascript,288,PartialParsing,1,unexplained,unexplained
+15316,javascript,290,PartialParsing,2,unexplained,unexplained
+15448,javascript,303,PartialParsing,1,jsx_fragment,incomplete
+16288,javascript,318,PartialParsing,30,unexplained,unexplained
+16625,javascript,322,PartialParsing,1,ts_syntax_in_js,incomplete
+16709,javascript,325,PartialParsing,1,unexplained,unexplained
+16897,javascript,337,PartialParsing,1,unexplained,unexplained
+17258,javascript,342,PartialParsing,1,unexplained,unexplained
+17557,javascript,355,PartialParsing,1,unexplained,unexplained
+17804,javascript,358,PartialParsing,2,prose_in_code,non_code
+18197,javascript,370,PartialParsing,2,prose_markdown,non_code
+18483,javascript,372,PartialParsing,1,unexplained,unexplained
+18649,javascript,374,PartialParsing,5,jsx_fragment,incomplete
+19561,javascript,385,PartialParsing,1,unexplained,unexplained
+20470,javascript,396,PartialParsing,2,prose_in_code,non_code
+20754,javascript,399,PartialParsing,1,starts_mid_code,incomplete
+348,javascript,4,PartialParsing,2,unexplained,unexplained
+21034,javascript,401,PartialParsing,1,unexplained,unexplained
+21036,javascript,402,PartialParsing,1,unexplained,unexplained
+21037,javascript,403,PartialParsing,1,unexplained,unexplained
+21191,javascript,405,PartialParsing,1,unexplained,unexplained
+21898,javascript,412,PartialParsing,1,unexplained,unexplained
+22199,javascript,413,PartialParsing,2,prose_markdown,non_code
+22842,javascript,419,PartialParsing,1,prose_markdown,non_code
+22866,javascript,421,PartialParsing,1,class_member_fragment,incomplete
+22870,javascript,423,PartialParsing,14,class_member_fragment,incomplete
+23013,javascript,426,PartialParsing,22,unexplained,unexplained
+23016,javascript,428,PartialParsing,1,jsx_fragment,incomplete
+23018,javascript,429,PartialParsing,2,unexplained,unexplained
+24920,javascript,458,PartialParsing,1,unexplained,unexplained
+25166,javascript,459,PartialParsing,2,prose_markdown,non_code
+26186,javascript,468,PartialParsing,1,unexplained,unexplained
+26244,javascript,469,PartialParsing,1,unexplained,unexplained
+29097,javascript,482,PartialParsing,1,unexplained,unexplained
+29249,javascript,483,PartialParsing,5,class_member_fragment,incomplete
+29371,javascript,485,PartialParsing,1,unexplained,unexplained
+30137,javascript,490,PartialParsing,1,ts_syntax_in_js,incomplete
+31466,javascript,495,PartialParsing,1,unexplained,unexplained
+31666,javascript,496,PartialParsing,2,prose_markdown,non_code
+31894,javascript,498,PartialParsing,1,unexplained,unexplained
+31895,javascript,499,PartialParsing,1,unexplained,unexplained
+32175,javascript,503,PartialParsing,5,unexplained,unexplained
+32358,javascript,510,PartialParsing,1,unexplained,unexplained
+32991,javascript,515,PartialParsing,2,unexplained,unexplained
+34060,javascript,517,PartialParsing,2,prose_markdown,non_code
+35728,javascript,527,PartialParsing,2,prose_markdown,non_code
+36046,javascript,529,PartialParsing,1,unexplained,unexplained
+2492,javascript,53,PartialParsing,2,unexplained,unexplained
+36154,javascript,532,PartialParsing,2,unexplained,unexplained
+36844,javascript,536,PartialParsing,1,unexplained,unexplained
+36966,javascript,538,PartialParsing,5,unexplained,unexplained
+2520,javascript,54,PartialParsing,2,unexplained,unexplained
+37351,javascript,541,PartialParsing,58,unexplained,unexplained
+37900,javascript,551,PartialParsing,1,unexplained,unexplained
+37955,javascript,554,PartialParsing,2,unexplained,unexplained
+38117,javascript,555,PartialParsing,1,starts_mid_code,incomplete
+38118,javascript,556,PartialParsing,1,class_member_fragment,incomplete
+38239,javascript,559,PartialParsing,65,unbalanced_end,incomplete
+38846,javascript,566,PartialParsing,1,starts_mid_code,incomplete
+39130,javascript,569,PartialParsing,1,unexplained,unexplained
+39347,javascript,571,PartialParsing,1,unexplained,unexplained
+39602,javascript,572,PartialParsing,2,prose_in_code,non_code
+39620,javascript,574,PartialParsing,9,unbalanced_end,incomplete
+39631,javascript,575,PartialParsing,3,prose_markdown,non_code
+3789,javascript,69,PartialParsing,1,unexplained,unexplained
+4443,javascript,80,PartialParsing,1,unexplained,unexplained
+5354,javascript,89,PartialParsing,7,jsx_fragment,incomplete
+6151,javascript,98,PartialParsing,7,jsx_fragment,incomplete
+31027,typescript,694,Syntax error,1,unexplained,unexplained
+38356,typescript,817,Syntax error,1,starts_mid_code,incomplete
+35441,typescript,774,Syntax error,1,unexplained,unexplained
+18556,typescript,385,Syntax error,1,unexplained,unexplained
+38579,typescript,822,Syntax error,2,unexplained,unexplained
+25833,typescript,568,Syntax error,2,unexplained,unexplained
+31028,typescript,695,Syntax error,2,unexplained,unexplained
+28757,typescript,657,Syntax error,1,jsx_fragment,incomplete
+34167,typescript,747,Syntax error,1,jsx_fragment,incomplete
+34171,typescript,748,Syntax error,1,jsx_fragment,incomplete
+26211,typescript,594,Syntax error,1,unexplained,unexplained
+26214,typescript,597,Syntax error,1,unexplained,unexplained
+26207,typescript,590,Syntax error,1,unexplained,unexplained
+12234,typescript,271,Syntax error,2,unexplained,unexplained
+19829,typescript,424,Syntax error,1,unexplained,unexplained
+34165,typescript,746,Syntax error,1,unexplained,unexplained
+25776,typescript,565,Syntax error,1,unexplained,unexplained
+32144,typescript,714,Syntax error,1,unexplained,unexplained
+35465,typescript,776,Syntax error,1,unexplained,unexplained
+25769,typescript,563,Syntax error,2,unexplained,unexplained
+27103,typescript,623,Syntax error,1,unexplained,unexplained
+27121,typescript,625,Syntax error,1,unexplained,unexplained
+35329,typescript,757,Syntax error,1,unexplained,unexplained
+38359,typescript,818,Syntax error,1,unexplained,unexplained
+34129,typescript,740,Syntax error,1,unexplained,unexplained
+15628,typescript,335,Syntax error,1,unexplained,unexplained
+16233,typescript,352,Syntax error,1,unexplained,unexplained
+9341,typescript,198,Syntax error,1,unexplained,unexplained
+25463,typescript,558,Syntax error,1,unexplained,unexplained
+30591,typescript,689,Syntax error,1,unexplained,unexplained
+26196,typescript,582,Syntax error,1,unexplained,unexplained
+34142,typescript,743,Syntax error,1,unexplained,unexplained
+31674,typescript,700,Syntax error,1,unexplained,unexplained
+38577,typescript,821,Syntax error,1,jsx_fragment,incomplete
+34141,typescript,742,Syntax error,1,starts_mid_code,incomplete
+15938,typescript,345,Syntax error,1,starts_mid_code,incomplete
+25465,typescript,559,Syntax error,1,starts_mid_code,incomplete
+9454,typescript,200,Syntax error,1,unexplained,unexplained
+32334,typescript,717,Other syntax error,1,starts_mid_code,incomplete
+5003,typescript,116,PartialParsing,1,starts_mid_code,incomplete
+5883,typescript,125,PartialParsing,63,unexplained,unexplained
+7042,typescript,141,PartialParsing,1,starts_mid_code,incomplete
+7544,typescript,149,PartialParsing,2,jsx_fragment,incomplete
+7546,typescript,151,PartialParsing,4,jsx_fragment,incomplete
+725,typescript,17,PartialParsing,1,starts_mid_code,incomplete
+8184,typescript,175,PartialParsing,1,unexplained,unexplained
+9069,typescript,190,PartialParsing,14,jsx_fragment,incomplete
+10314,typescript,225,PartialParsing,4,unexplained,unexplained
+766,typescript,23,PartialParsing,16,jsx_fragment,incomplete
+10323,typescript,230,PartialParsing,7,unexplained,unexplained
+10326,typescript,233,PartialParsing,14,unexplained,unexplained
+10390,typescript,234,PartialParsing,1,unexplained,unexplained
+12107,typescript,267,PartialParsing,30,unexplained,unexplained
+12220,typescript,270,PartialParsing,2,class_member_fragment,incomplete
+774,typescript,30,PartialParsing,15,jsx_fragment,incomplete
+14705,typescript,321,PartialParsing,1,jsx_fragment,incomplete
+15583,typescript,330,PartialParsing,1,unexplained,unexplained
+15937,typescript,344,PartialParsing,1,starts_mid_code,incomplete
+801,typescript,36,PartialParsing,2,jsx_fragment,incomplete
+17565,typescript,366,PartialParsing,1,starts_mid_code,incomplete
+18260,typescript,375,PartialParsing,15,unexplained,unexplained
+18314,typescript,377,PartialParsing,1,unexplained,unexplained
+19173,typescript,407,PartialParsing,2,prose_markdown,non_code
+19540,typescript,416,PartialParsing,2,class_member_fragment,incomplete
+19544,typescript,418,PartialParsing,4,unexplained,unexplained
+20431,typescript,436,PartialParsing,7,unexplained,unexplained
+20872,typescript,438,PartialParsing,1,unexplained,unexplained
+21254,typescript,441,PartialParsing,4,jsx_fragment,incomplete
+21513,typescript,460,PartialParsing,2,unexplained,unexplained
+23190,typescript,505,PartialParsing,8,jsx_fragment,incomplete
+24180,typescript,549,PartialParsing,7,unexplained,unexplained
+24596,typescript,551,PartialParsing,5,unexplained,unexplained
+24597,typescript,552,PartialParsing,5,unexplained,unexplained
+25162,typescript,553,PartialParsing,1,prose_markdown,non_code
+25462,typescript,557,PartialParsing,5,unexplained,unexplained
+25768,typescript,562,PartialParsing,3,unbalanced_end,incomplete
+26201,typescript,587,PartialParsing,1,ts_syntax_in_js,incomplete
+26206,typescript,589,PartialParsing,1,unexplained,unexplained
+26215,typescript,598,PartialParsing,1,prose_markdown,non_code
+26233,typescript,606,PartialParsing,1,starts_mid_code,incomplete
+26248,typescript,608,PartialParsing,34,unexplained,unexplained
+26993,typescript,620,PartialParsing,3,unexplained,unexplained
+27149,typescript,628,PartialParsing,1,jsx_fragment,incomplete
+2154,typescript,63,PartialParsing,4,jsx_fragment,incomplete
+28754,typescript,655,PartialParsing,6,unexplained,unexplained
+28755,typescript,656,PartialParsing,2,unbalanced_end,incomplete
+28761,typescript,658,PartialParsing,6,unexplained,unexplained
+28773,typescript,659,PartialParsing,5,unexplained,unexplained
+28775,typescript,661,PartialParsing,1,starts_mid_code,incomplete
+28776,typescript,662,PartialParsing,6,unexplained,unexplained
+29255,typescript,671,PartialParsing,5,class_member_fragment,incomplete
+30582,typescript,687,PartialParsing,1,starts_mid_code,incomplete
+30606,typescript,693,PartialParsing,3,unexplained,unexplained
+32143,typescript,713,PartialParsing,7,unexplained,unexplained
+34164,typescript,745,PartialParsing,1,ts_syntax_in_js,incomplete
+35328,typescript,756,PartialParsing,1,starts_mid_code,incomplete
+3001,typescript,76,PartialParsing,7,unexplained,unexplained
+35414,typescript,767,PartialParsing,4,unexplained,unexplained
+35437,typescript,773,PartialParsing,1,unexplained,unexplained
+35444,typescript,775,PartialParsing,3,unexplained,unexplained
+35801,typescript,778,PartialParsing,1,unexplained,unexplained
+37283,typescript,787,PartialParsing,1,ts_syntax_in_js,incomplete
+37871,typescript,809,PartialParsing,4,unexplained,unexplained
+38407,typescript,819,PartialParsing,2,unexplained,unexplained
+38413,typescript,820,PartialParsing,6,unexplained,unexplained
+39307,typescript,828,PartialParsing,15,ts_syntax_in_js,incomplete
+39603,typescript,832,PartialParsing,4,unexplained,unexplained
+39604,typescript,833,PartialParsing,1,starts_mid_code,incomplete
+39619,typescript,835,PartialParsing,4,unbalanced_end,incomplete
+39621,typescript,836,PartialParsing,14,unexplained,unexplained
+39622,typescript,837,PartialParsing,2,unbalanced_end,incomplete
+39624,typescript,839,PartialParsing,1,unexplained,unexplained
+39625,typescript,840,PartialParsing,2,unbalanced_end,incomplete

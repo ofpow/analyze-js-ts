@@ -1,0 +1,979 @@
+running 2222 rules from 17 configs
+Rules:
+<SKIPPED DATA (too many entries; use --max-log-list-entries)>
+               
+               
+┌─────────────┐
+│ Scan Status │
+└─────────────┘
+  Scanning 865 files with 2222 Code rules:
+                                                                                                                        
+  Language      Rules   Files          Origin      Rules                                                                
+ ─────────────────────────────        ───────────────────                                                               
+  ts              388     865          Community    2221                                                                
+  <multilang>      68     865          Custom          1                                                                
+                                                                                                                        
+SCA findings adjustment: No SCA rules to adjust
+
+========================================
+Files skipped:
+========================================
+
+  Always skipped by Semgrep:
+
+   • <none>
+
+  Skipped by .gitignore:
+  (Disabled with --no-git-ignore)
+
+   • <none>
+
+  Skipped by .semgrepignore:
+  - https://semgrep.dev/docs/ignoring-files-folders-code/#understand-semgrep-defaults
+
+   • <none>
+
+  Skipped by --include patterns:
+
+   • <none>
+
+  Skipped by --exclude patterns:
+
+   • <none>
+
+  Files that couldn't be accessed:
+
+   • <none>
+
+  Skipped by limiting to files smaller than 1000000 bytes:
+  (Adjust with the --max-target-bytes flag)
+
+   • <none>
+
+  Partially analyzed due to parsing or internal Semgrep errors
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_116.tsx (~99.9% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-6 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_125.tsx (~0.7% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 63-63 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_141.ts (~10.0% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 22-22 due to exception "PartialParsing" raised during analysis
+     • lines 30-30 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_149.ts (~96.8% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-31 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_151.tsx (~50.0% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-6 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_17.ts (~6.2% of lines
+     always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_175.ts (~99.9% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-8 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 10-12 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 19-20 due to exception "PartialParsing" raised during analysis
+     • lines 20-20 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+     • lines 22-22 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 24-24 due to exception "PartialParsing" raised during analysis
+     • lines 25-25 due to exception "PartialParsing" raised during analysis
+     • lines 26-26 due to exception "PartialParsing" raised during analysis
+     • lines 27-27 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_190.tsx (~18.2% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 21-22 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_198.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_200.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_225.ts (~22.2% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-5 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_23.tsx (~5.9% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 29-29 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_230.ts (~10.0% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_233.ts (~7.1% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_234.ts (~100.0% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-9 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_267.ts (~6.2% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 30-30 due to exception "PartialParsing" raised during analysis
+     • lines 30-30 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_270.ts (~9.1% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_271.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_30.tsx (~34.8% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 28-28 due to exception "PartialParsing" raised during analysis
+     • lines 28-28 due to exception "PartialParsing" raised during analysis
+     • lines 33-33 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 35-35 due to exception "PartialParsing" raised during analysis
+     • lines 36-37 due to exception "PartialParsing" raised during analysis
+     • lines 41-42 due to exception "PartialParsing" raised during analysis
+     • lines 43-45 due to exception "PartialParsing" raised during analysis
+     • lines 45-45 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_321.ts (~71.4% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-2 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_330.ts (~88.9% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-8 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_335.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_344.ts (~23.1% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_345.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_352.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_36.ts (~72.7% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_366.ts (~6.2% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_375.ts (~4.8% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_377.ts (~99.9% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 7-8 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 9-10 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 11-12 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 13-14 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 20-20 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+     • lines 22-22 due to exception "PartialParsing" raised during analysis
+     • lines 22-22 due to exception "PartialParsing" raised during analysis
+     • lines 22-22 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 24-24 due to exception "PartialParsing" raised during analysis
+     • lines 24-24 due to exception "PartialParsing" raised during analysis
+     • lines 25-25 due to exception "PartialParsing" raised during analysis
+     • lines 26-26 due to exception "PartialParsing" raised during analysis
+     • lines 26-26 due to exception "PartialParsing" raised during analysis
+     • lines 27-27 due to exception "PartialParsing" raised during analysis
+     • lines 28-28 due to exception "PartialParsing" raised during analysis
+     • lines 28-28 due to exception "PartialParsing" raised during analysis
+     • lines 29-29 due to exception "PartialParsing" raised during analysis
+     • lines 30-30 due to exception "PartialParsing" raised during analysis
+     • lines 30-30 due to exception "PartialParsing" raised during analysis
+     • lines 31-31 due to exception "PartialParsing" raised during analysis
+     • lines 32-32 due to exception "PartialParsing" raised during analysis
+     • lines 32-32 due to exception "PartialParsing" raised during analysis
+     • lines 33-33 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 35-35 due to exception "PartialParsing" raised during analysis
+     • lines 36-36 due to exception "PartialParsing" raised during analysis
+     • lines 36-36 due to exception "PartialParsing" raised during analysis
+     • lines 37-37 due to exception "PartialParsing" raised during analysis
+     • lines 38-38 due to exception "PartialParsing" raised during analysis
+     • lines 38-38 due to exception "PartialParsing" raised during analysis
+     • lines 39-39 due to exception "PartialParsing" raised during analysis
+     • lines 40-40 due to exception "PartialParsing" raised during analysis
+     • lines 40-40 due to exception "PartialParsing" raised during analysis
+     • lines 41-41 due to exception "PartialParsing" raised during analysis
+     • lines 42-42 due to exception "PartialParsing" raised during analysis
+     • lines 42-42 due to exception "PartialParsing" raised during analysis
+     • lines 43-43 due to exception "PartialParsing" raised during analysis
+     • lines 44-44 due to exception "PartialParsing" raised during analysis
+     • lines 44-44 due to exception "PartialParsing" raised during analysis
+     • lines 45-45 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_385.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_415.ts (~50.0% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_417.ts (~12.5% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_423.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_435.ts (~14.3% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_437.ts (~95.0% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-5 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 9-11 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 15-17 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_440.ts (~57.1% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-7 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_459.ts (~80.0% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_504.ts (~11.1% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_548.ts (~14.3% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_550.ts (~33.3% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_551.ts (~33.3% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_555.ts (~42.9% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 5-7 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_556.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_557.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_560.ts (~30.0% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 3-5 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_561.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_563.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_566.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_580.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_585.ts (~16.7% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_587.ts (~99.9% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 1-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-6 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_588.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_592.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_595.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_603.ts (~11.8% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-2 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_605.ts (~2.9% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_617.ts (~8.3% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_620.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_622.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_625.ts (~57.1% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-3 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_63.ts (~57.1% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-7 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_652.ts (~16.7% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_653.ts (~28.6% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-3 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_654.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_655.ts (~16.7% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_656.ts (~20.0% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_658.ts (~50.0% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_659.ts (~16.7% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_668.ts (~50.0% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 5-8 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_684.ts (~99.9% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_686.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_690.ts (~40.0% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_691.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_692.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_697.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_710.ts (~33.3% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 7-9 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_711.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_714.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_737.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_739.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_740.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_742.ts (~71.4% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 6-7 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_743.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_744.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_745.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_753.ts (~16.7% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_754.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_76.tsx (~23.1% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 7-9 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_764.ts (~88.5% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-26 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_770.ts (~94.1% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 20-20 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+     • lines 22-22 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 24-24 due to exception "PartialParsing" raised during analysis
+     • lines 25-25 due to exception "PartialParsing" raised during analysis
+     • lines 26-26 due to exception "PartialParsing" raised during analysis
+     • lines 27-27 due to exception "PartialParsing" raised during analysis
+     • lines 28-28 due to exception "PartialParsing" raised during analysis
+     • lines 29-29 due to exception "PartialParsing" raised during analysis
+     • lines 30-30 due to exception "PartialParsing" raised during analysis
+     • lines 31-31 due to exception "PartialParsing" raised during analysis
+     • lines 32-32 due to exception "PartialParsing" raised during analysis
+     • lines 33-33 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 35-35 due to exception "PartialParsing" raised during analysis
+     • lines 36-36 due to exception "PartialParsing" raised during analysis
+     • lines 37-37 due to exception "PartialParsing" raised during analysis
+     • lines 38-38 due to exception "PartialParsing" raised during analysis
+     • lines 39-39 due to exception "PartialParsing" raised during analysis
+     • lines 40-40 due to exception "PartialParsing" raised during analysis
+     • lines 41-41 due to exception "PartialParsing" raised during analysis
+     • lines 42-42 due to exception "PartialParsing" raised during analysis
+     • lines 43-43 due to exception "PartialParsing" raised during analysis
+     • lines 44-44 due to exception "PartialParsing" raised during analysis
+     • lines 45-45 due to exception "PartialParsing" raised during analysis
+     • lines 46-46 due to exception "PartialParsing" raised during analysis
+     • lines 47-47 due to exception "PartialParsing" raised during analysis
+     • lines 48-48 due to exception "PartialParsing" raised during analysis
+     • lines 49-49 due to exception "PartialParsing" raised during analysis
+     • lines 50-50 due to exception "PartialParsing" raised during analysis
+     • lines 51-51 due to exception "PartialParsing" raised during analysis
+     • lines 52-52 due to exception "PartialParsing" raised during analysis
+     • lines 53-53 due to exception "PartialParsing" raised during analysis
+     • lines 54-54 due to exception "PartialParsing" raised during analysis
+     • lines 55-55 due to exception "PartialParsing" raised during analysis
+     • lines 56-56 due to exception "PartialParsing" raised during analysis
+     • lines 57-57 due to exception "PartialParsing" raised during analysis
+     • lines 58-58 due to exception "PartialParsing" raised during analysis
+     • lines 59-59 due to exception "PartialParsing" raised during analysis
+     • lines 60-60 due to exception "PartialParsing" raised during analysis
+     • lines 61-61 due to exception "PartialParsing" raised during analysis
+     • lines 62-62 due to exception "PartialParsing" raised during analysis
+     • lines 63-63 due to exception "PartialParsing" raised during analysis
+     • lines 64-64 due to exception "PartialParsing" raised during analysis
+     • lines 65-65 due to exception "PartialParsing" raised during analysis
+     • lines 66-66 due to exception "PartialParsing" raised during analysis
+     • lines 67-67 due to exception "PartialParsing" raised during analysis
+     • lines 68-68 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+     • lines 70-70 due to exception "PartialParsing" raised during analysis
+     • lines 71-71 due to exception "PartialParsing" raised during analysis
+     • lines 72-72 due to exception "PartialParsing" raised during analysis
+     • lines 73-73 due to exception "PartialParsing" raised during analysis
+     • lines 77-77 due to exception "PartialParsing" raised during analysis
+     • lines 78-78 due to exception "PartialParsing" raised during analysis
+     • lines 79-79 due to exception "PartialParsing" raised during analysis
+     • lines 80-80 due to exception "PartialParsing" raised during analysis
+     • lines 81-81 due to exception "PartialParsing" raised during analysis
+     • lines 82-82 due to exception "PartialParsing" raised during analysis
+     • lines 83-83 due to exception "PartialParsing" raised during analysis
+     • lines 84-84 due to exception "PartialParsing" raised during analysis
+     • lines 85-85 due to exception "PartialParsing" raised during analysis
+     • lines 86-86 due to exception "PartialParsing" raised during analysis
+     • lines 87-87 due to exception "PartialParsing" raised during analysis
+     • lines 88-88 due to exception "PartialParsing" raised during analysis
+     • lines 89-89 due to exception "PartialParsing" raised during analysis
+     • lines 90-90 due to exception "PartialParsing" raised during analysis
+     • lines 91-91 due to exception "PartialParsing" raised during analysis
+     • lines 92-92 due to exception "PartialParsing" raised during analysis
+     • lines 93-93 due to exception "PartialParsing" raised during analysis
+     • lines 94-94 due to exception "PartialParsing" raised during analysis
+     • lines 95-95 due to exception "PartialParsing" raised during analysis
+     • lines 96-96 due to exception "PartialParsing" raised during analysis
+     • lines 97-97 due to exception "PartialParsing" raised during analysis
+     • lines 98-98 due to exception "PartialParsing" raised during analysis
+     • lines 99-99 due to exception "PartialParsing" raised during analysis
+     • lines 100-100 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_771.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_772.ts (~50.0% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_773.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_775.ts (~99.9% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 7-8 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 8-9 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 13-14 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 18-19 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 20-20 due to exception "PartialParsing" raised during analysis
+     • lines 22-22 due to exception "PartialParsing" raised during analysis
+     • lines 22-22 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_784.ts (~44.4% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_806.ts (~88.5% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-26 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_814.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_815.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_816.ts (~37.5% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_817.ts (~16.7% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_818.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_819.ts
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_825.ts (~21.1% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 16-16 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_829.ts (~65.0% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 15-20 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_830.ts (~22.2% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 20-20 due to exception "PartialParsing" raised during analysis
+     • lines 32-32 due to exception "PartialParsing" raised during analysis
+     • lines 33-33 due to exception "PartialParsing" raised during analysis
+     • lines 34-34 due to exception "PartialParsing" raised during analysis
+     • lines 39-39 due to exception "PartialParsing" raised during analysis
+     • lines 40-40 due to exception "PartialParsing" raised during analysis
+     • lines 43-44 due to exception "PartialParsing" raised during analysis
+     • lines 52-52 due to exception "PartialParsing" raised during analysis
+     • lines 57-57 due to exception "PartialParsing" raised during analysis
+     • lines 70-70 due to exception "PartialParsing" raised during analysis
+     • lines 72-72 due to exception "PartialParsing" raised during analysis
+     • lines 83-83 due to exception "PartialParsing" raised during analysis
+     • lines 90-90 due to exception "PartialParsing" raised during analysis
+     • lines 92-92 due to exception "PartialParsing" raised during analysis
+     • lines 103-103 due to exception "PartialParsing" raised during analysis
+     • lines 122-122 due to exception "PartialParsing" raised during analysis
+     • lines 124-124 due to exception "PartialParsing" raised during analysis
+     • lines 128-128 due to exception "PartialParsing" raised during analysis
+     • lines 147-147 due to exception "PartialParsing" raised during analysis
+     • lines 149-149 due to exception "PartialParsing" raised during analysis
+     • lines 160-160 due to exception "PartialParsing" raised during analysis
+     • lines 179-179 due to exception "PartialParsing" raised during analysis
+     • lines 181-181 due to exception "PartialParsing" raised during analysis
+     • lines 185-185 due to exception "PartialParsing" raised during analysis
+     • lines 188-188 due to exception "PartialParsing" raised during analysis
+     • lines 189-189 due to exception "PartialParsing" raised during analysis
+     • lines 192-192 due to exception "PartialParsing" raised during analysis
+     • lines 194-194 due to exception "PartialParsing" raised during analysis
+     • lines 200-200 due to exception "PartialParsing" raised during analysis
+     • lines 202-202 due to exception "PartialParsing" raised during analysis
+     • lines 202-202 due to exception "PartialParsing" raised during analysis
+     • lines 202-203 due to exception "PartialParsing" raised during analysis
+     • lines 204-216 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_832.ts (~22.9% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 14-17 due to exception "PartialParsing" raised during analysis
+     • lines 44-48 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_833.ts (~8.7% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 20-20 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_834.ts (~15.7% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-5 due to exception "PartialParsing" raised during analysis
+     • lines 36-38 due to exception "PartialParsing" raised during analysis
+     • lines 48-48 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_836.ts (~28.6% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippet_javascript_typescript_E_tempfiles/ts_single_snippet_javascript_typescript_E_837.ts (~23.3% of
+     lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-5 due to exception "PartialParsing" raised during analysis
+     • lines 39-41 due to exception "PartialParsing" raised during analysis
+     • lines 41-43 due to exception "PartialParsing" raised during analysis
+
+                
+                
+┌──────────────┐
+│ Scan Summary │
+└──────────────┘
+✅ Scan completed successfully.
+ • Findings: 188 (188 blocking)
+ • Rules run: 456
+ • Targets scanned: 865
+ • Parsed lines: ~98.0%
+ • No ignore information available
+Ran 456 rules on 865 files: 188 findings.
+
+A new version of Semgrep is available. See https://semgrep.dev/docs/upgrading
+
+📢 Too many findings? Try Semgrep Pro for more powerful queries and less noise.
+   See https://sg.run/false-positives.
+Not sending pseudonymous metrics since metrics are configured to OFF, registry usage is True, and login status is False
+Total lines: 865, Total files: 865, Total batches: 1
+Processing batch 1/1
+Running Semgrep analysis on ts_single_snippet_javascript_typescript_E_tempfiles and saving results to ts_single_snippet_javascript_typescript_E_semgrep_results_batch_1.json...
+Total execution time: 112.55 seconds (1.88 minutes)
+
+Detailed timings per batch:
+Batch 1: Semgrep time: 110.78 s, Batch cleanup time: 0.05 s

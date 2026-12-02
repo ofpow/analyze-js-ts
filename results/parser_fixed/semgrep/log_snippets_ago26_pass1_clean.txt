@@ -1,0 +1,24 @@
+written snippets_ago26_pass1.csv
+
+javascript (original label): 4756 single snippets
+   excluded:document                             25
+   excluded:markup                               1
+   excluded:prose                                8
+   excluded:terminal_or_log                      2
+   javascript                                    4669
+   step:balance_brackets                         19
+   step:extract_script_block                     18
+   step:observable_to_js                         103
+   step:relabel_javascript_to_typescript         51
+   step:strip_line_numbers_dot                   2
+   step:wrap_class                               68
+   step:wrap_object                              10
+   typescript                                    51
+
+typescript (original label): 1570 single snippets
+   excluded:document                             12
+   excluded:prose                                5
+   step:balance_brackets                         7
+   step:extract_script_block                     3
+   step:wrap_class                               52
+   typescript                                    1553

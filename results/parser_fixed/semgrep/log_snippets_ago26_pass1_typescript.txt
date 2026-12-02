@@ -1,0 +1,605 @@
+running 2222 rules from 17 configs
+Rules:
+<SKIPPED DATA (too many entries; use --max-log-list-entries)>
+               
+               
+┌─────────────┐
+│ Scan Status │
+└─────────────┘
+  Scanning 1604 files with 2222 Code rules:
+                                                                                                                        
+  Language      Rules   Files          Origin      Rules                                                                
+ ─────────────────────────────        ───────────────────                                                               
+  ts              388    1604          Community    2221                                                                
+  <multilang>      68    1604          Custom          1                                                                
+                                                                                                                        
+SCA findings adjustment: No SCA rules to adjust
+
+========================================
+Files skipped:
+========================================
+
+  Always skipped by Semgrep:
+
+   • <none>
+
+  Skipped by .gitignore:
+  (Disabled with --no-git-ignore)
+
+   • <none>
+
+  Skipped by .semgrepignore:
+  - https://semgrep.dev/docs/ignoring-files-folders-code/#understand-semgrep-defaults
+
+   • <none>
+
+  Skipped by --include patterns:
+
+   • <none>
+
+  Skipped by --exclude patterns:
+
+   • <none>
+
+  Files that couldn't be accessed:
+
+   • <none>
+
+  Skipped by limiting to files smaller than 1000000 bytes:
+  (Adjust with the --max-target-bytes flag)
+
+   • <none>
+
+  Partially analyzed due to parsing or internal Semgrep errors
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1002.tsx (~1.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1003.tsx (~0.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1045.ts (~62.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-6 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1057.tsx (~25.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 13-14 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 21-22 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1082.ts
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1160.ts (~8.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 5-6 due to exception "PartialParsing" raised during analysis
+     • lines 35-35 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1307.ts (~100.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-11 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1316.ts (~12.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1320.ts (~14.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1342.ts (~18.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 8-8 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1372.tsx (~20.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 15-15 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1398.ts (~41.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 8-12 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1410.ts (~10.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1417.tsx (~33.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1423.ts
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1432.tsx (~90.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-11 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1433.ts (~63.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1442.ts (~54.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-6 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1446.ts (~57.1% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1476.ts (~99.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1477.ts (~4.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1490.ts (~50.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 14-14 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 20-20 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+     • lines 22-22 due to exception "PartialParsing" raised during analysis
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 24-24 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1491.ts (~22.2% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1492.ts (~12.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1503.ts (~100.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-24 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1513.ts (~12.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_152.ts (~2.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1579.ts
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1580.ts (~99.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 4-7 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 10-12 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 12-13 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 13-15 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 19-22 due to exception "PartialParsing" raised during analysis
+     • lines 24-24 due to exception "PartialParsing" raised during analysis
+     • lines 25-25 due to exception "PartialParsing" raised during analysis
+     • lines 25-28 due to exception "PartialParsing" raised during analysis
+     • lines 30-31 due to exception "PartialParsing" raised during analysis
+     • lines 31-32 due to exception "PartialParsing" raised during analysis
+     • lines 32-32 due to exception "PartialParsing" raised during analysis
+     • lines 32-35 due to exception "PartialParsing" raised during analysis
+     • lines 38-39 due to exception "PartialParsing" raised during analysis
+     • lines 39-39 due to exception "PartialParsing" raised during analysis
+     • lines 39-42 due to exception "PartialParsing" raised during analysis
+     • lines 43-46 due to exception "PartialParsing" raised during analysis
+     • lines 46-47 due to exception "PartialParsing" raised during analysis
+     • lines 48-48 due to exception "PartialParsing" raised during analysis
+     • lines 49-49 due to exception "PartialParsing" raised during analysis
+     • lines 52-52 due to exception "PartialParsing" raised during analysis
+     • lines 55-55 due to exception "PartialParsing" raised during analysis
+     • lines 56-56 due to exception "PartialParsing" raised during analysis
+     • lines 56-59 due to exception "PartialParsing" raised during analysis
+     • lines 62-62 due to exception "PartialParsing" raised during analysis
+     • lines 63-63 due to exception "PartialParsing" raised during analysis
+     • lines 63-63 due to exception "PartialParsing" raised during analysis
+     • lines 63-66 due to exception "PartialParsing" raised during analysis
+     • lines 68-68 due to exception "PartialParsing" raised during analysis
+     • lines 68-68 due to exception "PartialParsing" raised during analysis
+     • lines 68-68 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1583.ts
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1584.ts (~99.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 4-7 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 10-12 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 12-13 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 13-15 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 18-18 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 19-19 due to exception "PartialParsing" raised during analysis
+     • lines 19-22 due to exception "PartialParsing" raised during analysis
+     • lines 24-24 due to exception "PartialParsing" raised during analysis
+     • lines 25-25 due to exception "PartialParsing" raised during analysis
+     • lines 25-28 due to exception "PartialParsing" raised during analysis
+     • lines 30-31 due to exception "PartialParsing" raised during analysis
+     • lines 31-32 due to exception "PartialParsing" raised during analysis
+     • lines 32-32 due to exception "PartialParsing" raised during analysis
+     • lines 32-35 due to exception "PartialParsing" raised during analysis
+     • lines 38-39 due to exception "PartialParsing" raised during analysis
+     • lines 39-39 due to exception "PartialParsing" raised during analysis
+     • lines 39-42 due to exception "PartialParsing" raised during analysis
+     • lines 43-46 due to exception "PartialParsing" raised during analysis
+     • lines 46-47 due to exception "PartialParsing" raised during analysis
+     • lines 48-48 due to exception "PartialParsing" raised during analysis
+     • lines 49-49 due to exception "PartialParsing" raised during analysis
+     • lines 52-52 due to exception "PartialParsing" raised during analysis
+     • lines 55-55 due to exception "PartialParsing" raised during analysis
+     • lines 56-56 due to exception "PartialParsing" raised during analysis
+     • lines 56-59 due to exception "PartialParsing" raised during analysis
+     • lines 62-62 due to exception "PartialParsing" raised during analysis
+     • lines 63-63 due to exception "PartialParsing" raised during analysis
+     • lines 63-63 due to exception "PartialParsing" raised during analysis
+     • lines 63-66 due to exception "PartialParsing" raised during analysis
+     • lines 68-68 due to exception "PartialParsing" raised during analysis
+     • lines 68-68 due to exception "PartialParsing" raised during analysis
+     • lines 68-68 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+     • lines 69-69 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1591.ts (~12.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_1604.ts
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_192.tsx (~28.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_197.tsx (~0.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 107-107 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_198.tsx (~0.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 89-89 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_233.ts (~11.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_234.ts (~16.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_318.tsx (~100.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-23 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_341.tsx (~100.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-10 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_363.tsx (~2.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 36-36 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_364.tsx (~1.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 72-72 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_405.ts (~22.2% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-3 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_406.ts (~45.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_416.ts
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_417.ts
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_418.ts
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_496.ts (~7.1% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_555.tsx (~88.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-9 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_57.ts (~28.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_571.ts (~1.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_589.ts (~60.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+     • lines 17-33 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_590.ts (~16.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_594.ts (~100.0% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_61.tsx (~62.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_615.tsx (~14.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 23-23 due to exception "PartialParsing" raised during analysis
+     • lines 24-24 due to exception "PartialParsing" raised during analysis
+     • lines 27-28 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_710.tsx (~1.1% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 72-72 due to exception "PartialParsing" raised during analysis
+     • lines 73-73 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_728.ts (~66.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 1-1 due to exception "PartialParsing" raised during analysis
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_813.ts
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_817.ts (~43.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 3-3 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 12-12 due to exception "PartialParsing" raised during analysis
+     • lines 13-13 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+     • lines 21-21 due to exception "PartialParsing" raised during analysis
+     • lines 24-24 due to exception "PartialParsing" raised during analysis
+     • lines 27-29 due to exception "PartialParsing" raised during analysis
+     • lines 31-31 due to exception "PartialParsing" raised during analysis
+     • lines 32-32 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_89.ts
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_903.tsx (~0.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 218-218 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_909.ts
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_912.ts (~57.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 11-19 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_973.ts (~26.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_snippets_ago26_pass1_tempfiles/ts_single_snippets_ago26_pass1_974.ts (~26.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 4-4 due to exception "PartialParsing" raised during analysis
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+     • lines 6-6 due to exception "PartialParsing" raised during analysis
+     • lines 7-7 due to exception "PartialParsing" raised during analysis
+     • lines 10-10 due to exception "PartialParsing" raised during analysis
+
+                
+                
+┌──────────────┐
+│ Scan Summary │
+└──────────────┘
+✅ Scan completed successfully.
+ • Findings: 1095 (1095 blocking)
+ • Rules run: 456
+ • Targets scanned: 1604
+ • Parsed lines: ~99.6%
+ • No ignore information available
+Ran 456 rules on 1604 files: 1095 findings.
+
+A new version of Semgrep is available. See https://semgrep.dev/docs/upgrading
+
+📢 Too many findings? Try Semgrep Pro for more powerful queries and less noise.
+   See https://sg.run/false-positives.
+Not sending pseudonymous metrics since metrics are configured to OFF, registry usage is True, and login status is False
+Total lines: 1604, Total files: 1604, Total batches: 1
+Processing batch 1/1
+Running Semgrep analysis on ts_single_snippets_ago26_pass1_tempfiles and saving results to ts_single_snippets_ago26_pass1_semgrep_results_batch_1.json...
+Total execution time: 319.91 seconds (5.33 minutes)
+
+Detailed timings per batch:
+Batch 1: Semgrep time: 312.05 s, Batch cleanup time: 0.08 s

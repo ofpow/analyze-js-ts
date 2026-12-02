@@ -1,0 +1,38 @@
+Semgrep files: 1 | scanned: 563 | errors: 122 | findings (CWE, dedup): 114
+
+[1] Error bias - features over-represented in snippets Semgrep could not analyze (q<0.05):
+  none
+
+[2] By highest ES version used:
+max_es_version  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+          none        174               0.408         103       0.0194             1.33          11
+        ES2015        242               0.132         210        0.205             14.9          13
+        ES2016          2                 0.5           1            1             6.41         122
+        ES2017         96              0.0729          89        0.191               13          15
+        ES2018         18               0.167          15        0.333             4.04          29
+        ES2019          3               0.333           2            0                0         162
+        ES2020         18              0.0556          17        0.176              2.9          22
+        ES2021          4                   1           0          NaN              NaN          32
+        ES2022          5                 0.2           4          0.5             5.08          28
+        ES2024          1                   1           0          NaN              NaN           9
+
+[2b] By era:
+     es_era  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+ES2015-2016        244               0.135         211        0.209             14.6          13
+ES2017-2019        117               0.094         106        0.208             8.67          17
+    ES2020+         28                0.25          21        0.238              3.5          24
+ pre-ES2015        174               0.408         103       0.0194             1.33          11
+
+[2c] By content kind (non-'code' snippets are likely not JS):
+content_kind  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+        code        563               0.217         441        0.166             9.59          13
+
+[3] Strongest positive associations feature -> rule (q<0.05, OR>1):
+                                               target        feature es_version  n_both  odds_ratio  odds_ratio_adj_loc     q_bh
+javascript-crypto-rule-node_insecure_random_generator      let_const     ES2015      12          16                 NaN   0.0461
+                       node_insecure_random_generator      let_const     ES2015      12          16                 NaN   0.0461
+                              detect-object-injection arrow_function     ES2015      42        15.2                10.4 8.82e-11
+                              detect-object-injection      let_const     ES2015      44        12.8                9.14 1.69e-06
+                              detect-object-injection         for_of     ES2015       8        5.81                4.66   0.0136
+
+All tables written to feature_analysis/

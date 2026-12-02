@@ -207,3 +207,119 @@ Use these to check your run. Small differences are expected if your JSONs were p
 | issues — merged_noOI | 710 | 1281 | 134 | 228 |
 
 `scanned` must match exactly: it depends only on the CSV and the mode. If it does not, the JSON comes from a different CSV or configuration.
+
+---
+
+## Cleaning snippets before Semgrep — scenario E (`run_scenario_e.sh`)
+
+Many snippets are not code the model wrote but tool output around it: files read with line numbers (`  12→`), `cat -n` results after an edit, `grep -n` output, diffs, terminal sessions, `<system-reminder>` blocks, anonymisation placeholders (`<AWS_SECRET_REDACTED>`), Observable notebooks, Vue components, and output the dataset truncated (`...[truncated]`). Semgrep fails on these, which inflates the error rate (agentic JS: 64%).
+
+The reported tables use **scenario E**: clean the snippets, then exclude (1) snippets the dataset truncated and (2) snippets whose Semgrep error is classified as non-code. Broken but real code (fragments, pseudo-code such as `x: ?`, incomplete JSX) is kept and counts as a Semgrep error.
+
+```bash
+bash scripts/run_scenario_e.sh snippet_javascript_typescript.csv work/      # two Semgrep passes
+bash scripts/run_from_json.sh work/snippet_javascript_typescript_E.csv work/
+```
+
+- `clean_snippets.py`: cleaning and repair (its docstring lists every step). Each step applied to a snippet is recorded in the `cleaning` column; excluded snippets get `linguaggio = excluded` and a reason in `excluded_reason`. Options: `--exclude-truncated`, `--exclude-list`.
+- `classify_semgrep_errors.py`: classifies the snippets Semgrep could not parse (timeout, truncated, non_code, incomplete, unexplained). The categories are heuristic and roughly half of the errors stay `unexplained`: check a sample by hand before quoting shares.
+
+Results (Semgrep 1.181.0, single snippets, merged counting; `def/an` = defective / snippets analysed without errors):
+
+| | scanned | errors | defective | def/an | def/an without detect-object-injection |
+|---|---|---|---|---|---|
+| Agentic JS — original | 1140 | 64.0% | 6.3% | 17.6% | 9.3% |
+| Agentic JS — scenario E | 563 | 21.7% | 13.0% | 16.6% | 8.6% |
+| Agentic TS — original | 966 | 38.5% | 5.7% | 9.3% | 3.5% |
+| Agentic TS — scenario E | 865 | 12.7% | 8.2% | 9.4% | 4.0% |
+| Chat JS — original | 4756 | 7.3% | 21.1% | 22.8% | 12.7% |
+| Chat JS — scenario E | 4651 | 3.4% | 22.2% | 22.9% | 12.5% |
+| Chat TS — original | 1570 | 8.9% | 15.5% | 17.0% | 8.0% |
+| Chat TS — scenario E | 1602 | 4.0% | 16.2% | 16.9% | 8.3% |
+
+Use `def/an` to compare datasets: `defective / scanned` moves with the error rate, `def/an` does not. Scanned counts change because snippets are excluded and some move between JavaScript and TypeScript. Chat JS still has 9 files (0.2%) with rule timeouts (`regex_dos`, `node_ssrf` on 13–24 KB files): valid code that the table script counts as errors. Multi-snippet rows are not cleaned.
+
+Results: `results/agentic/results_agentic_parser_fixed/`, `results/chat/results_chat_parser_fixed/` (with `*_pass1_semgrep_errors_classified.csv`, the classification that drove the exclusions).
+
+## Function-level data and ES era charts
+
+- `extract_functions_top_level.py <csv>` writes `extracted_functions.csv`: one row per top-level function, with its tree-sitter type in `tipo_funzione`.
+- `function_types.py <extracted_functions.csv> <results_folder>` saves those types next to the `extract_js_features.py` output (`*_function_types.csv`), so results can be split by function kind without committing the large CSV.
+- `es_era_distribution.py` (no arguments) computes the ES era distribution of every dataset from the `*_snippets.csv` files and writes `results/es_era_{snippets,functions,functions_keyword}.csv`. The Typst charts `results/code-age*.typ` read these CSVs: never type the numbers by hand.
+
+## ES eras on the full CodeSearchNet dataset
+
+`csn_full_eras.py` runs the `extract_js_features.py` detector on all 138,155
+functions of `Nan-Do/code-search-net-javascript` (the two parquet files in
+`data/train-0000{0,1}-of-00002-*.parquet` on HuggingFace, kept locally in
+`data/csn_full/`, gitignored) and writes one row per function with `es_era`
+(default detector) and `es_era_strict` (`--strict-builtins`).
+
+`--strict-builtins` stops built-ins recognised only by name from raising the
+ES version: methods on any receiver (`.union`, `.replaceAll`, `.at`, `.finally`, ...)
+and `Promise.try` / `Promise.any` / `RegExp.escape`, which Bluebird and polyfills
+defined before ES2021–ES2025. CodeSearchNet is from 2019, so there these names are
+library methods. The AI datasets keep the default detector.
+
+```bash
+python3 scripts/csn_full_eras.py data/csn_full/csn_full_eras.csv data/csn_full/*.parquet
+```
+
+| `es_era_strict` | functions | % | repositories |
+|---|---:|---:|---:|
+| pre-ES2015 | 110,041 | 79.65 | |
+| ES2015–2016 | 25,733 | 18.63 | |
+| ES2017–2019 | 2,356 | 1.71 | 813 |
+| ES2020+ | 25 | 0.02 | 17 |
+
+### Era-balanced human sample
+
+```bash
+python3 scripts/csn_balanced_sample.py data/csn_full/csn_full_eras.csv data/csn_balanced/csn_balanced.csv data/csn_full/*.parquet
+(cd data/csn_balanced && python3 ../../scripts/run_semgrep_js.py csn_balanced.csv javascript single)
+python3 scripts/csn_balanced_analysis.py data/csn_balanced/csn_balanced.csv \
+    data/csn_balanced/js_single_csn_balanced_semgrep_results_batch_1.json data/dashboard/csn_balanced.json
+```
+
+1,655 functions per era (ES2017–2019: all, at most 5 per repository; older eras:
+same count, at most 5 per repository, matched on the LOC deciles of ES2017–2019 and
+capped at its longest function, 540 lines) plus the 18 parseable ES2020+ functions.
+Models use standard errors clustered by repository.
+
+## English presentation
+
+`cleaning_stats.py` writes `data/dashboard/cleaning.json` (errors per cleaning stage,
+snippets touched by each step, classification of the remaining errors, full
+CodeSearchNet eras); `build_presentation_en.js` builds
+`results/presentation_scenarioE_en.pptx` from it and the dashboard JSON files.
+
+## Function-level dataset and viewer
+
+One row per scanned function, split into chat, agentic and human, with the language,
+the Semgrep findings (rule, CWE, lines) and the ECMAScript constructs (version, era, lines):
+
+```bash
+python3 scripts/build_function_dataset.py results/function_dataset
+open results/function_dataset/viewer.html      # Italian
+open results/function_dataset/viewer_en.html   # English
+```
+
+- chat / agentic: the scenario E snippets split into their outermost functions
+  (tree-sitter); each finding goes to the function that contains its first line.
+  Anonymous inline callbacks that are a single expression or one line
+  (`.then(res => res.json())`) are left out: they are not units comparable to a
+  CodeSearchNet function. The code shown is the exact text of the function.
+  Findings outside every function and snippets without functions are not included
+  (counts in `summary.json`).
+- human: the era-balanced CodeSearchNet sample (`csn_balanced_sample.py`), already one
+  function per scanned unit. The code of the CodeSearchNet test split is not stored
+  locally, so it is not included.
+- Each finding lists the ES constructs tied to it: `es_on_lines` (a construct of at
+  most 3 lines touching the finding's lines, or the first line of a longer one) and
+  `es_enclosing` (a longer construct containing it, e.g. an async function). This is
+  co-location, not causation. The viewer's "CWEs and ES constructs" panel summarises
+  it per CWE for the current filters.
+- Outputs: `functions_{chat,agentic,human}.csv`, `findings.csv` (one row per finding,
+  lines relative to the function), `summary.json`, `data.js` + `viewer.html` /
+  `viewer_en.html` (same page in Italian and English; open locally, no server needed;
+  `data.js` must stay next to the pages).

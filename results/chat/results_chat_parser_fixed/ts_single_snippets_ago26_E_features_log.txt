@@ -1,0 +1,46 @@
+1602 snippets (typescript, single)
+tree-sitter parse errors: 89 (5.56%) - features are still extracted from the valid parts
+
+Snippets by highest ES version used:
+  none       114 (7.1%)
+  ES2015     614 (38.3%)
+  ES2017     375 (23.4%)
+  ES2018      74 (4.6%)
+  ES2019      50 (3.1%)
+  ES2020     220 (13.7%)
+  ES2021       5 (0.3%)
+  ES2022     139 (8.7%)
+  ES2025      11 (0.7%)
+
+Snippets by era:
+  ES2015-2016     614 (38.3%)
+  ES2017-2019     499 (31.1%)
+  ES2020+         375 (23.4%)
+  pre-ES2015      114 (7.1%)
+
+Content kind (non-'code' = probably not JS, mislabelled in the dataset):
+  code           1599 (99.8%)
+  shell_like        1 (0.1%)
+  json              1 (0.1%)
+  html_like         1 (0.1%)
+
+Most imported modules:
+  react                     251
+  next                      93
+  react-native              51
+  @nestjs/common            42
+  react-router-dom          42
+  fs                        31
+  @jest/globals             29
+  @angular/core             28
+  path                      24
+  axios                     24
+  express                   21
+  typeorm                   18
+  http                      16
+  mongoose                  15
+  expo-battery              14
+
+Written: ./ts_single_snippets_ago26_E_features_long.csv
+         ./ts_single_snippets_ago26_E_snippets.csv
+         ./ts_single_snippets_ago26_E_feature_catalog.csv

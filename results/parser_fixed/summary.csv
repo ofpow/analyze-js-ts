@@ -1,0 +1,13 @@
+dataset,language,stage,scanned,errors,error_rate,analysed,defective,def_an,defective_no_oi,def_an_no_oi
+Agentic,JS,original,1140,730,0.6404,410,72,0.1756,38,0.0927
+Agentic,JS,cleaned (pass 1),579,138,0.2383,441,73,0.1655,38,0.0862
+Agentic,JS,scenario E,563,122,0.2167,441,73,0.1655,38,0.0862
+Agentic,TS,original,966,372,0.3851,594,55,0.0926,21,0.0354
+Agentic,TS,cleaned (pass 1),868,113,0.1302,755,71,0.094,30,0.0397
+Agentic,TS,scenario E,865,110,0.1272,755,71,0.094,30,0.0397
+Chat,JS,original,4756,348,0.0732,4408,1003,0.2275,560,0.127
+Chat,JS,cleaned (pass 1),4669,178,0.0381,4491,1027,0.2287,560,0.1247
+Chat,JS,scenario E,4651,156,0.0335,4495,1031,0.2294,564,0.1255
+Chat,TS,original,1570,140,0.0892,1430,243,0.1699,114,0.0797
+Chat,TS,cleaned (pass 1),1604,66,0.0411,1538,260,0.1691,127,0.0826
+Chat,TS,scenario E,1602,64,0.04,1538,260,0.1691,127,0.0826

@@ -1,0 +1,5 @@
+semgrep_error_type,n_snippets
+PartialParsing,124
+Syntax error,19
+Timeout,9
+Other syntax error,4
