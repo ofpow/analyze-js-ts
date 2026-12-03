@@ -1,0 +1,21 @@
+riga_id,linguaggio,snippet_id,semgrep_error_type,error_line,category,group
+aidev_30526,javascript,337,Syntax error,1,unexplained,unexplained
+aidevjs_4770,javascript,1033,Timeout,,timeout,timeout
+aidevjs_5693,javascript,1119,Timeout,,timeout,timeout
+aidevjs_7010,javascript,1245,Timeout,,timeout,timeout
+aidevjs_7285,javascript,1267,Timeout,,timeout,timeout
+aidevjs_7484,javascript,1292,Timeout,,timeout,timeout
+aidevjs_7739,javascript,1319,Timeout,,timeout,timeout
+aidevjs_10824,javascript,1645,Timeout,,timeout,timeout
+aidevjs_12237,javascript,1815,Timeout,,timeout,timeout
+aidev_22069,javascript,237,Timeout,,timeout,timeout
+aidev_31890,javascript,351,Timeout,,timeout,timeout
+aidevjs_2100,javascript,738,Timeout,,timeout,timeout
+aidevjs_2469,javascript,780,Timeout,,timeout,timeout
+aidevjs_2514,javascript,794,Timeout,,timeout,timeout
+aidevjs_4075,javascript,950,Timeout,,timeout,timeout
+aidevjs_9388,javascript,1453,PartialParsing,2,unexplained,unexplained
+aidevjs_275,javascript,546,PartialParsing,17,unexplained,unexplained
+aidevjs_1446,javascript,694,PartialParsing,2,ts_syntax_in_js,incomplete
+aidevjs_3454,javascript,902,PartialParsing,731,jsx_fragment,incomplete
+aidevjs_4284,javascript,982,PartialParsing,56,unexplained,unexplained

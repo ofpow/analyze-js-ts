@@ -1,0 +1,47 @@
+written agentic_steps_pass1.csv
+
+javascript (original label): 3869 single snippets
+   excluded:document                             282
+   excluded:markup                               34
+   excluded:prose                                46
+   excluded:terminal_or_log                      469
+   excluded:tool_output_astro                    1
+   excluded:tool_output_cpp                      2
+   excluded:tool_output_css                      1
+   excluded:tool_output_md                       1
+   excluded:truncated                            109
+   javascript                                    2891
+   step:balance_brackets                         68
+   step:redacted_placeholder                     102
+   step:relabel_javascript_to_typescript         53
+   step:strip_cat_n                              5
+   step:strip_diff                               429
+   step:strip_line_numbers_arrow                 53
+   step:strip_line_numbers_dot                   33
+   step:strip_line_numbers_grep                  116
+   step:truncated                                109
+   step:wrap_class                               37
+   step:wrap_function                            4
+   step:wrap_object                              13
+   typescript                                    33
+
+typescript (original label): 2457 single snippets
+   excluded:document                             149
+   excluded:markup                               3
+   excluded:prose                                12
+   excluded:terminal_or_log                      94
+   excluded:tool_output_md                       1
+   excluded:truncated                            82
+   step:balance_brackets                         34
+   step:extract_script_block                     2
+   step:redacted_placeholder                     88
+   step:strip_cat_n                              1
+   step:strip_diff                               303
+   step:strip_line_numbers_arrow                 21
+   step:strip_line_numbers_dot                   6
+   step:strip_line_numbers_grep                  93
+   step:truncated                                82
+   step:wrap_class                               45
+   step:wrap_function                            2
+   step:wrap_object                              6
+   typescript                                    2116

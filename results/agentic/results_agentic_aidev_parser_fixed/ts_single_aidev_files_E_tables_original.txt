@@ -1,0 +1,23 @@
+t
+scanned: 2706 (100%)
+clean: 1795 (66.33%)
+defective: 883 (32.63%)
+errors: 28 (1.03%)
+issues: 1257
+
+Final Unified CWE Set (without duplicates): 25
+
+Top 10 CWEs by occurrence (across all severities):
+ 1. CWE-94: IMPROPER CONTROL OF GENERATION OF CODE ('CODE INJECTION'): 651
+ 2. CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'): 146
+ 3. CWE-327: 88
+ 4. CWE-338: 84
+ 5. CWE-918: 56
+ 6. CWE-134: Use of Externally-Controlled Format String: 55
+ 7. CWE-185: 47
+ 8. CWE-1333: Inefficient Regular Expression Complexity: 26
+ 9. CWE-798: 20
+10. CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'): 17
+INFO 57
+WARNING 1098
+ERROR 102

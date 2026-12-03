@@ -1,0 +1,227 @@
+running 2222 rules from 17 configs
+Rules:
+<SKIPPED DATA (too many entries; use --max-log-list-entries)>
+               
+               
+┌─────────────┐
+│ Scan Status │
+└─────────────┘
+  Scanning 1882 files with 2222 Code rules:
+                                                                                                                        
+  Language      Rules   Files          Origin      Rules                                                                
+ ─────────────────────────────        ───────────────────                                                               
+  js              378    1882          Community    2221                                                                
+  <multilang>      68    1882          Custom          1                                                                
+                                                                                                                        
+SCA findings adjustment: No SCA rules to adjust
+
+========================================
+Files skipped:
+========================================
+
+  Always skipped by Semgrep:
+
+   • <none>
+
+  Skipped by .gitignore:
+  (Disabled with --no-git-ignore)
+
+   • <none>
+
+  Skipped by .semgrepignore:
+  - https://semgrep.dev/docs/ignoring-files-folders-code/#understand-semgrep-defaults
+
+   • <none>
+
+  Skipped by --include patterns:
+
+   • <none>
+
+  Skipped by --exclude patterns:
+
+   • <none>
+
+  Files that couldn't be accessed:
+
+   • <none>
+
+  Skipped by limiting to files smaller than 1000000 bytes:
+  (Adjust with the --max-target-bytes flag)
+
+   • <none>
+
+  Partially analyzed due to parsing or internal Semgrep errors
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_1033.js (2 rules failed to run)
+
+     The following 2 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_1119.js (3 rules failed to run)
+
+     The following 3 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_1215.js (1 rule failed to run)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_1245.js (6 rules failed to run)
+
+     The following 6 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.dos.regex_injection.regex_injection_dos due to exception "Timeout" raised during
+       analysis
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.xss.xss_node.express_xss due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-database-rule-node_sqli_injection due to exception "Timeout" raised during
+       analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_1267.js (1 rule failed to run)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_1292.js (2 rules failed to run)
+
+     The following 2 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_1319.js (2 rules failed to run)
+
+     The following 2 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_1453.js (~0.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_1815.js (2 rules failed to run)
+
+     The following 2 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_1855.js (7 rules failed to run)
+
+     The following 7 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.dos.regex_injection.regex_injection_dos due to exception "Timeout" raised during
+       analysis
+     • Rule ajinabraham.njsscan.eval.eval_node.eval_nodejs due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.xss.xss_node.express_xss due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-eval-rule-eval_nodejs due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_237.js (3 rules failed to run)
+
+     The following 3 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.xss.xss_node.express_xss due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_337.js
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_351.js (2 rules failed to run)
+
+     The following 2 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_546.js (~1.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 17-17 due to exception "PartialParsing" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_694.js (~0.1% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_738.js (2 rules failed to run)
+
+     The following 2 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_780.js (2 rules failed to run)
+
+     The following 2 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_794.js (1 rule failed to run)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_902.js (~0.1% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 731-731 due to exception "PartialParsing" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_950.js (3 rules failed to run)
+
+     The following 3 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.xss.xss_node.express_xss due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_js_files_E_tempfiles/js_single_aidev_js_files_E_982.js (~0.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 56-56 due to exception "PartialParsing" raised during analysis
+
+                
+                
+┌──────────────┐
+│ Scan Summary │
+└──────────────┘
+✅ Scan completed successfully.
+ • Findings: 8846 (8846 blocking)
+ • Rules run: 446
+ • Targets scanned: 1882
+ • Parsed lines: ~99.9%
+ • No ignore information available
+Ran 446 rules on 1882 files: 8846 findings.
+
+A new version of Semgrep is available. See https://semgrep.dev/docs/upgrading
+
+📢 Too many findings? Try Semgrep Pro for more powerful queries and less noise.
+   See https://sg.run/false-positives.
+Not sending pseudonymous metrics since metrics are configured to OFF, registry usage is True, and login status is False
+Total lines: 1882, Total files: 1882, Total batches: 1
+Processing batch 1/1
+Running Semgrep analysis on js_single_aidev_js_files_E_tempfiles and saving results to js_single_aidev_js_files_E_semgrep_results_batch_1.json...
+Total execution time: 1792.49 seconds (29.87 minutes)
+
+Detailed timings per batch:
+Batch 1: Semgrep time: 1792.15 s, Batch cleanup time: 0.12 s

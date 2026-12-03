@@ -3824,7 +3824,7 @@ const config = {
 const client = new line.Client(config);
 
 // Gemini 設定
-const ai = new GoogleGenAI({ apiKey: 'AIzaSyDwGJ9k855qshDuqVdEka8d7LkZ2deUIA8' });
+const ai = new GoogleGenAI({ apiKey: '<REDACTED_GOOGLE_API_KEY>' });
 
 const app = express();
 app.post('/webhook', line.middleware(config), async (req, res) => {

@@ -1,0 +1,62 @@
+Semgrep files: 1 | scanned: 1882 | errors: 21 | findings (CWE, dedup): 1865
+
+[1] Error bias - features over-represented in snippets Semgrep could not analyze (q<0.05):
+      feature es_version  n_with_feature  error_rate_with  error_rate_without  odds_ratio    q_bh
+object_spread     ES2018             347           0.0346             0.00586        5.99 0.00544
+dom_html_sink        api             125            0.048             0.00854        6.11  0.0431
+ array_spread     ES2015             342           0.0292             0.00714         4.2  0.0431
+
+[2] By highest ES version used:
+max_es_version  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+          none        103              0.0194         101        0.475             3.83          92
+        ES2015        444                   0         444        0.394              5.5          59
+        ES2016          4                   0           4         0.25                2         113
+        ES2017        236              0.0127         233        0.451             5.43         108
+        ES2018         97              0.0309          94        0.628             3.85         188
+        ES2019         65                   0          65        0.723             4.79         183
+        ES2020        389              0.0129         384        0.609             3.79         203
+        ES2021         43              0.0698          40        0.775             3.92         278
+        ES2022         92              0.0109          91        0.538             3.37         146
+        ES2023        404              0.0099         400        0.855             7.19         184
+        ES2025          5                   0           5          0.6              1.9         352
+
+[2b] By era:
+     es_era  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+ES2015-2016        448                   0         448        0.393             5.46          59
+ES2017-2019        398              0.0151         392        0.538             4.73         137
+    ES2020+        933              0.0139         920        0.716             5.05         188
+ pre-ES2015        103              0.0194         101        0.475             3.83          92
+
+[2c] By content kind (non-'code' snippets are likely not JS):
+content_kind  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+        code       1882              0.0112        1861        0.588             4.98         133
+
+[3] Strongest positive associations feature -> rule (q<0.05, OR>1):
+                                               target                feature es_version  n_both  odds_ratio  odds_ratio_adj_loc      q_bh
+javascript-crypto-rule-node_insecure_random_generator            math_random        api      65    4.71e+05                 NaN 1.12e-119
+                       node_insecure_random_generator            math_random        api      65    4.71e+05                 NaN 1.12e-119
+                            detect-non-literal-regexp regexp_constructor_dyn        api      67    1.61e+05                 NaN 1.47e-120
+                                    using-http-server            module:http        api      26    2.94e+03                 NaN  6.77e-41
+                       detect-non-literal-fs-filename        fs_dynamic_path        api     302    1.18e+03            1.97e+03 1.32e-196
+                                 detect-child-process   module:child_process        api      46         864                 NaN  2.91e-43
+                          path-join-resolve-traversal            module:path        api      95         552                 NaN   8.3e-52
+                       detect-non-literal-fs-filename              module:fs        api     300         438                 521 3.98e-182
+                       javascript-ssrf-rule-node_ssrf    http_request_client        api      81         426                 541  6.63e-68
+                                     spawn-shell-true     child_process_exec        api      18         321                 NaN  1.28e-16
+                                 detect-child-process     child_process_exec        api      45         307                 430  4.39e-42
+                                     spawn-shell-true   module:child_process        api      18         297                 NaN   4.2e-16
+                                    using-http-server       commonjs_require     legacy      26         124                 NaN  8.98e-13
+                       detect-non-literal-fs-filename      path_join_resolve        api     265        79.5                76.5 7.69e-176
+                          path-join-resolve-traversal              module:fs        api      92        74.3                80.6  6.88e-45
+                           detect-non-literal-require       commonjs_require     legacy      15        71.3                 NaN  2.61e-07
+                          path-join-resolve-traversal        fs_dynamic_path        api      91        61.6                  65  4.41e-45
+                       detect-non-literal-fs-filename            module:path        api     281        60.1                58.1 1.33e-144
+                       javascript-ssrf-rule-node_ssrf                  await     ES2017      79        38.8                35.1  1.13e-27
+                       javascript-ssrf-rule-node_ssrf         async_function     ES2017      79        34.8                31.8  1.35e-25
+                                  unsafe-formatstring template_interpolation     ES2015      82        30.9                36.5  3.87e-13
+                                    using-http-server      user_input_source        api      10        28.9                32.1  4.32e-09
+                                  unsafe-formatstring       template_literal     ES2015      82        28.8                33.8  3.27e-12
+                           detect-non-literal-require            module:path        api      14        23.7                  44  4.39e-06
+                       javascript-ssrf-rule-node_ssrf              let_const     ES2015      82        21.7                 NaN  0.000673
+
+All tables written to feature_analysis/

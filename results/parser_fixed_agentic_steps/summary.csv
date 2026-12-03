@@ -1,0 +1,5 @@
+dataset,language,stage,scanned,errors,error_rate,analysed,defective,def_an,defective_no_oi,def_an_no_oi
+Agentic steps,JS,cleaned (pass 1),2891,2034,0.7036,857,98,0.1144,49,0.0572
+Agentic steps,JS,scenario E,2610,1753,0.6716,857,98,0.1144,49,0.0572
+Agentic steps,TS,cleaned (pass 1),2149,1074,0.4998,1075,52,0.0484,21,0.0195
+Agentic steps,TS,scenario E,2099,1024,0.4879,1075,52,0.0484,21,0.0195

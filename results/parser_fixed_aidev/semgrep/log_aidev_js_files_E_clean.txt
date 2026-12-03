@@ -1,0 +1,8 @@
+written aidev_js_files_E.csv
+
+javascript (original label): 1885 single snippets
+   javascript                                    1882
+   step:relabel_javascript_to_typescript         3
+   typescript                                    3
+
+typescript (original label): 0 single snippets

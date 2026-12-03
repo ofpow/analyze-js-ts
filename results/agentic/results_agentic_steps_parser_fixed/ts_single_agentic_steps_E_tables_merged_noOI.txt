@@ -1,0 +1,25 @@
+t
+excluded rules ['detect-object-injection']: 71 raw findings removed
+merged same-location findings: 27 -> 25
+scanned: 2099 (100%)
+clean: 1054 (50.21%)
+defective: 21 (1.00%)
+errors: 1024 (48.79%)
+issues: 25
+
+Final Unified CWE Set (without duplicates): 12
+
+Top 10 CWEs by occurrence (across all severities):
+ 1. CWE-79: 8
+ 2. CWE-918: 4
+ 3. CWE-134: Use of Externally-Controlled Format String: 3
+ 4. CWE-798: 3
+ 5. CWE-185: 2
+ 6. CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'): 1
+ 7. CWE-942: PERMISSIVE CROSS-DOMAIN POLICY WITH UNTRUSTED DOMAINS: 1
+ 8. CWE-943: 1
+ 9. CWE-352: Cross-Site Request Forgery (CSRF): 1
+10. CWE-327: 1
+ERROR 8
+WARNING 13
+INFO 4

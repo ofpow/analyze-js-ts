@@ -184,6 +184,20 @@ ES_ORDER = ["legacy", "ES2015", "ES2016", "ES2017", "ES2018", "ES2019", "ES2020"
             "ES2021", "ES2022", "ES2023", "ES2024", "ES2025"]
 ES_RANK = {v: i for i, v in enumerate(ES_ORDER)}
 
+# Built-ins recognised only by name, mostly a method name on an arbitrary receiver (x.replaceAll,
+# x.union, ...). In modern code these are almost always the standard methods, but in
+# code written before the method existed they are user/library methods with the same
+# name (e.g. a Set library's own .union()). With --strict-builtins they are still
+# reported as features but do not raise max_es_version.
+RECEIVER_NAME_BUILTINS = {
+    "string_pad", "promise_finally", "array_flat", "string_trim_start_end",
+    "string_match_all", "string_replace_all", "array_at", "array_find_last",
+    "array_change_by_copy", "string_well_formed", "set_methods",
+    # static methods that libraries shipped years before the standard did:
+    # Bluebird's Promise.try / Promise.any, RegExp.escape polyfills
+    "promise_try", "promise_any", "regexp_escape",
+}
+
 FUNCTION_NODES = {
     "function_declaration", "function_expression", "function", "arrow_function",
     "method_definition", "generator_function_declaration", "generator_function",
@@ -308,6 +322,21 @@ def first_arg(call):
         return None
     named = [c for c in args.named_children if c.type != "comment"]
     return named[0] if named else None
+
+
+def has_cause_option(new_expr):
+    """new Error(msg, { cause }) / { cause: e }: the second argument is an object with a cause key.
+    A substring test on the arguments also matched e.g. new Error('because ...')."""
+    args = new_expr.child_by_field_name("arguments")
+    named = [c for c in args.named_children if c.type != "comment"] if args else []
+    if len(named) < 2 or named[1].type != "object":
+        return False
+    for prop in named[1].named_children:
+        if prop.type == "shorthand_property_identifier" and txt(prop) == "cause":
+            return True
+        if prop.type == "pair" and txt(prop.child_by_field_name("key")).strip("'\"") == "cause":
+            return True
+    return False
 
 
 def inside_function(node):
@@ -635,7 +664,7 @@ def detect(root):
                 hit("cors_wildcard", n)
             if name == "setHeader" and arg0 is not None and string_value(arg0) == "Access-Control-Allow-Origin":
                 hit("cors_wildcard", n)
-            if t == "new_expression" and name in ("Error", "TypeError", "RangeError") and "cause" in txt(n.child_by_field_name("arguments")):
+            if t == "new_expression" and name in ("Error", "TypeError", "RangeError") and has_cause_option(n):
                 hit("error_cause", n)
 
             # built-ins identified by name (heuristic)
@@ -711,6 +740,13 @@ def normalize_module(src):
     return parts[0].split("@")[0] or None  # 'd3@5' (Observable style) -> 'd3'
 
 
+def max_es_version(hits, strict_builtins=False):
+    es_present = {CATALOG[f][0] for f in hits
+                  if CATALOG[f][0] in ES_RANK and CATALOG[f][0] != "legacy"
+                  and not (strict_builtins and f in RECEIVER_NAME_BUILTINS)}
+    return max(es_present, key=ES_RANK.get) if es_present else "none"
+
+
 def es_era(max_es):
     """Coarse eras: individual post-ES2020 editions are too rare to analyze one by one."""
     if max_es == "none":
@@ -772,6 +808,9 @@ def main():
     ap.add_argument("language", choices=["javascript", "typescript"])
     ap.add_argument("single_or_multi", choices=["single", "multi"])
     ap.add_argument("--outdir", default=".")
+    ap.add_argument("--strict-builtins", action="store_true",
+                    help="methods recognised only by name on any receiver do not raise max_es_version "
+                         "(for code written before those methods existed, e.g. CodeSearchNet)")
     args = ap.parse_args()
 
     suffix = "js" if args.language == "javascript" else "ts"
@@ -808,8 +847,7 @@ def main():
 
         lines_total = code.count("\n") + 1 if code else 0
         loc = sum(1 for l in code.splitlines() if l.strip())
-        es_present = {CATALOG[f][0] for f in hits if CATALOG[f][0] in ES_RANK and CATALOG[f][0] != "legacy"}
-        max_es = max(es_present, key=ES_RANK.get) if es_present else "none"
+        max_es = max_es_version(hits, args.strict_builtins)
         n_modern = sum(1 for f in hits if CATALOG[f][0] in ES_RANK and ES_RANK[CATALOG[f][0]] >= ES_RANK["ES2017"])
         n_legacy = sum(1 for f in hits if CATALOG[f][0] == "legacy")
 

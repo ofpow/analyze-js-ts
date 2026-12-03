@@ -1,0 +1,57 @@
+Semgrep files: 1 | scanned: 2706 | errors: 28 | findings (CWE, dedup): 1226
+
+[1] Error bias - features over-represented in snippets Semgrep could not analyze (q<0.05):
+  none
+
+[2] By highest ES version used:
+max_es_version  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+        ES2015        601             0.00998         595        0.128             2.17          40
+        ES2016          2                   0           2            0                0        77.5
+        ES2017        318                   0         318        0.239             3.14        73.5
+        ES2018        163              0.0123         161        0.298             2.84         117
+        ES2019         85                   0          85        0.424             3.37          94
+        ES2020        901              0.0144         888        0.396             2.55         152
+        ES2021         52              0.0192          51        0.588              2.9         178
+        ES2022        531             0.00942         526        0.433             2.52         196
+        ES2023         48                   0          48         0.75             3.28         266
+        ES2025          5                 0.2           4         0.25             1.38         197
+
+[2b] By era:
+     es_era  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+ES2015-2016        603             0.00995         597        0.127             2.16          40
+ES2017-2019        566             0.00353         564        0.284             3.09        86.5
+    ES2020+       1537               0.013        1517        0.426             2.59         169
+
+[2c] By content kind (non-'code' snippets are likely not JS):
+content_kind  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+        code       2706              0.0103        2678         0.33             2.62         112
+
+[3] Strongest positive associations feature -> cwe (q<0.05, OR>1):
+  target                feature es_version  n_both  odds_ratio  odds_ratio_adj_loc      q_bh
+ CWE-338            math_random        api      84    8.77e+05                 NaN 2.56e-158
+ CWE-327            math_random        api      84    9.73e+04                 NaN 2.99e-152
+CWE-1333 regexp_constructor_dyn        api      26    1.33e+04                 NaN  1.56e-52
+ CWE-185 regexp_constructor_dyn        api      34    2.69e+03            3.65e+03  2.04e-62
+  CWE-78     child_process_exec        api      13     1.4e+03                 NaN  1.65e-20
+  CWE-78   module:child_process        api      13    1.12e+03                 NaN  1.81e-19
+  CWE-22            module:path        api     118         557                 584 1.01e-123
+ CWE-918    http_request_client        api      54         369                 395  2.49e-59
+  CWE-22        fs_dynamic_path        api     111         180                 170 2.03e-109
+ CWE-918                  await     ES2017      56         164                 NaN   2.9e-20
+ CWE-918         async_function     ES2017      56         136                 NaN  8.71e-18
+ CWE-798    secret_like_literal        api      10         124                 120  8.68e-14
+  CWE-22              module:fs        api     106         118                 108 1.95e-100
+ CWE-918 template_interpolation     ES2015      56        97.9                 NaN  6.97e-14
+ CWE-134 template_interpolation     ES2015      55        96.1                 NaN   1.2e-13
+  CWE-22      path_join_resolve        api      89        95.8                82.3   4.7e-91
+ CWE-918       template_literal     ES2015      56        89.9                 NaN  5.99e-13
+ CWE-134       template_literal     ES2015      55        88.3                 NaN  1.08e-12
+  CWE-78        module:obsidian        api       3        76.9                 NaN   0.00046
+  CWE-78        module:readline        api       2          68                 NaN    0.0102
+  CWE-95 prototype_manipulation     legacy       3        59.2                 NaN  0.000869
+  CWE-79         module:express        api       3          50                 NaN    0.0013
+  CWE-78            module:path        api      11        43.8                42.4  1.37e-08
+  CWE-79            express_app        api       2        43.6                 NaN    0.0198
+CWE-1333 prototype_manipulation     legacy       4          34                 NaN  0.000367
+
+All tables written to feature_analysis/

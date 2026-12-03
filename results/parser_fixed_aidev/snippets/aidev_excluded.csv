@@ -1,0 +1,553 @@
+riga_id,provider,modello,task_label,repo,link_conversazione,filename,sha,pr_id,merged,pr_created_at,linguaggio_originale,excluded_reason,cleaning,codice_risposta
+aidev_28935,Claude_Code,,,https://api.github.com/repos/Yeachan-Heo/My-Jogyo,https://github.com/Yeachan-Heo/My-Jogyo/pull/4,src/lib/pdf-export.js,a202427bc86710d48c851491bb0aafba6d9211c9,3809004697,1,2026-01-13T14:04:48Z,javascript,truncated,truncated;balance_brackets,"
+""use strict"";
+/**
+ * PDF Export Library - Convert markdown reports to PDF format.
+ *
+ * Supports multiple PDF converters in priority order:
+ * 1. pandoc (best quality, supports LaTeX math)
+ * 2. wkhtmltopdf (good quality, widely available)
+ * 3. weasyprint (Python-based, good CSS support)
+ *
+ * @module pdf-export
+ */
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || (""get"" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, ""default"", { enumerable: true, value: v });
+}) : function(o, v) {
+    o[""default""] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== ""default"") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, ""__esModule"", { value: true });
+exports.CONVERTERS = void 0;
+exports.detectAvailableConverters = detectAvailableConverters;
+exports.getPreferredConverter = getPreferredConverter;
+exports.exportToPdf = exportToPdf;
+exports.exportReportToPdf = exportReportToPdf;
+const child_process_1 = require(""child_process"");
+const crypto = __importStar(require(""crypto""));
+const fs = __importStar(require(""fs/promises""));
+const fs_1 = require(""fs"");
+const os = __importStar(require(""os""));
+const path = __importStar(require(""path""));
+const atomic_write_1 = require(""./atomic-write"");
+let sanitizeHtmlLib = null;
+try {
+    sanitizeHtmlLib = require(""sanitize-html"");
+}
+catch {
+    // Package not available - will use fallback sanitization
+}
+const path_security_1 = require(""./path-security"");
+const paths_1 = require(""./paths"");
+exports.CONVERTERS = [
+    {
+        name: ""pandoc"",
+        command: ""pandoc"",
+        checkArgs: [""--version""],
+        buildArgs: (input, output, opts) => {
+            // Security: pandoc reads a sanitized HTML file produced by markdownToHtml() + sanitizeHtml().
+            // Use --from=html so pandoc does NOT re-interpret markdown syntax (e.g., images/links) inside text.
+            const args = [""--from=html"", input, ""-o"", output, ""--pdf-engine=xelatex""];
+            if (opts.title)
+                args.push(`--metadata=title:${opts.title}`);
+            if (opts.author)
+                args.push(`--metadata=author:${opts.author}`);
+            if (opts.pageSize === ""a4"")
+                args.push(""-V"", ""geometry:a4paper"");
+            if (opts.margins)
+                args.push(""-V"", `geometry:margin=${opts.margins}`);
+            return args;
+        },
+        installHint: ""Install with: sudo apt install pandoc texlive-xetex (Ubuntu) or brew install pandoc basictex (macOS)"",
+    },
+    {
+        name: ""wkhtmltopdf"",
+        command: ""wkhtmltopdf"",
+        checkArgs: [""--version""],
+        buildArgs: (input, output, opts) => {
+            const args = [
+                ""--disable-local-file-access"",
+                ""--disable-external-links"",
+                ""--disable-javascript"",
+                ""--disable-plugins"",
+                ""--no-images"",
+            ];
+            if (opts.pageSize)
+                args.push(""--page-size"", opts.pageSize.toUpperCase());
+            if (opts.margins) {
+                args.push(""-T"", opts.margins, ""-B"", opts.margins, ""-L"", opts.margins, ""-R"", opts.margins);
+            }
+            if (opts.title)
+                args.push(""--title"", opts.title);
+            args.push(input, output);
+            return args;
+        },
+        installHint: ""Install with: sudo apt install wkhtmltopdf (Ubuntu) or brew install wkhtmltopdf (macOS)"",
+    },
+    {
+        name: ""weasyprint"",
+        command: ""weasyprint"",
+        checkArgs: [""--version""],
+        buildArgs: (input, output, opts) => {
+            // Defense-in-depth: --base-url """" provides limited protection
+            // Primary SSRF defense is HTML sanitization in sanitizeHtml()
+            const args = [""--base-url"", """", input, output];
+            if (opts.cssPath)
+                args.push(""-s"", opts.cssPath);
+            return args;
+        },
+        installHint: ""Install with: pip install weasyprint"",
+    },
+];
+const COMMAND_EXISTS_TIMEOUT_MS = 5000;
+const DEFAULT_CONVERTER_TIMEOUT_MS = 120000;
+async function commandExists(command, args) {
+    return new Promise((resolve) => {
+        const proc = (0, child_process_1.spawn)(command, args, { stdio: ""ignore"" });
+        let settled = false;
+        const timeout = setTimeout(() => {
+            if (settled)
+                return;
+            settled = true;
+            proc.kill();
+            resolve(false);
+        }, COMMAND_EXISTS_TIMEOUT_MS);
+        proc.on(""error"", () => {
+            if (settled)
+                return;
+            settled = true;
+            clearTimeout(timeout);
+            resolve(false);
+        });
+        proc.on(""close"", (code) => {
+            if (settled)
+                return;
+            settled = true;
+            clearTimeout(timeout);
+            resolve(code === 0);
+        });
+    });
+}
+async function detectAvailableConverters() {
+    const available = [];
+    for (const converter of exports.CONVERTERS) {
+        if (await commandExists(converter.command, converter.checkArgs)) {
+            available.push(converter.name);
+        }
+    }
+    return available;
+}
+async function getPreferredConverter() {
+    for (const converter of exports.CONVERTERS) {
+        if (await commandExists(converter.command, converter.checkArgs)) {
+            return converter;
+        }
+    }
+    return null;
+}
+// FIX-166: Clamp timeout to sane bounds to prevent DoS via infinite timeout
+const MAX_TIMEOUT_MS = 3600000; // 1 hour max
+const MIN_TIMEOUT_MS = 1000; // 1 second min
+function getConverterTimeoutMs(opts) {
+    // FIX-171: Type check opts.timeoutMs before Math.trunc (Math.trunc(null) = 0)
+    if (typeof opts.timeoutMs === 'number') {
+        const value = Math.trunc(opts.timeoutMs);
+        // 0 means ""no timeout"" - allow it but clamp positive values
+        if (value === 0)
+            return 0;
+        return Math.max(MIN_TIMEOUT_MS, Math.min(value, MAX_TIMEOUT_MS));
+    }
+    // FIX-170: Max-length guard for env var (prevents parse-time overhead DoS)
+    const envValue = process.env.GYOSHU_PDF_EXPORT_TIMEOUT_MS;
+    if (envValue && envValue.length <= 20) {
+        const parsed = Number(envValue);
+        if (Number.isFinite(parsed) && parsed > 0) {
+            return Math.max(MIN_TIMEOUT_MS, Math.min(Math.trunc(parsed), MAX_TIMEOUT_MS));
+        }
+    }
+    return DEFAULT_CONVERTER_TIMEOUT_MS;
+}
+function runCommand(command, args, timeoutMs) {
+    return new Promise((resolve) => {
+        // FIX-151: Spawn in own process group on POSIX so timeout can kill entire group
+        const proc = (0, child_process_1.spawn)(command, args, {
+            stdio: [""ignore"", ""ignore"", ""pipe""],
+            detached: process.platform !== ""win32"",
+        });
+        let stderr = """";
+        let stderrTruncated = false;
+        let settled = false;
+        let timedOut = false;
+        let timeoutHandle;
+        // FIX-152: Cap stderr at 64KB to prevent memory bloat
+        const MAX_STDERR_CHARS = 64 * 1024;
+        const finalize = (code) => {
+            if (settled)
+                return;
+            settled = true;
+            if (timeoutHandle)
+                clearTimeout(timeoutHandle);
+            resolve({ code, stderr, timedOut });
+        };
+        proc.stderr?.on(""data"", (data) => {
+            // FIX-152: Skip accumulation once truncated
+            if (stderrTruncated)
+                return;
+            const chunk = data.toString();
+            if (stderr.length + chunk.length > MAX_STDERR_CHARS) {
+}})})}"
+aidev_38319,Copilot,,,https://api.github.com/repos/AzureAD/microsoft-authentication-library-for-dotnet,https://github.com/AzureAD/microsoft-authentication-library-for-dotnet/pull/5777,msal-analyzer/server/services/logAnalyzer.js,7f1753cd89d4107c492a1364a4e60b92875b3eab,3981353991,1,2026-02-24T03:54:32Z,javascript,truncated,truncated,"/**
+ * MSAL Log Analyzer - Core Log Analysis Service
+ * Parses MSAL log files and uses Claude AI for intelligent insights
+ */
+
+const Anthropic = require('@anthropic-ai/sdk');
+
+// Initialize Anthropic client (lazy - only when API key is present)
+let anthropicClient = null;
+
+function getAnthropicClient() {
+  if (!anthropicClient && process.env.ANTHROPIC_API_KEY) {
+    anthropicClient = new Anthropic({
+      apiKey: process.env.ANTHROPIC_API_KEY,
+    });
+  }
+  return anthropicClient;
+}
+
+/**
+ * Main analysis entry point.
+ * Combines regex-based parsing with AI-powered insights.
+ *
+ * @param {string} logContent - Raw log file content
+ * @param {string} fileName - Original file name
+ * @returns {Promise<Object>} Structured analysis report
+ */
+async function analyzeLogContent(logContent, fileName) {
+  // Phase 1: Rule-based parsing (always runs)
+  const parsed = parseLogStructure(logContent);
+
+  // Phase 2: AI-powered insights (runs if API key is configured)
+  let aiInsights = null;
+  const client = getAnthropicClient();
+  if (client) {
+    try {
+      aiInsights = await getAiInsights(client, logContent, parsed);
+    } catch (aiError) {
+      console.warn('AI analysis unavailable, falling back to rule-based analysis:', aiError.message);
+    }
+  }
+
+  // Phase 3: Build the final report
+  return buildReport(parsed, aiInsights, fileName);
+}
+
+// ─── Rule-Based Log Parsing ───────────────────────────────────────────────────
+
+/**
+ * Parses MSAL log content using regex patterns to extract structured data.
+ */
+function parseLogStructure(content) {
+  const lines = content.split(/\r?\n/);
+
+  return {
+    modules: extractModules(lines),
+    httpCalls: extractHttpCalls(lines),
+    cacheEvents: extractCacheEvents(lines),
+    errors: extractErrors(lines),
+    tokenInfo: extractTokenInfo(lines),
+    timings: extractTimings(lines, content),
+    rawLineCount: lines.length,
+  };
+}
+
+// Log level keywords to skip when extracting module names
+const LOG_LEVEL_KEYWORDS = new Set(['INFO', 'DEBUG', 'WARN', 'WARNING', 'ERROR', 'FATAL', 'CRITICAL', 'TRACE', 'VERBOSE']);
+
+/**
+ * Extracts module entries from log lines.
+ * MSAL logs use the format: [timestamp] [LEVEL] [ModuleName] message
+ * We skip log-level bracket entries and capture actual module names.
+ */
+function extractModules(lines) {
+  // Match all bracket-enclosed identifiers on a line; we pick the first non-level one
+  const bracketPattern = /\[([A-Z][A-Za-z0-9]+(?:[A-Za-z0-9]*)?)\]/g;
+  const moduleMap = new Map();
+
+  lines.forEach((line, index) => {
+    let match;
+    let name = null;
+
+    // Find all bracketed words; pick first that's not a log level keyword
+    while ((match = bracketPattern.exec(line)) !== null) {
+      const candidate = match[1];
+      if (!LOG_LEVEL_KEYWORDS.has(candidate)) {
+        name = candidate;
+        break;
+      }
+    }
+    // Reset lastIndex for the global regex
+    bracketPattern.lastIndex = 0;
+
+    if (!name) return;
+    const timestamp = extractTimestamp(line);
+    const level = extractLogLevel(line);
+
+    if (!moduleMap.has(name)) {
+      moduleMap.set(name, {
+        name,
+        firstSeen: timestamp,
+        lastSeen: timestamp,
+        firstLine: index + 1,
+        lastLine: index + 1,
+        logCount: 0,
+        errorCount: 0,
+        warnCount: 0,
+        level: 'INFO',
+        messages: [],
+      });
+    }
+
+    const mod = moduleMap.get(name);
+    mod.lastSeen = timestamp || mod.lastSeen;
+    mod.lastLine = index + 1;
+    mod.logCount++;
+
+    if (level === 'ERROR') {
+      mod.errorCount++;
+      mod.level = 'ERROR';
+    } else if (level === 'WARN' && mod.level !== 'ERROR') {
+      mod.warnCount++;
+      mod.level = 'WARN';
+    }
+
+    // Keep first 3 messages per module for context
+    if (mod.messages.length < 3) {
+      const message = line.replace(/^\[.*?\]\s*/, '').trim();
+      if (message) mod.messages.push(message.substring(0, 200));
+    }
+  });
+
+  return Array.from(moduleMap.values());
+}
+
+/**
+ * Extracts HTTP call information from log lines.
+ */
+function extractHttpCalls(lines) {
+  const httpPattern = /https?:\/\/[^\s""'<>]+/gi;
+  const methodPattern = /\b(GET|POST|PUT|DELETE|PATCH)\b/i;
+  const statusPattern = /\b(status|response)[:\s]+(\d{3})\b/i;
+  const calls = [];
+
+  lines.forEach((line, index) => {
+    const urlMatch = line.match(httpPattern);
+    if (!urlMatch) return;
+
+    const methodMatch = line.match(methodPattern);
+    const statusMatch = line.match(statusPattern);
+
+    calls.push({
+      line: index + 1,
+      url: urlMatch[0].substring(0, 150),
+      method: methodMatch ? methodMatch[1].toUpperCase() : 'GET',
+      status: statusMatch ? parseInt(statusMatch[2]) : null,
+      timestamp: extractTimestamp(line),
+    });
+  });
+
+  return calls;
+}
+
+/**
+ * Extracts cache hit/miss events.
+ */
+function extractCacheEvents(lines) {
+  const cachePattern = /cache\s*(hit|miss|read|write|refresh|expired|lookup)/i;
+  const events = [];
+
+  lines.forEach((line, index) => {
+    const match = line.match(cachePattern);
+    if (match) {
+      events.push({
+        line: index + 1,
+        type: match[1].toLowerCase(),
+        isHit: /hit/i.test(match[0]),
+        timestamp: extractTimestamp(line),
+        context: line.trim().substring(0, 200),
+      });
+    }
+  });
+
+  return events;
+}
+
+/**
+ * Extracts error entries from log lines.
+ */
+function extractErrors(lines) {
+  const errorPattern = /\b(error|exception|failed|failure|critical)\b/i;
+  const errors = [];
+
+  lines.forEach((line, index) => {
+    if (extractLogLevel(line) === 'ERROR' || errorPattern.test(line)) {
+      errors.push({
+        line: index + 1,
+        message: line.trim().substring(0, 300),
+        timestamp: extractTimestamp(line),
+        level: extractLogLevel(line),
+      });
+    }
+  });
+
+  return errors.slice(0, 50); // Cap at 50 errors
+}
+
+/**
+ * Extracts token-related information.
+ */
+function extractTokenInfo(lines) {
+  const info = {
+    source: 'unknown',
+    scopes: [],
+    tokenType: null,
+    expiresIn: null,
+  };
+
+  lines.forEach(line => {
+    const lower = line.toLowerCase();
+
+    // Token source detection
+    if (/token.*from.*cache|cache.*token.*hit/i.test(line)) info.source = 'cache';
+    else if (/refresh.*token|token.*refreshed/i.test(line)) info.source = 'refresh';
+    else if (/acquired.*new.*token|new.*token.*acquired|token.*network/i.test(line)) info.source = 'network';
+
+    // Token type
+    if (/access.?token/i.test(line)) info.tokenType = 'access_token';
+    else if (/id.?token/i.test(line) && !info.tokenType) info.tokenType = 'id_token';
+
+    // Scopes
+    const scopeMatch = line.match(/scope[s]?[:\s=]+([^\n,;]+)/i);
+    if (scopeMatch && info.scopes.length < 5) {
+      const scope = scopeMatch[1].trim().replace(/['""]/g, '');
+      if (scope && !info.scopes.includes(scope)) {
+        info.scopes.push(scope.substring(0, 100));
+      }
+    }
+
+    // Expiry
+    const expiryMatch = line.match(/expires.?in[:\s=]+(\d+)/i);
+    if (expiryMatch) info.expiresIn = parseInt(expiryMatch[1]);
+  });
+
+  return info;
+}
+
+/**
+ * Extracts timing information from the log.
+ */
+function extractTimings(lines, content) {
+  const timings = {
+    startTime: null,
+    endTime: null,
+    totalDurationMs: null,
+    durationPattern: null,
+  };
+
+  // Try to find explicit duration statements
+  const durationMatch = content.match(/total.*?(\d+)\s*ms|duration[:\s]+(\d+)\s*ms|elapsed[:\s]+(\d+)\s*ms/i);
+  if (durationMatch) {
+    timings.totalDurationMs = parseInt(durationMatch[1] || durationMatch[2] || durationMatch[3]);
+    timings.durationPattern = 'explicit';
+  }
+
+  // Try to calculate from timestamps
+  const timestamps = [];
+  lines.forEach(line => {
+    const ts = extractTimestamp(line);
+    if (ts) timestamps.push(ts);
+  });
+
+  if (timestamps.length >= 2) {
+    timings.startTime = timestamps[0];
+    timings.endTime = timestamps[timestamps.length - 1];
+
+    if (!timings.totalDurationMs) {
+      // Try to parse as ISO timestamps or epoch
+      try {
+        const start = new Date(timestamps[0]).getTime();
+        const end = new Date(timestamps[timestamps.length - 1]).getTime();
+        if (!isNaN(start) && !isNaN(end) && end > start) {
+          timings.totalDurationMs = end - start;
+          timings.durationPattern = 'calculated';
+        }
+      } catch (_) {
+        // Ignore timestamp parsing errors
+      }
+    }
+  }
+
+  return timings;
+}
+
+// ─── Helper Functions ─────────────────────────────────────────────────────────
+
+function extractTimestamp(line) {
+  // ISO 8601: 2024-01-15T10:30:00.123Z
+  const isoMatch = line.match(/\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}[.,]\d+Z?/);
+  if (isoMatch) return isoMatch[0];
+
+  // Date + time: 2024-01-15 10:30:00
+  const dateTimeMatch = line.match(/\d{4}-\d{2}-\d{2}\s\d{2}:\d{2}:\d{2}/);
+  if (dateTimeMatch) return dateTimeMatch[0];
+
+  // Epoch ms
+  const epochMatch = line.match(/\b(\d{13})\b/);
+  if (epochMatch) return new Date(parseInt(epochMatch[1])).toISOString();
+
+  return null;
+}
+
+function extractLogLevel(line) {
+  if (/\b(ERROR|CRITICAL|FATAL)\b/i.test(line)) return 'ERROR';
+  if (/\b(WARN|WARNING)\b/i.test(line)) return 'WARN';
+  if (/\b(DEBUG|TRACE|VERBOSE)\b/i.test(line)) return 'DEBUG';
+  return 'INFO';
+}
+
+// ─── AI-Powered Analysis ──────────────────────────────────────────────────────
+
+/**
+ * Calls Claude AI to extract additional insights from the log.
+ * Truncates the log to fit within token limits.
+ */
+async function getAiInsights(client, logContent, parsed) {
+  // Prepare a compact summary for the AI to reduce token usage
+  const truncatedLog = logContent.length > 8000"

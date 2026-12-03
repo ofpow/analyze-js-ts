@@ -1,0 +1,4 @@
+semgrep_error_type,n_snippets
+Timeout,15
+PartialParsing,5
+Syntax error,1

@@ -1,0 +1,43 @@
+2706 snippets (typescript, single)
+tree-sitter parse errors: 26 (0.96%) - features are still extracted from the valid parts
+
+Snippets by highest ES version used:
+  ES2015     601 (22.2%)
+  ES2016       2 (0.1%)
+  ES2017     318 (11.8%)
+  ES2018     163 (6.0%)
+  ES2019      85 (3.1%)
+  ES2020     901 (33.3%)
+  ES2021      52 (1.9%)
+  ES2022     531 (19.6%)
+  ES2023      48 (1.8%)
+  ES2025       5 (0.2%)
+
+Snippets by era:
+  ES2015-2016     603 (22.3%)
+  ES2017-2019     566 (20.9%)
+  ES2020+        1537 (56.8%)
+
+Content kind (non-'code' = probably not JS, mislabelled in the dataset):
+  code           2706 (100.0%)
+
+Most imported modules:
+  react                     572
+  path                      265
+  fs                        247
+  lucide-react              132
+  next                      126
+  zod                       96
+  child_process             76
+  crypto                    67
+  os                        67
+  vscode                    36
+  @tanstack/react-query     35
+  ai                        29
+  axios                     27
+  url                       26
+  @angular/core             26
+
+Written: ./ts_single_aidev_files_E_features_long.csv
+         ./ts_single_aidev_files_E_snippets.csv
+         ./ts_single_aidev_files_E_feature_catalog.csv

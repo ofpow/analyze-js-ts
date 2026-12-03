@@ -323,3 +323,17 @@ open results/function_dataset/viewer_en.html   # English
   lines relative to the function), `summary.json`, `data.js` + `viewer.html` /
   `viewer_en.html` (same page in Italian and English; open locally, no server needed;
   `data.js` must stay next to the pages).
+
+## Multi-step agentic conversations
+
+The multi-step agentic rows (`risposte_alternative = si`, code stored per step in `step_snippets`) were never analysed. `split_agentic_steps.py` turns every step into a single snippet (`riga_id = <riga_id>_s<step>`, dropping steps identical to an earlier step or to a single snippet), then they go through the same pipeline as `parser_fixed`. Commands, results and caveats: `results/parser_fixed_agentic_steps/README.md`; tables: `results/agentic/results_agentic_steps_parser_fixed/`. `build_function_dataset.py` adds their functions to the agentic group (column `source = multi-step`) when `data/agentic_steps/` holds the Semgrep run.
+
+## AIDev: agent pull requests
+
+A third agentic source with clear authorship: JS/TS files created from scratch in commits attributed to an AI coding agent, from AIDev v5 (`hao-li/AIDev`, CC-BY-4.0). `aidev_candidates.py` → `aidev_fetch_patches.py` → `aidev_sample.py` (≤ 5 functions per repository, ≤ 1,000 per agent), then cleaning and Semgrep on whole files. Commands, numbers and caveats: `results/parser_fixed_aidev/README.md`; tables: `results/agentic/results_agentic_aidev_parser_fixed/`. `build_function_dataset.py` adds the sampled functions to the agentic group (`source = aidev`, agent in `provider`).
+
+The first sample is 77% TypeScript, while the human group is JavaScript only, so an **extra JavaScript sample** follows: `aidev_fetch_patches.py --js-rest` (the other 41 row groups, JavaScript files only, `patches_js.parquet`) → `aidev_sample_js.py` (≤ 5 JavaScript functions per repository and ≤ 1,400 per agent, counting the first sample; files and functions of the first sample are left out) → `run_scenario_e.sh`-style cleaning with two Semgrep passes (JavaScript only). Tables: `results/agentic/results_agentic_aidev_js_parser_fixed/`. In the function dataset these functions also have `source = aidev` (ids `agentic-aidevjs-…`).
+
+## API keys in the collected code
+
+Some sessions contain real API keys pasted by their users (OpenRouter, Google). `export_scenario_e.py` replaces them with `<REDACTED_...>` when it writes the snippet CSVs (`redact_secrets.py`, same line numbers, so Semgrep positions stay valid); `python3 scripts/redact_secrets.py <file>...` does the same on existing files. GitHub push protection rejects unredacted keys.

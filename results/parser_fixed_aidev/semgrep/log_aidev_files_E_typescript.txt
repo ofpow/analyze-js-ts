@@ -1,0 +1,282 @@
+running 2222 rules from 17 configs
+Rules:
+<SKIPPED DATA (too many entries; use --max-log-list-entries)>
+               
+               
+┌─────────────┐
+│ Scan Status │
+└─────────────┘
+  Scanning 2706 files with 2222 Code rules:
+                                                                                                                        
+  Language      Rules   Files          Origin      Rules                                                                
+ ─────────────────────────────        ───────────────────                                                               
+  ts              388    2706          Community    2221                                                                
+  <multilang>      68    2706          Custom          1                                                                
+                                                                                                                        
+SCA findings adjustment: No SCA rules to adjust
+
+========================================
+Files skipped:
+========================================
+
+  Always skipped by Semgrep:
+
+   • <none>
+
+  Skipped by .gitignore:
+  (Disabled with --no-git-ignore)
+
+   • <none>
+
+  Skipped by .semgrepignore:
+  - https://semgrep.dev/docs/ignoring-files-folders-code/#understand-semgrep-defaults
+
+   • <none>
+
+  Skipped by --include patterns:
+
+   • <none>
+
+  Skipped by --exclude patterns:
+
+   • <none>
+
+  Files that couldn't be accessed:
+
+   • <none>
+
+  Skipped by limiting to files smaller than 1000000 bytes:
+  (Adjust with the --max-target-bytes flag)
+
+   • <none>
+
+  Partially analyzed due to parsing or internal Semgrep errors
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_1103.ts (~11.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 2-2 due to exception "PartialParsing" raised during analysis
+     • lines 11-11 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_118.tsx (2 rules failed to run)
+
+     The following 2 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_1221.tsx (2 rules failed to run)
+
+     The following 2 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_1389.ts (1 rule failed to run)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_1588.ts (~0.2% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 600-600 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_1589.ts (~0.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 126-126 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_1598.tsx (~1.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 31-31 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_1638.tsx (4 rules failed to run)
+
+     The following 4 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.xss.xss_node.express_xss due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_1861.tsx (1 rule failed to run)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.xss.xss_node.express_xss due to exception "Timeout" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_1975.ts
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_1976.tsx (~0.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 308-308 due to exception "PartialParsing" raised during analysis
+     • lines 541-541 due to exception "PartialParsing" raised during analysis
+     • lines 714-714 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_1986.ts (~0.2% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 148-148 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_2097.ts (~0.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 216-216 due to exception "PartialParsing" raised during analysis
+     • lines 216-216 due to exception "PartialParsing" raised during analysis
+     • lines 216-216 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_2315.tsx (~4.2% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_2317.tsx (~3.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 5-5 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_2321.ts (4 rules failed to run)
+
+     The following 4 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-database-rule-node_sqli_injection due to exception "Timeout" raised during
+       analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_2548.tsx (~0.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 9-9 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_2629.ts (2 rules failed to run)
+
+     The following 2 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_382.ts (4 rules failed to run)
+
+     The following 4 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.xss.xss_node.express_xss due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_413.ts (~0.5% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 26-26 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_444.ts (1 rule failed to run)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_626.ts (4 rules failed to run)
+
+     The following 4 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.dos.regex_injection.regex_injection_dos due to exception "Timeout" raised during
+       analysis
+     • Rule ajinabraham.njsscan.xss.xss_node.express_xss due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_7.tsx (5 rules failed to run, ~0.1% of lines always
+     skipped)
+
+     The following 5 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.xss.xss_node.express_xss due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-database-rule-node_sqli_injection due to exception "Timeout" raised during
+       analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+     The following lines were skipped for all analysis:
+
+     • lines 1616-1616 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_876.tsx (~0.3% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 124-124 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_877.ts (~0.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 166-166 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_88.tsx (3 rules failed to run)
+
+     The following 3 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.redirect.open_redirect.express_open_redirect2 due to exception "Timeout" raised during
+       analysis
+     • Rule ajinabraham.njsscan.xss.xss_node.express_xss due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-database-rule-node_sqli_injection due to exception "Timeout" raised during
+       analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_900.tsx (~0.6% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 200-200 due to exception "PartialParsing" raised during analysis
+     • lines 205-205 due to exception "PartialParsing" raised during analysis
+
+   • ts_single_aidev_files_E_tempfiles/ts_single_aidev_files_E_976.tsx (~0.7% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 70-70 due to exception "PartialParsing" raised during analysis
+     • lines 317-317 due to exception "PartialParsing" raised during analysis
+     • lines 330-330 due to exception "PartialParsing" raised during analysis
+     • lines 529-529 due to exception "PartialParsing" raised during analysis
+
+                
+                
+┌──────────────┐
+│ Scan Summary │
+└──────────────┘
+✅ Scan completed successfully.
+ • Findings: 4007 (4007 blocking)
+ • Rules run: 456
+ • Targets scanned: 2706
+ • Parsed lines: ~99.9%
+ • No ignore information available
+Ran 456 rules on 2706 files: 4007 findings.
+
+A new version of Semgrep is available. See https://semgrep.dev/docs/upgrading
+
+📢 Too many findings? Try Semgrep Pro for more powerful queries and less noise.
+   See https://sg.run/false-positives.
+Not sending pseudonymous metrics since metrics are configured to OFF, registry usage is True, and login status is False
+Total lines: 2706, Total files: 2706, Total batches: 1
+Processing batch 1/1
+Running Semgrep analysis on ts_single_aidev_files_E_tempfiles and saving results to ts_single_aidev_files_E_semgrep_results_batch_1.json...
+Total execution time: 1372.28 seconds (22.87 minutes)
+
+Detailed timings per batch:
+Batch 1: Semgrep time: 1369.74 s, Batch cleanup time: 0.17 s

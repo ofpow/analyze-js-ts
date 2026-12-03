@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scanned functions</title>
+<style>
+:root {
+  --bg: #f7f7f5; --panel: #ffffff; --ink: #1d1d1b; --ink2: #55554f; --muted: #8a8a83;
+  --line: #e3e2dc; --hover: #f0efe9; --sel: #e6eefb; --sel-line: #2f6fdb;
+  --code-bg: #fbfbf9; --gutter: #a3a39b;
+  --hit-bg: #fde8e6; --hit-bar: #c8372d; --note-bg: #fff6f4;
+  --es-bg: #eaf3ec; --es-bar: #2e8b57; --es-ink: #1f6b42;
+  --chat: #2f6fdb; --agentic: #c2610c; --human: #3d8b5e;
+  --era0: #d6dbe4; --era1: #a8b8d6; --era2: #5d7fbf; --era3: #23417e; --era-ink3: #ffffff;
+  --sev-e: #b42318; --sev-w: #b54708; --sev-i: #55554f;
+  --chip: #efeee8; --chip-on: #1d1d1b; --chip-on-ink: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161615; --panel: #1f1f1d; --ink: #ecebe6; --ink2: #b9b8b0; --muted: #85847c;
+    --line: #33332f; --hover: #2a2a27; --sel: #1f3152; --sel-line: #6fa0f0;
+    --code-bg: #1a1a18; --gutter: #6b6a63;
+    --hit-bg: #4a1f1b; --hit-bar: #f0857a; --note-bg: #2e1c19;
+    --es-bg: #1b3326; --es-bar: #6fcf97; --es-ink: #8fe0b0;
+    --chat: #6fa0f0; --agentic: #f0a35e; --human: #79c79a;
+    --era0: #3a3f48; --era1: #4d6185; --era2: #7f9fd6; --era3: #c4d5f5; --era-ink3: #10203f;
+    --sev-e: #f3887c; --sev-w: #f0b36a; --sev-i: #b9b8b0;
+    --chip: #2a2a27; --chip-on: #ecebe6; --chip-on-ink: #161615;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161615; --panel: #1f1f1d; --ink: #ecebe6; --ink2: #b9b8b0; --muted: #85847c;
+  --line: #33332f; --hover: #2a2a27; --sel: #1f3152; --sel-line: #6fa0f0;
+  --code-bg: #1a1a18; --gutter: #6b6a63;
+  --hit-bg: #4a1f1b; --hit-bar: #f0857a; --note-bg: #2e1c19;
+  --es-bg: #1b3326; --es-bar: #6fcf97; --es-ink: #8fe0b0;
+  --chat: #6fa0f0; --agentic: #f0a35e; --human: #79c79a;
+  --era0: #3a3f48; --era1: #4d6185; --era2: #7f9fd6; --era3: #c4d5f5; --era-ink3: #10203f;
+  --sev-e: #f3887c; --sev-w: #f0b36a; --sev-i: #b9b8b0;
+  --chip: #2a2a27; --chip-on: #ecebe6; --chip-on-ink: #161615;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: var(--bg); color: var(--ink); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; display: flex; flex-direction: column; }
+header { padding: 14px 20px 10px; border-bottom: 1px solid var(--line); background: var(--panel); }
+h1 { font-size: 18px; margin: 0 0 2px; font-weight: 650; }
+.sub { color: var(--ink2); font-size: 13px; margin: 0; }
+.tiles { display: flex; gap: 10px; margin-top: 10px; flex-wrap: wrap; }
+.tile { border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; min-width: 150px; }
+.tile .k { font-size: 12px; color: var(--ink2); display: flex; align-items: center; gap: 6px; }
+.tile .v { font-size: 17px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.tile .v small { font-size: 12px; font-weight: 400; color: var(--ink2); }
+.dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px 16px; padding: 10px 20px; border-bottom: 1px solid var(--line); background: var(--panel); align-items: center; }
+.fg { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+.fg > label.t { font-size: 12px; color: var(--ink2); margin-right: 2px; }
+.chip { border: 1px solid var(--line); background: var(--chip); color: var(--ink); border-radius: 999px; padding: 2px 10px; font-size: 12.5px; cursor: pointer; user-select: none; }
+.chip.on { background: var(--chip-on); color: var(--chip-on-ink); border-color: var(--chip-on); }
+select, input[type=search] { font: inherit; font-size: 13px; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 4px 8px; max-width: 280px; }
+input[type=search] { width: 220px; }
+.cb { font-size: 12.5px; color: var(--ink2); display: flex; align-items: center; gap: 4px; cursor: pointer; }
+button.lnk { background: none; border: 0; color: var(--sel-line); cursor: pointer; font: inherit; font-size: 12.5px; padding: 0; }
+main { flex: 1; display: grid; grid-template-columns: minmax(320px, 38%) 1fr; min-height: 0; }
+#list { border-right: 1px solid var(--line); overflow: auto; background: var(--panel); }
+#count { position: sticky; top: 0; background: var(--panel); padding: 6px 12px; font-size: 12.5px; color: var(--ink2); border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; gap: 8px; z-index: 1; }
+.row { padding: 7px 12px; border-bottom: 1px solid var(--line); cursor: pointer; display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; border-left: 3px solid transparent; }
+.row:hover { background: var(--hover); }
+.row.sel { background: var(--sel); border-left-color: var(--sel-line); }
+.row .n { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row .m { font-size: 11.5px; color: var(--ink2); grid-column: 1 / -1; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.row .r { text-align: right; }
+.badge { display: inline-block; font-size: 11px; padding: 0 6px; border-radius: 4px; border: 1px solid var(--line); white-space: nowrap; }
+.badge.cwe { border-color: var(--hit-bar); color: var(--hit-bar); }
+.era { font-size: 11px; padding: 0 6px; border-radius: 4px; white-space: nowrap; color: var(--ink); }
+.era.e0 { background: var(--era0); } .era.e1 { background: var(--era1); } .era.e2 { background: var(--era2); color: #fff; } .era.e3 { background: var(--era3); color: var(--era-ink3); }
+.more { display: block; margin: 10px auto 16px; }
+#detail { overflow: auto; padding: 16px 20px 40px; min-width: 0; }
+.empty { color: var(--muted); padding: 40px 0; text-align: center; }
+.dh h2 { font-size: 17px; margin: 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 600; word-break: break-all; }
+.meta { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 6px 16px; margin: 12px 0; font-size: 13px; }
+.meta div { min-width: 0; overflow-wrap: anywhere; }
+.meta div span { display: block; font-size: 11.5px; color: var(--ink2); }
+.meta a { color: var(--sel-line); word-break: break-all; }
+h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink2); margin: 18px 0 6px; font-weight: 600; }
+.feats { display: flex; flex-wrap: wrap; gap: 6px; }
+.feat { font-size: 12px; border: 1px solid var(--line); border-radius: 6px; padding: 1px 7px; cursor: pointer; background: var(--panel); }
+.feat b { font-weight: 600; }
+.feat.on { border-color: var(--es-bar); background: var(--es-bg); }
+.finds { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.find { padding: 7px 10px; border-bottom: 1px solid var(--line); cursor: pointer; font-size: 13px; background: var(--panel); }
+.find:last-child { border-bottom: 0; }
+.find:hover { background: var(--hover); }
+.find .top { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.find .rule { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--ink2); word-break: break-all; }
+.find .msg { color: var(--ink2); font-size: 12.5px; margin-top: 2px; }
+.esrel { margin-top: 4px; font-size: 12px; display: flex; gap: 4px 6px; flex-wrap: wrap; align-items: center; }
+.esrel .lab { color: var(--ink2); }
+.estag { font-size: 11.5px; border: 1px solid var(--es-bar); color: var(--es-ink); border-radius: 4px; padding: 0 5px; cursor: pointer; background: var(--es-bg); }
+.estag.enc { background: transparent; border-style: dashed; }
+.sev { font-size: 11px; font-weight: 600; }
+.sev.E { color: var(--sev-e); } .sev.W { color: var(--sev-w); } .sev.I { color: var(--sev-i); }
+.code { background: var(--code-bg); border: 1px solid var(--line); border-radius: 8px; overflow: auto; font: 12.5px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace; padding: 6px 0; }
+.ln { display: grid; grid-template-columns: 52px 1fr; white-space: pre; border-left: 3px solid transparent; min-width: max-content; }
+.ln .g { color: var(--gutter); text-align: right; padding-right: 12px; user-select: none; }
+.ln .c { padding-right: 16px; }
+.ln.hit { background: var(--hit-bg); border-left-color: var(--hit-bar); }
+.ln.es { background: var(--es-bg); border-left-color: var(--es-bar); }
+.ln.flash { outline: 2px solid var(--sel-line); outline-offset: -2px; }
+.note { margin: 1px 0 3px 55px; padding: 3px 10px; background: var(--note-bg); border-left: 3px solid var(--hit-bar); font-family: system-ui, sans-serif; font-size: 12px; white-space: normal; max-width: 900px; color: var(--ink); }
+.note .rule { font-family: ui-monospace, Menlo, monospace; color: var(--ink2); }
+.note .es { color: var(--es-ink); }
+.warn { padding: 8px 12px; border-radius: 6px; background: var(--note-bg); border-left: 3px solid var(--sev-w); font-size: 13px; margin: 10px 0; }
+.overview { padding: 10px 20px; border-bottom: 1px solid var(--line); background: var(--panel); display: none; max-height: 45vh; overflow: auto; }
+.overview.open { display: block; }
+.overview p { max-width: 960px; font-size: 13px; margin: 4px 0; }
+table.ov { border-collapse: collapse; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+table.ov th, table.ov td { padding: 3px 10px; border-bottom: 1px solid var(--line); text-align: right; vertical-align: top; }
+table.ov th { font-weight: 600; color: var(--ink2); }
+table.ov .l { text-align: left; }
+table.ov .nm { max-width: 300px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+table.ov tr.click { cursor: pointer; }
+table.ov tr.click:hover td { background: var(--hover); }
+.kbd { font-size: 11.5px; color: var(--muted); }
+@media (max-width: 860px) {
+  main { grid-template-columns: 1fr; grid-template-rows: 45vh auto; }
+  #list { border-right: 0; border-bottom: 1px solid var(--line); }
+  header, .filters, .overview { padding-left: 16px; padding-right: 16px; }
+  #detail { padding: 14px 16px 40px; }
+  input[type=search] { width: 100%; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1 data-i18n="title"></h1>
+  <p class="sub"><span data-i18n="subtitle"></span>
+    <button class="lnk" id="ovBtn" data-i18n="btnCwe"></button> ·
+    <button class="lnk" id="esBtn" data-i18n="btnCweEs"></button> ·
+    <button class="lnk" id="infoBtn" data-i18n="btnInfo"></button></p>
+  <div class="tiles" id="tiles"></div>
+</header>
+<div class="overview" id="info"></div>
+<div class="overview" id="overview"></div>
+<div class="overview" id="esview"></div>
+<div class="filters">
+  <div class="fg"><label class="t" data-i18n="fGroup"></label><span id="fGroup"></span></div>
+  <div class="fg"><label class="t" data-i18n="fLang"></label><span id="fLang"></span></div>
+  <div class="fg"><label class="t" data-i18n="fEra"></label><span id="fEra"></span></div>
+  <div class="fg"><label class="t" for="fCwe">CWE</label><select id="fCwe"></select></div>
+  <div class="fg"><label class="t" for="fRule" data-i18n="fRule"></label><select id="fRule"></select></div>
+  <div class="fg"><label class="t" for="fFeat" data-i18n="fFeat"></label><select id="fFeat"></select>
+    <select id="fRel" aria-label="relation"></select></div>
+  <div class="fg"><label class="t" for="fSrc" data-i18n="fSrc"></label><select id="fSrc"></select></div>
+  <div class="fg"><label class="t" for="fHas" data-i18n="fHas"></label><select id="fHas"></select></div>
+  <label class="cb"><input type="checkbox" id="fErr" checked> <span data-i18n="fErr"></span></label>
+  <div class="fg"><input type="search" id="fQ"></div>
+  <div class="fg"><label class="t" for="fSort" data-i18n="fSort"></label><select id="fSort"></select></div>
+  <button class="lnk" id="reset" data-i18n="reset"></button>
+</div>
+<main>
+  <section id="list"><div id="count"></div><div id="rows"></div></section>
+  <section id="detail" aria-live="polite"></section>
+</main>
+<script src="data.js"></script>
+<script>
+(function () {
+  const LANG = document.documentElement.lang === 'en' ? 'en' : 'it';
+  const T = {
+    it: {
+      title: 'Funzioni scansionate da Semgrep: chat, agentiche e umane',
+      subtitle: 'Funzioni estratte dagli snippet AI dello scenario E e dal campione CodeSearchNet bilanciato per era, con i finding Semgrep (regola, CWE, righe) e i costrutti ECMAScript.',
+      btnCwe: 'Riepilogo per CWE', btnCweEs: 'CWE e costrutti ES', btnInfo: 'Come leggere i dati',
+      info: `<p><b>Unità.</b> Per chat e agentico ogni snippet scansionato è diviso nelle sue funzioni più esterne: le funzioni annidate restano dentro quella che le contiene, i metodi di una classe sono funzioni separate e i wrapper <code>__snippet__</code> aggiunti dalla pulizia non contano. Ogni finding va alla funzione che contiene la sua prima riga. I finding fuori da ogni funzione e gli snippet senza funzioni non sono nel dataset. Per l'umano l'unità scansionata è già la funzione di CodeSearchNet.</p>
+        <p><b>Fonti agentiche.</b> Oltre agli snippet singoli, ci sono i passaggi delle conversazioni agentiche multi-step, divisi in uno snippet per passaggio e passati nella stessa pulizia e nello stesso Semgrep. Infine le funzioni di AIDev: file JS/TS creati da zero in commit di agenti (Claude Code, Codex, Copilot, Cursor, Devin, Jules) in pull request di repository con più di 100 stelle, al massimo 5 funzioni per repository; Semgrep analizza il file intero. <b>Duplicati.</b> Una funzione con lo stesso testo già presente nel gruppo è tenuta una volta sola (gli agenti e le chat ripropongono spesso lo stesso codice).</p>
+        <p><b>Righe.</b> I numeri di riga sono relativi alla funzione; nel dettaglio c'è anche la posizione nello snippet.</p>
+        <p><b>Errore Semgrep.</b> Lo snippet non è stato analizzato del tutto e i finding possono mancare: queste funzioni sono escluse dalle percentuali.</p>
+        <p><b>Era ES.</b> È la versione più alta tra i costrutti trovati, con lo stesso rilevatore delle analisi. Per CodeSearchNet si usa <code>--strict-builtins</code>: i metodi riconosciuti solo dal nome (<code>.union()</code>, <code>.at()</code>…) non alzano l'era, perché nel codice del 2019 sono metodi di librerie.</p>
+        <p><b>CWE e costrutti ES.</b> Per ogni finding sono indicati i costrutti ES <i>sulle sue righe</i> (un costrutto di al massimo 3 righe che le tocca, oppure la prima riga di uno più lungo, per esempio <code>app.get('/', async (req, res) => {</code>) e quelli che lo <i>racchiudono</i> (un costrutto lungo che lo contiene, per esempio il finding sta dentro una funzione <code>async</code>). È una co-presenza, non una causa: le regole Semgrep non parlano di costrutti ES.</p>
+        <p><b>Issue.</b> Posizioni distinte: più regole sulla stessa riga contano una volta. "Senza OI" esclude <code>detect-object-injection</code>.</p>`,
+      fSrc: 'Fonte', mSource: 'Fonte',
+      sources: { 'single': 'snippet singolo', 'multi-step': 'passaggio di conversazione multi-step', 'aidev': 'file creato in una PR di un agente (AIDev)', 'codesearchnet_balanced': 'CodeSearchNet bilanciato' },
+      stepTxt: n => `passaggio ${n}`,
+      fGroup: 'Gruppo', fLang: 'Linguaggio', fEra: 'Era ES', fRule: 'Regola', fFeat: 'Costrutto ES', fHas: 'Finding', fSort: 'Ordina',
+      fErr: 'escludi snippet con errore Semgrep', search: 'Cerca nome, repo, codice…', reset: 'Azzera filtri',
+      all: 'tutte', allM: 'tutti', hasYes: 'con finding', hasYesNoOi: 'con finding (senza OI)', hasNo: 'senza finding',
+      relAny: 'ovunque nella funzione', relOn: 'sulle righe di un finding', relOnEnc: 'sulle righe o attorno a un finding',
+      sortId: 'ordine del dataset', sortIssues: 'più issue', sortLoc: 'più lunghe', sortLocAsc: 'più corte', sortEs: 'ES più recente',
+      groups: { chat: 'Chat', agentic: 'Agentico', human: 'Umano' },
+      functions: 'funzioni', withFinding: 'con finding', noOi: 'senza OI', lines: 'righe', issues: 'issue', noIssues: 'nessuna issue', semgrepError: 'errore Semgrep',
+      countTxt: (n, d, p) => `${n} funzioni · ${d} con finding (${p})`, keys: '↑ ↓ per scorrere',
+      showMore: (a, b) => `Mostra altre ${a} di ${b}`, pick: "Seleziona una funzione dall'elenco.",
+      noData: 'data.js non trovato: deve stare nella stessa cartella di questa pagina.',
+      mGroup: 'Gruppo', mLang: 'Linguaggio', mSnippet: 'Snippet', snippetTxt: (s, r, a, b) => `snippet ${s} (riga_id ${r}) · righe ${a}–${b}`,
+      mCsnRow: 'Riga CodeSearchNet', mProv: 'Provider / modello', mTask: 'Task', mRepo: 'Repository', mKind: 'Tipo',
+      mLoc: 'Righe di codice', mEs: 'Versione ES più alta', noEs: 'nessun costrutto ES2015+', defaultDet: 'rilevatore standard',
+      mIssues: 'Issue', issuesTxt: (a, b) => `${a} (senza OI: ${b})`,
+      warnErr: "Semgrep ha dato errore su questo snippet: l'analisi può essere incompleta.",
+      hFinds: 'Finding Semgrep', noFinds: 'Nessun finding in questa funzione.', noCwe: 'senza CWE', line: 'riga',
+      esOn: 'ES sulle righe:', esEnc: 'dentro:', esNone: 'nessun costrutto ES2015+ sulle righe o attorno',
+      hFeats: 'Costrutti ECMAScript', featHint: 'Clicca un costrutto per evidenziare le sue righe nel codice.', noFeats: 'Nessun costrutto ES2015+ (era pre-ES2015).',
+      hCode: 'Codice', ln: 'r.',
+      ovNote: "Funzioni con almeno un finding per CWE, in percentuale sulle funzioni analizzate (senza errore Semgrep). Clicca una riga per filtrare l'elenco.",
+      name: 'Nome',
+      esNote: "Per ogni CWE: i finding nelle funzioni attualmente filtrate (gruppo, linguaggio, era, errori), la quota con un costrutto ES2015+ o ES2017+ sulle righe del finding o attorno, e i costrutti più frequenti. Cambia i filtri (per esempio solo Chat o solo Umano) per confrontare. Clicca una riga per filtrare l'elenco.",
+      thFinds: 'finding', thEs15: 'ES2015+ sulle righe', thEs17: 'ES2017+ righe o attorno', thTopOn: 'costrutti più frequenti sulle righe', thTopEnc: 'più frequenti attorno',
+    },
+    en: {
+      title: 'Functions scanned by Semgrep: chat, agentic and human',
+      subtitle: 'Functions extracted from the scenario E AI snippets and from the era-balanced CodeSearchNet sample, with their Semgrep findings (rule, CWE, lines) and ECMAScript constructs.',
+      btnCwe: 'CWE summary', btnCweEs: 'CWEs and ES constructs', btnInfo: 'How to read the data',
+      info: `<p><b>Unit.</b> For chat and agentic, each scanned snippet is split into its outermost functions: nested functions stay inside the one that contains them, class methods are separate functions, and the <code>__snippet__</code> wrappers added by the cleaning do not count. Each finding goes to the function that contains its first line. Findings outside every function and snippets without functions are not in the dataset. For human code the scanned unit is already a CodeSearchNet function.</p>
+        <p><b>Agentic sources.</b> Besides the single snippets, the steps of the multi-step agentic conversations are included, split into one snippet per step and run through the same cleaning and Semgrep. Finally, the AIDev functions: JS/TS files created from scratch in agent commits (Claude Code, Codex, Copilot, Cursor, Devin, Jules) in pull requests of repositories with more than 100 stars, at most 5 functions per repository; Semgrep scans the whole file. <b>Duplicates.</b> A function whose text already appears in the same group is kept once (agents and chats often repeat the same code).</p>
+        <p><b>Lines.</b> Line numbers are relative to the function; the detail also gives the position in the snippet.</p>
+        <p><b>Semgrep error.</b> The snippet was not fully analysed and findings may be missing: these functions are left out of the percentages.</p>
+        <p><b>ES era.</b> The highest version among the constructs found, with the same detector as the analyses. CodeSearchNet uses <code>--strict-builtins</code>: methods recognised only by name (<code>.union()</code>, <code>.at()</code>…) do not raise the era, because in 2019 code they are library methods.</p>
+        <p><b>CWEs and ES constructs.</b> Each finding lists the ES constructs <i>on its lines</i> (a construct of at most 3 lines that touches them, or the first line of a longer one, e.g. <code>app.get('/', async (req, res) => {</code>) and those <i>enclosing</i> it (a long construct that contains it, e.g. the finding is inside an <code>async</code> function). This is co-location, not causation: Semgrep rules do not refer to ES constructs.</p>
+        <p><b>Issues.</b> Distinct positions: several rules on the same line count once. "Without OI" leaves out <code>detect-object-injection</code>.</p>`,
+      fSrc: 'Source', mSource: 'Source',
+      sources: { 'single': 'single snippet', 'multi-step': 'multi-step conversation step', 'aidev': 'file created in an agent pull request (AIDev)', 'codesearchnet_balanced': 'balanced CodeSearchNet' },
+      stepTxt: n => `step ${n}`,
+      fGroup: 'Group', fLang: 'Language', fEra: 'ES era', fRule: 'Rule', fFeat: 'ES construct', fHas: 'Findings', fSort: 'Sort',
+      fErr: 'leave out snippets with a Semgrep error', search: 'Search name, repo, code…', reset: 'Reset filters',
+      all: 'all', allM: 'all', hasYes: 'with findings', hasYesNoOi: 'with findings (without OI)', hasNo: 'without findings',
+      relAny: 'anywhere in the function', relOn: "on a finding's lines", relOnEnc: 'on or around a finding',
+      sortId: 'dataset order', sortIssues: 'most issues', sortLoc: 'longest', sortLocAsc: 'shortest', sortEs: 'newest ES',
+      groups: { chat: 'Chat', agentic: 'Agentic', human: 'Human' },
+      functions: 'functions', withFinding: 'with findings', noOi: 'without OI', lines: 'lines', issues: 'issues', noIssues: 'no issues', semgrepError: 'Semgrep error',
+      countTxt: (n, d, p) => `${n} functions · ${d} with findings (${p})`, keys: '↑ ↓ to browse',
+      showMore: (a, b) => `Show ${a} more of ${b}`, pick: 'Select a function from the list.',
+      noData: 'data.js not found: it must be in the same folder as this page.',
+      mGroup: 'Group', mLang: 'Language', mSnippet: 'Snippet', snippetTxt: (s, r, a, b) => `snippet ${s} (riga_id ${r}) · lines ${a}–${b}`,
+      mCsnRow: 'CodeSearchNet row', mProv: 'Provider / model', mTask: 'Task', mRepo: 'Repository', mKind: 'Kind',
+      mLoc: 'Lines of code', mEs: 'Highest ES version', noEs: 'no ES2015+ construct', defaultDet: 'default detector',
+      mIssues: 'Issues', issuesTxt: (a, b) => `${a} (without OI: ${b})`,
+      warnErr: 'Semgrep reported an error on this snippet: the analysis may be incomplete.',
+      hFinds: 'Semgrep findings', noFinds: 'No findings in this function.', noCwe: 'no CWE', line: 'line',
+      esOn: 'ES on its lines:', esEnc: 'inside:', esNone: 'no ES2015+ construct on or around its lines',
+      hFeats: 'ECMAScript constructs', featHint: 'Click a construct to highlight its lines in the code.', noFeats: 'No ES2015+ construct (pre-ES2015 era).',
+      hCode: 'Code', ln: 'l.',
+      ovNote: 'Functions with at least one finding per CWE, as a share of the analysed functions (no Semgrep error). Click a row to filter the list.',
+      name: 'Name',
+      esNote: 'For each CWE: the findings in the currently filtered functions (group, language, era, errors), the share with an ES2015+ or ES2017+ construct on or around the finding’s lines, and the most frequent constructs. Change the filters (e.g. Chat only or Human only) to compare. Click a row to filter the list.',
+      thFinds: 'findings', thEs15: 'ES2015+ on lines', thEs17: 'ES2017+ on or around', thTopOn: 'most frequent on lines', thTopEnc: 'most frequent around',
+    },
+  }[LANG];
+  const LOCALE = LANG === 'en' ? 'en-GB' : 'it-IT';
+  const $ = id => document.getElementById(id);
+  document.title = LANG === 'en' ? 'Scanned functions' : 'Funzioni scansionate';
+  document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = T[el.dataset.i18n]; });
+  $('info').innerHTML = T.info;
+  $('fQ').placeholder = T.search;
+  $('detail').innerHTML = `<div class="empty">${T.pick}</div>`;
+
+  const D = window.DATASET;
+  if (!D) { $('detail').innerHTML = `<div class="warn">${T.noData}</div>`; return; }
+  const F = D.functions, RULES = D.rules, MSGS = D.messages, CWEN = D.cwe_names;
+  const ESR = Object.fromEntries(D.es_order.map((v, i) => [v, i]));
+  const GROUPS = ['chat', 'agentic', 'human'].map(g => [g, T.groups[g]]);
+  const LANGS = [['javascript', 'JS'], ['typescript', 'TS']];
+  const ERAS = ['pre-ES2015', 'ES2015-2016', 'ES2017-2019', 'ES2020+'];
+  const PAGE = 200;
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const fmt = n => n.toLocaleString(LOCALE);
+  const pct = (a, b) => b ? (100 * a / b).toLocaleString(LOCALE, { maximumFractionDigits: 1, minimumFractionDigits: 1 }) + '%' : '–';
+  const eraClass = e => 'e' + ERAS.indexOf(e);
+
+  F.forEach((f, i) => {
+    f.i = i;
+    f.cweSet = new Set(f.cwes);
+    f.ruleSet = new Set(f.find.map(x => x[0]));
+    f.hasNoOi = f.n_issues_no_oi > 0;
+    f.esRank = f.max_es_version === 'none' ? -1 : ESR[f.max_es_version];
+    f.hay = (f.func_name + ' ' + f.repo + ' ' + f.function_id + ' ' + f.model + ' ' + f.provider).toLowerCase();
+  });
+  const byId = new Map(F.map(f => [f.function_id, f]));
+  const featEs = {}; F.forEach(f => Object.entries(f.feat).forEach(([k, v]) => featEs[k] = v[0]));
+  const esLabel = k => `${k} (${featEs[k]})`;
+
+  $('tiles').innerHTML = GROUPS.map(([g, lab]) => {
+    const fs = F.filter(f => f.group === g), an = fs.filter(f => !f.semgrep_error);
+    const d = an.filter(f => f.n_issues > 0).length, dn = an.filter(f => f.hasNoOi).length;
+    return `<div class="tile"><div class="k"><span class="dot" style="background:var(--${g})"></span>${lab}</div>
+      <div class="v">${fmt(fs.length)} <small>${T.functions} · ${pct(d, an.length)} ${T.withFinding} · ${pct(dn, an.length)} ${T.noOi}</small></div></div>`;
+  }).join('');
+
+  const S = { groups: new Set(GROUPS.map(g => g[0])), langs: new Set(LANGS.map(l => l[0])), eras: new Set(ERAS) };
+  function chips(el, items, set) {
+    $(el).innerHTML = items.map(([v, l]) => `<span class="chip on" role="button" tabindex="0" data-v="${esc(v)}">${esc(l)}</span>`).join(' ');
+    $(el).addEventListener('click', e => {
+      const c = e.target.closest('.chip'); if (!c) return;
+      const v = c.dataset.v;
+      if (e.altKey || e.metaKey) { set.clear(); set.add(v); }
+      else if (set.has(v)) { if (set.size > 1) set.delete(v); } else set.add(v);
+      $(el).querySelectorAll('.chip').forEach(x => x.classList.toggle('on', set.has(x.dataset.v)));
+      apply();
+    });
+  }
+  chips('fGroup', GROUPS, S.groups);
+  chips('fLang', LANGS, S.langs);
+  chips('fEra', ERAS.map(e => [e, e]), S.eras);
+
+  const opts = (el, list) => { $(el).innerHTML = list.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join(''); };
+  const cweCount = {}, ruleCount = {}, featCount = {};
+  F.forEach(f => { f.cweSet.forEach(c => cweCount[c] = (cweCount[c] || 0) + 1);
+                   f.ruleSet.forEach(r => ruleCount[r] = (ruleCount[r] || 0) + 1);
+                   Object.keys(f.feat).forEach(k => featCount[k] = (featCount[k] || 0) + 1); });
+  const cweList = Object.keys(cweCount).sort((a, b) => cweCount[b] - cweCount[a]);
+  opts('fCwe', [['', T.all], ...cweList.map(c => [c, `${c}${CWEN[c] ? ' – ' + CWEN[c].slice(0, 60) : ''} (${cweCount[c]})`])]);
+  opts('fRule', [['', T.all], ...Object.keys(ruleCount).sort((a, b) => ruleCount[b] - ruleCount[a]).map(r => [r, `${RULES[r].split('.').slice(-1)[0]} (${ruleCount[r]})`])]);
+  const featList = Object.keys(featCount).sort((a, b) => ESR[featEs[b]] - ESR[featEs[a]] || featCount[b] - featCount[a]);
+  opts('fFeat', [['', T.allM], ...featList.map(k => [k, `${k} · ${featEs[k]} (${featCount[k]})`])]);
+  opts('fRel', [['any', T.relAny], ['on', T.relOn], ['onenc', T.relOnEnc]]);
+  const srcCount = {}; F.forEach(f => srcCount[f.source] = (srcCount[f.source] || 0) + 1);
+  opts('fSrc', [['', T.all], ...Object.keys(T.sources).filter(k => srcCount[k]).map(k => [k, `${T.sources[k]} (${fmt(srcCount[k])})`])]);
+  opts('fHas', [['all', T.all], ['yes', T.hasYes], ['yesnooi', T.hasYesNoOi], ['no', T.hasNo]]);
+  opts('fSort', [['id', T.sortId], ['issues', T.sortIssues], ['loc', T.sortLoc], ['locAsc', T.sortLocAsc], ['es', T.sortEs]]);
+
+  ['fCwe', 'fRule', 'fFeat', 'fRel', 'fSrc', 'fHas', 'fSort', 'fErr'].forEach(id => $(id).addEventListener('change', apply));
+  let qt; $('fQ').addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(apply, 200); });
+  $('reset').addEventListener('click', () => {
+    S.groups.clear(); GROUPS.forEach(g => S.groups.add(g[0]));
+    S.langs.clear(); LANGS.forEach(l => S.langs.add(l[0]));
+    S.eras.clear(); ERAS.forEach(e => S.eras.add(e));
+    document.querySelectorAll('.chip').forEach(c => c.classList.add('on'));
+    $('fCwe').value = $('fRule').value = $('fFeat').value = $('fSrc').value = $('fQ').value = '';
+    $('fRel').value = 'any'; $('fHas').value = 'all'; $('fSort').value = 'id'; $('fErr').checked = true;
+    apply();
+  });
+
+  // a finding matches the CWE / rule / construct filters (all on the same finding when a relation is chosen)
+  function findingMatches(x, cwe, rule, feat, rel) {
+    if (cwe && !x[4].includes(cwe)) return false;
+    if (rule !== null && x[0] !== rule) return false;
+    if (feat && rel !== 'any') return x[6].includes(feat) || (rel === 'onenc' && x[7].includes(feat));
+    return true;
+  }
+
+  let view = [], base = [], shown = 0, current = null;
+  function apply() {
+    const cwe = $('fCwe').value, ruleV = $('fRule').value, feat = $('fFeat').value, rel = $('fRel').value;
+    const src = $('fSrc').value, has = $('fHas').value, noErr = $('fErr').checked, q = $('fQ').value.trim().toLowerCase(), sort = $('fSort').value;
+    const rule = ruleV === '' ? null : +ruleV;
+    const tied = feat && rel !== 'any';
+    base = F.filter(f => S.groups.has(f.group) && S.langs.has(f.language) && S.eras.has(f.es_era) && (!noErr || !f.semgrep_error));
+    view = base.filter(f => (!src || f.source === src) && (!cwe || f.cweSet.has(cwe)) && (rule === null || f.ruleSet.has(rule))
+      && (!feat || f.feat[feat])
+      && (!tied || f.find.some(x => findingMatches(x, cwe, rule, feat, rel)))
+      && (has === 'all' || (has === 'yes' ? f.n_issues > 0 : has === 'yesnooi' ? f.hasNoOi : f.n_issues === 0))
+      && (!q || f.hay.includes(q) || f.code.toLowerCase().includes(q)));
+    const cmp = { issues: (a, b) => b.n_issues - a.n_issues || b.loc - a.loc, loc: (a, b) => b.loc - a.loc,
+                  locAsc: (a, b) => a.loc - b.loc, es: (a, b) => b.esRank - a.esRank || b.n_issues - a.n_issues }[sort];
+    if (cmp) view.sort(cmp);
+    const an = view.filter(f => !f.semgrep_error), d = an.filter(f => f.n_issues > 0).length;
+    $('count').innerHTML = `<span>${T.countTxt(fmt(view.length), fmt(d), pct(d, an.length))}</span><span class="kbd">${T.keys}</span>`;
+    $('rows').innerHTML = ''; shown = 0; more();
+    if ($('esview').classList.contains('open')) esOverview();
+  }
+  function rowHtml(f) {
+    const cw = f.cwes.slice(0, 3).map(c => `<span class="badge cwe">${c}</span>`).join('') + (f.cwes.length > 3 ? `<span class="badge">+${f.cwes.length - 3}</span>` : '');
+    return `<div class="row${current === f ? ' sel' : ''}" data-i="${f.i}">
+      <div class="n" title="${esc(f.func_name)}">${esc(f.func_name)}</div>
+      <div class="r"><span class="era ${eraClass(f.es_era)}">${f.es_era}</span></div>
+      <div class="m"><span class="dot" style="background:var(--${f.group})"></span>${T.groups[f.group]} ${f.language === 'javascript' ? 'JS' : 'TS'}
+        · ${f.loc} ${T.lines} · ${f.n_issues ? `<b>${f.n_issues} ${T.issues}</b>` : T.noIssues}${f.semgrep_error ? ` · <span class="sev W">${T.semgrepError}</span>` : ''} ${cw}</div></div>`;
+  }
+  function more() {
+    const next = view.slice(shown, shown + PAGE);
+    const old = $('rows').querySelector('.more'); if (old) old.remove();
+    $('rows').insertAdjacentHTML('beforeend', next.map(rowHtml).join(''));
+    shown += next.length;
+    if (shown < view.length) $('rows').insertAdjacentHTML('beforeend', `<button class="chip more">${T.showMore(Math.min(PAGE, view.length - shown), fmt(view.length - shown))}</button>`);
+  }
+  $('rows').addEventListener('click', e => {
+    if (e.target.closest('.more')) { more(); return; }
+    const r = e.target.closest('.row'); if (r) select(F[+r.dataset.i], true);
+  });
+
+  function select(f, push) {
+    current = f;
+    document.querySelectorAll('.row.sel').forEach(r => r.classList.remove('sel'));
+    const r = document.querySelector(`.row[data-i="${f.i}"]`);
+    if (r) { r.classList.add('sel'); r.scrollIntoView({ block: 'nearest' }); }
+    if (push) { try { history.replaceState(null, '', '#' + f.function_id); } catch (e) { try { location.replace('#' + f.function_id); } catch (e2) {} } }
+    renderDetail(f);
+  }
+
+  let activeFeat = null;
+  function renderDetail(f) {
+    activeFeat = null;
+    const ai = f.group !== 'human';
+    const lines = f.code.split('\n');
+    const end = f.start_line + lines.length - 1;
+    let repo = f.repo; try { const j = JSON.parse(repo); if (Array.isArray(j)) repo = j.join(', '); } catch (e) {}
+    const meta = [
+      [T.mGroup, `<span class="dot" style="background:var(--${f.group})"></span> ${T.groups[f.group]}`],
+      [T.mLang, f.language],
+      [T.mSource, esc((T.sources[f.source] || f.source) + (f.step ? ' · ' + T.stepTxt(f.step) : ''))],
+      ['ID', `<code>${esc(f.function_id)}</code>`],
+      ai ? [T.mSnippet, T.snippetTxt(f.snippet_id, esc(f.riga_id), f.start_line, end)] : [T.mCsnRow, esc(f.riga_id)],
+      ai ? [T.mProv, esc([f.provider, f.model].filter(Boolean).join(' · ') || '–')] : null,
+      ai && f.task_label ? [T.mTask, esc(f.task_label)] : null,
+      repo ? [T.mRepo, esc(repo)] : null,
+      [T.mKind, esc(f.func_kind.replace(/_/g, ' '))],
+      [T.mLoc, f.loc],
+      [T.mEs, `${esc(f.max_es_version === 'none' ? T.noEs : f.max_es_version)} <span class="era ${eraClass(f.es_era)}">${f.es_era}</span>`
+        + (f.group === 'human' && f.max_es_version_default !== f.max_es_version ? `<br><small>${T.defaultDet}: ${esc(f.max_es_version_default)}</small>` : '')],
+      [T.mIssues, T.issuesTxt(f.n_issues, f.n_issues_no_oi)],
+      f.link && /^https?:/.test(f.link) ? ['Link', `<a href="${esc(f.link)}" target="_blank" rel="noopener noreferrer">${esc(f.link.length > 70 ? f.link.slice(0, 70) + '…' : f.link)}</a>`] : null,
+    ].filter(Boolean);
+    const feats = Object.entries(f.feat).sort((a, b) => ESR[b[1][0]] - ESR[a[1][0]]);
+    const finds = f.find.slice().sort((a, b) => a[1] - b[1]);
+    const notes = {};
+    finds.forEach((x, k) => { (notes[x[1]] = notes[x[1]] || []).push(k); });
+    const hit = new Set(); finds.forEach(x => { for (let l = x[1]; l <= x[2]; l++) hit.add(l); });
+    const sevName = { E: 'ERROR', W: 'WARNING', I: 'INFO' };
+    const cweTxt = cs => cs.length ? cs.map(c => `<span class="badge cwe" title="${esc(CWEN[c] || '')}">${c}</span> ${esc(CWEN[c] || '')}`).join(' ') : `<span class="badge">${T.noCwe}</span>`;
+    const esRel = x => (x[6].length || x[7].length)
+      ? `<div class="esrel">${x[6].length ? `<span class="lab">${T.esOn}</span>${x[6].map(k => `<span class="estag" data-f="${esc(k)}">${esc(esLabel(k))}</span>`).join('')}` : ''}
+         ${x[7].length ? `<span class="lab">${T.esEnc}</span>${x[7].map(k => `<span class="estag enc" data-f="${esc(k)}">${esc(esLabel(k))}</span>`).join('')}` : ''}</div>`
+      : `<div class="esrel"><span class="lab">${T.esNone}</span></div>`;
+    let html = `<div class="dh"><h2>${esc(f.func_name)}</h2></div>`;
+    if (f.semgrep_error) html += `<div class="warn">${T.warnErr}</div>`;
+    html += `<div class="meta">${meta.map(([k, v]) => `<div><span>${k}</span>${v}</div>`).join('')}</div>`;
+    html += `<h3>${T.hFinds} (${finds.length})</h3>`;
+    html += finds.length ? `<div class="finds">${finds.map(x => `<div class="find" data-line="${x[1]}">
+        <div class="top"><span class="sev ${x[3]}">${sevName[x[3]] || ''}</span>${cweTxt(x[4])}<span class="kbd">${T.line} ${x[1]}${x[2] > x[1] ? '–' + x[2] : ''}</span></div>
+        <div class="rule">${esc(RULES[x[0]])}</div><div class="msg">${esc(MSGS[x[5]])}</div>${esRel(x)}</div>`).join('')}</div>`
+      : `<p class="kbd">${T.noFinds}</p>`;
+    html += `<h3>${T.hFeats} (${feats.length})</h3>`;
+    html += feats.length ? `<div class="feats">${feats.map(([k, v]) => `<span class="feat" role="button" tabindex="0" data-f="${esc(k)}"><b>${esc(v[0])}</b> ${esc(k)} <span class="kbd">${T.ln} ${v[1].slice(0, 6).join(', ')}${v[1].length > 6 ? '…' : ''}</span></span>`).join('')}</div>
+      <p class="kbd" style="margin:6px 0 0">${T.featHint}</p>` : `<p class="kbd">${T.noFeats}</p>`;
+    html += `<h3>${T.hCode}</h3><div class="code" id="code">${lines.map((l, k) => {
+      const n = k + 1;
+      const note = (notes[n] || []).map(j => { const x = finds[j]; const m = MSGS[x[5]];
+        const es = x[6].length ? ` · <span class="es">ES: ${x[6].map(esc).join(', ')}</span>` : '';
+        return `<div class="note">${x[4].map(c => `<b>${c}</b>`).join(', ') || `<b>${T.noCwe}</b>`} · <span class="rule">${esc(RULES[x[0]].split('.').slice(-1)[0])}</span>${es} · ${esc(m.slice(0, 160))}${m.length > 160 ? '…' : ''}</div>`; }).join('');
+      return `<div class="ln${hit.has(n) ? ' hit' : ''}" data-n="${n}"><span class="g">${n}</span><span class="c">${esc(l) || ' '}</span></div>${note}`;
+    }).join('')}</div>`;
+    $('detail').innerHTML = html;
+    $('detail').scrollTop = 0;
+  }
+  function highlightFeat(k) {
+    activeFeat = activeFeat === k ? null : k;
+    document.querySelectorAll('.feat').forEach(x => x.classList.toggle('on', x.dataset.f === activeFeat));
+    const ls = new Set(activeFeat && current.feat[activeFeat] ? current.feat[activeFeat][1] : []);
+    document.querySelectorAll('#code .ln').forEach(x => x.classList.toggle('es', ls.has(+x.dataset.n)));
+    if (activeFeat && current.feat[activeFeat]) flash(current.feat[activeFeat][1][0]);
+  }
+  $('detail').addEventListener('click', e => {
+    const tag = e.target.closest('.estag, .feat');
+    if (tag && current) { e.stopPropagation(); highlightFeat(tag.dataset.f); return; }
+    const fd = e.target.closest('.find');
+    if (fd) flash(+fd.dataset.line);
+  });
+  function flash(n) {
+    const el = document.querySelector(`#code .ln[data-n="${n}"]`); if (!el) return;
+    el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1200);
+  }
+  document.addEventListener('keydown', e => {
+    if (['INPUT', 'SELECT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+    if (!['ArrowDown', 'ArrowUp', 'j', 'k'].includes(e.key)) return;
+    e.preventDefault();
+    let k = current ? view.indexOf(current) : -1;
+    k = Math.max(0, Math.min(view.length - 1, k + (e.key === 'ArrowDown' || e.key === 'j' ? 1 : -1)));
+    while (k >= shown && shown < view.length) more();
+    if (view[k]) select(view[k], true);
+  });
+
+  // CWE summary by group (whole dataset, analysed functions)
+  function overview() {
+    const an = {}; GROUPS.forEach(([g]) => an[g] = F.filter(f => f.group === g && !f.semgrep_error));
+    $('overview').innerHTML = `<p class="kbd">${T.ovNote}</p>
+      <table class="ov"><thead><tr><th class="l">CWE</th><th class="l">${T.name}</th>${GROUPS.map(([g, l]) => `<th><span class="dot" style="background:var(--${g})"></span> ${l} (n=${fmt(an[g].length)})</th>`).join('')}</tr></thead>
+      <tbody>${cweList.map(c => `<tr class="click" data-c="${c}"><td class="l">${c}</td><td class="l nm" title="${esc(CWEN[c] || '')}">${esc(CWEN[c] || '')}</td>${GROUPS.map(([g]) => { const n = an[g].filter(f => f.cweSet.has(c)).length; return `<td>${fmt(n)} <span class="kbd">${pct(n, an[g].length)}</span></td>`; }).join('')}</tr>`).join('')}</tbody></table>`;
+  }
+  // CWE x ES constructs, on the functions passing the group/language/era/error filters
+  function esOverview() {
+    const stats = {};
+    base.forEach(f => f.find.forEach(x => {
+      const all = x[6].concat(x[7]);
+      x[4].forEach(c => {
+        const s = stats[c] = stats[c] || { n: 0, es15: 0, es17: 0, on: {}, enc: {} };
+        s.n++;
+        if (x[6].length) s.es15++;
+        if (all.some(k => ESR[featEs[k]] >= ESR.ES2017)) s.es17++;
+        x[6].forEach(k => s.on[k] = (s.on[k] || 0) + 1);
+        x[7].forEach(k => s.enc[k] = (s.enc[k] || 0) + 1);
+      });
+    }));
+    const top = (o, n) => Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, n).map(([k, v]) => `${esc(esLabel(k))} <span class="kbd">${fmt(v)}</span>`).join(', ') || '–';
+    const rows = Object.keys(stats).sort((a, b) => stats[b].n - stats[a].n);
+    $('esview').innerHTML = `<p class="kbd">${T.esNote}</p>
+      <table class="ov"><thead><tr><th class="l">CWE</th><th class="l">${T.name}</th><th>${T.thFinds}</th><th>${T.thEs15}</th><th>${T.thEs17}</th><th class="l">${T.thTopOn}</th><th class="l">${T.thTopEnc}</th></tr></thead>
+      <tbody>${rows.map(c => { const s = stats[c]; return `<tr class="click" data-c="${c}"><td class="l">${c}</td><td class="l nm" title="${esc(CWEN[c] || '')}">${esc(CWEN[c] || '')}</td>
+        <td>${fmt(s.n)}</td><td>${pct(s.es15, s.n)}</td><td>${pct(s.es17, s.n)}</td><td class="l">${top(s.on, 3)}</td><td class="l">${top(s.enc, 2)}</td></tr>`; }).join('')}</tbody></table>`;
+  }
+  ['overview', 'esview'].forEach(id => $(id).addEventListener('click', e => {
+    const tr = e.target.closest('tr.click'); if (!tr) return;
+    $('fCwe').value = tr.dataset.c; apply();
+  }));
+  function toggle(id, build) {
+    const o = $(id); const open = !o.classList.contains('open');
+    ['info', 'overview', 'esview'].forEach(x => $(x).classList.remove('open'));
+    if (open) { build && build(); o.classList.add('open'); }
+  }
+  $('ovBtn').addEventListener('click', () => toggle('overview', () => { if (!$('overview').innerHTML) overview(); }));
+  $('esBtn').addEventListener('click', () => toggle('esview', esOverview));
+  $('infoBtn').addEventListener('click', () => toggle('info'));
+
+  apply();
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h && byId.has(h)) select(byId.get(h), false);
+  else if (view.length) select(view[0], false);
+})();
+</script>
+</body>
+</html>

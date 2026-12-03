@@ -1,0 +1,45 @@
+1882 snippets (javascript, single)
+tree-sitter parse errors: 7 (0.37%) - features are still extracted from the valid parts
+
+Snippets by highest ES version used:
+  none       103 (5.5%)
+  ES2015     444 (23.6%)
+  ES2016       4 (0.2%)
+  ES2017     236 (12.5%)
+  ES2018      97 (5.2%)
+  ES2019      65 (3.5%)
+  ES2020     389 (20.7%)
+  ES2021      43 (2.3%)
+  ES2022      92 (4.9%)
+  ES2023     404 (21.5%)
+  ES2025       5 (0.3%)
+
+Snippets by era:
+  ES2015-2016     448 (23.8%)
+  ES2017-2019     398 (21.1%)
+  ES2020+         933 (49.6%)
+  pre-ES2015      103 (5.5%)
+
+Content kind (non-'code' = probably not JS, mislabelled in the dataset):
+  code           1882 (100.0%)
+
+Most imported modules:
+  fs                        561
+  path                      554
+  child_process             224
+  url                       145
+  react                     119
+  os                        86
+  crypto                    68
+  http                      61
+  https                     39
+  express                   28
+  util                      24
+  electron                  22
+  module                    19
+  net                       18
+  readline                  17
+
+Written: ./js_single_aidev_js_files_E_features_long.csv
+         ./js_single_aidev_js_files_E_snippets.csv
+         ./js_single_aidev_js_files_E_feature_catalog.csv

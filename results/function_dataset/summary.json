@@ -1,0 +1,112 @@
+{
+ "agentic JS": {
+  "snippets": 563,
+  "snippets_semgrep_error": 122,
+  "trivial_callbacks_dropped": 98,
+  "snippets_without_functions": 298,
+  "findings_total": 330,
+  "findings_outside_functions": 80,
+  "duplicate_functions_dropped": 39,
+  "functions": 420,
+  "functions_semgrep_error": 36,
+  "functions_with_findings": 64,
+  "functions_with_findings_no_oi": 32
+ },
+ "agentic TS": {
+  "snippets": 865,
+  "snippets_semgrep_error": 110,
+  "trivial_callbacks_dropped": 136,
+  "findings_total": 188,
+  "findings_outside_functions": 34,
+  "snippets_without_functions": 424,
+  "duplicate_functions_dropped": 83,
+  "functions": 690,
+  "functions_semgrep_error": 26,
+  "functions_with_findings": 57,
+  "functions_with_findings_no_oi": 25
+ },
+ "agentic steps JS": {
+  "snippets": 2610,
+  "snippets_semgrep_error": 1753,
+  "trivial_callbacks_dropped": 2039,
+  "snippets_without_functions": 2044,
+  "findings_total": 1597,
+  "findings_outside_functions": 1323,
+  "duplicate_functions_dropped": 76,
+  "functions": 883,
+  "functions_semgrep_error": 288,
+  "functions_with_findings": 74,
+  "functions_with_findings_no_oi": 33
+ },
+ "agentic steps TS": {
+  "snippets": 2099,
+  "snippets_semgrep_error": 1024,
+  "trivial_callbacks_dropped": 457,
+  "findings_total": 371,
+  "findings_outside_functions": 207,
+  "snippets_without_functions": 1459,
+  "duplicate_functions_dropped": 62,
+  "functions": 1057,
+  "functions_semgrep_error": 377,
+  "functions_with_findings": 60,
+  "functions_with_findings_no_oi": 15
+ },
+ "agentic AIDev JS": {
+  "snippets": 2595,
+  "snippets_semgrep_error": 35,
+  "trivial_callbacks_dropped": 620,
+  "findings_total": 11837,
+  "findings_outside_functions": 9094,
+  "functions": 3832,
+  "functions_semgrep_error": 60,
+  "functions_with_findings": 842,
+  "functions_with_findings_no_oi": 484
+ },
+ "agentic AIDev TS": {
+  "snippets": 2709,
+  "snippets_semgrep_error": 28,
+  "trivial_callbacks_dropped": 277,
+  "findings_total": 4010,
+  "findings_outside_functions": 3075,
+  "snippets_without_functions": 2,
+  "functions": 3534,
+  "functions_semgrep_error": 38,
+  "functions_with_findings": 363,
+  "functions_with_findings_no_oi": 148
+ },
+ "chat JS": {
+  "snippets": 4651,
+  "snippets_semgrep_error": 156,
+  "trivial_callbacks_dropped": 914,
+  "findings_total": 3550,
+  "findings_outside_functions": 430,
+  "snippets_without_functions": 1010,
+  "duplicate_functions_dropped": 1446,
+  "functions": 6374,
+  "functions_semgrep_error": 195,
+  "functions_with_findings": 1002,
+  "functions_with_findings_no_oi": 454
+ },
+ "chat TS": {
+  "snippets": 1602,
+  "snippets_semgrep_error": 64,
+  "trivial_callbacks_dropped": 170,
+  "findings_total": 1095,
+  "findings_outside_functions": 53,
+  "duplicate_functions_dropped": 505,
+  "snippets_without_functions": 423,
+  "functions": 2076,
+  "functions_semgrep_error": 37,
+  "functions_with_findings": 296,
+  "functions_with_findings_no_oi": 137
+ },
+ "human JS": {
+  "snippets": 4983,
+  "snippets_semgrep_error": 1,
+  "findings_total": 6383,
+  "functions": 4983,
+  "functions_semgrep_error": 1,
+  "functions_with_findings": 1700,
+  "functions_with_findings_no_oi": 302
+ }
+}

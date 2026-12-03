@@ -1,0 +1,57 @@
+Semgrep files: 1 | scanned: 2706 | errors: 28 | findings (CWE, dedup): 1226
+
+[1] Error bias - features over-represented in snippets Semgrep could not analyze (q<0.05):
+  none
+
+[2] By highest ES version used:
+max_es_version  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+        ES2015        601             0.00998         595        0.128             2.17          40
+        ES2016          2                   0           2            0                0        77.5
+        ES2017        318                   0         318        0.239             3.14        73.5
+        ES2018        163              0.0123         161        0.298             2.84         117
+        ES2019         85                   0          85        0.424             3.37          94
+        ES2020        901              0.0144         888        0.396             2.55         152
+        ES2021         52              0.0192          51        0.588              2.9         178
+        ES2022        531             0.00942         526        0.433             2.52         196
+        ES2023         48                   0          48         0.75             3.28         266
+        ES2025          5                 0.2           4         0.25             1.38         197
+
+[2b] By era:
+     es_era  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+ES2015-2016        603             0.00995         597        0.127             2.16          40
+ES2017-2019        566             0.00353         564        0.284             3.09        86.5
+    ES2020+       1537               0.013        1517        0.426             2.59         169
+
+[2c] By content kind (non-'code' snippets are likely not JS):
+content_kind  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+        code       2706              0.0103        2678         0.33             2.62         112
+
+[3] Strongest positive associations feature -> rule (q<0.05, OR>1):
+                                               target                feature es_version  n_both  odds_ratio  odds_ratio_adj_loc     q_bh
+javascript-crypto-rule-node_insecure_random_generator            math_random        api      84    8.77e+05                 NaN 1.1e-158
+                       node_insecure_random_generator            math_random        api      84    8.77e+05                 NaN 1.1e-158
+                            detect-non-literal-regexp regexp_constructor_dyn        api      34    7.29e+04                 NaN 3.35e-73
+                       javascript-ssrf-rule-node_ssrf    http_request_client        api      54    1.84e+03                 NaN 2.33e-62
+                          path-join-resolve-traversal            module:path        api      70    1.75e+03                 NaN 1.48e-72
+                       detect-non-literal-fs-filename              module:fs        api      51    1.28e+03                 NaN 1.54e-53
+                                 detect-child-process     child_process_exec        api       7         694                 NaN 1.07e-10
+                                 detect-child-process   module:child_process        api       7         570                 NaN 3.56e-10
+                       detect-non-literal-fs-filename        fs_dynamic_path        api      50         401                 629 4.13e-50
+                       javascript-ssrf-rule-node_ssrf                  await     ES2017      54         158                 NaN 1.37e-19
+                       detect-non-literal-fs-filename            module:path        api      48         154                 175 1.83e-44
+                       javascript-ssrf-rule-node_ssrf         async_function     ES2017      54         131                 NaN 3.75e-17
+                                  unsafe-formatstring template_interpolation     ES2015      55        96.1                 NaN  1.2e-13
+                       detect-non-literal-fs-filename      path_join_resolve        api      42        94.7                95.4  3.6e-43
+                       javascript-ssrf-rule-node_ssrf template_interpolation     ES2015      54        94.3                 NaN 2.13e-13
+                                  unsafe-formatstring       template_literal     ES2015      55        88.3                 NaN 1.09e-12
+                       javascript-ssrf-rule-node_ssrf       template_literal     ES2015      54        86.6                 NaN 1.96e-12
+                          path-join-resolve-traversal        fs_dynamic_path        api      61        81.3                72.1 1.54e-53
+                          path-join-resolve-traversal              module:fs        api      55        45.2                38.1 7.16e-44
+                          path-join-resolve-traversal      path_join_resolve        api      47        44.4                36.2 1.81e-41
+                                 detect-child-process          module:vscode        api       2        35.8                 NaN   0.0262
+                                        node_username    secret_like_literal        api       3        35.6                 NaN  0.00281
+                                 detect-child-process      path_join_resolve        api       5        35.6                39.8 0.000189
+       javascript-database-rule-node_nosqli_injection       commonjs_require     legacy       2        34.4                 NaN    0.029
+                       detect-non-literal-fs-filename             module:url        api       9        33.3                25.6 1.08e-08
+
+All tables written to feature_analysis/

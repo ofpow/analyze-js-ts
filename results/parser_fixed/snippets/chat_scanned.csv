@@ -142317,7 +142317,7 @@ const usernameInput = document.getElementById('usernameInput');
 const usernameSubmitBtn = document.getElementById('usernameSubmitBtn');
 
 // Kunci API AI - Gunakan API Key dari Gemini AI yang kamu sediakan
-const aiApiKey = 'AIzaSyB3mZAeAAhF1K2-T7qAc4nX04hxO69dpqA'; 
+const aiApiKey = '<REDACTED_GOOGLE_API_KEY>'; 
 
 // Proxy URL untuk menangani masalah CORS
 const proxyUrl = 'https://cors-anywhere.herokuapp.com/';
@@ -142446,7 +142446,7 @@ const usernameInput = document.getElementById('usernameInput');
 const usernameSubmitBtn = document.getElementById('usernameSubmitBtn');
 
 // Kunci API Gemini AI - Gunakan API Key dari Gemini AI yang kamu sediakan
-const aiApiKey = 'AIzaSyB3mZAeAAhF1K2-T7qAc4nX04hxO69dpqA'; 
+const aiApiKey = '<REDACTED_GOOGLE_API_KEY>'; 
 
 // Endpoint untuk Gemini AI API - Ganti dengan endpoint yang benar
 const apiUrl = 'https://api.gemini.ai/v1/translate'; // Update this URL
@@ -142578,7 +142578,7 @@ const usernameInput = document.getElementById('usernameInput');
 const usernameSubmitBtn = document.getElementById('usernameSubmitBtn');
 
 // Kunci API Gemini AI - Gunakan API Key dari Gemini AI yang kamu sediakan
-const aiApiKey = 'AIzaSyB3mZAeAAhF1K2-T7qAc4nX04hxO69dpqA'; 
+const aiApiKey = '<REDACTED_GOOGLE_API_KEY>'; 
 
 // Endpoint untuk Gemini AI API
 const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=${aiApiKey}`;

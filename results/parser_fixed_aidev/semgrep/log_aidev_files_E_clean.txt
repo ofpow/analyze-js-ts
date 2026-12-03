@@ -1,0 +1,14 @@
+written aidev_files_E.csv
+
+javascript (original label): 719 single snippets
+   excluded:truncated                            2
+   javascript                                    713
+   step:balance_brackets                         1
+   step:relabel_javascript_to_typescript         4
+   step:truncated                                2
+   typescript                                    4
+
+typescript (original label): 2702 single snippets
+   step:balance_brackets                         1
+   step:extract_script_block                     1
+   typescript                                    2702

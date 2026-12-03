@@ -1,0 +1,62 @@
+Semgrep files: 1 | scanned: 2610 | errors: 1753 | findings (CWE, dedup): 135
+
+[1] Error bias - features over-represented in snippets Semgrep could not analyze (q<0.05):
+          feature es_version  n_with_feature  error_rate_with  error_rate_without  odds_ratio     q_bh
+  tagged_template     ES2015             144            0.979               0.654        21.4 8.94e-21
+   loose_equality     legacy              59            0.949               0.665        8.13 6.42e-07
+exponent_operator     ES2016              31                1               0.668        31.4 1.08e-05
+     regex_flag_d     ES2022              31                1               0.668        31.4 1.08e-05
+   regex_flag_u_y     ES2015              24                1               0.669        24.3 0.000137
+     regex_flag_s     ES2018              21                1               0.669        21.3  0.00038
+numeric_separator     ES2021              21                1               0.669        21.3  0.00038
+
+[2] By highest ES version used:
+max_es_version  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+          none       1387               0.795         285       0.0281             2.68          10
+        ES2015        774               0.527         366        0.156             10.1          14
+        ES2016         29                   1           0          NaN              NaN          21
+        ES2017        234               0.359         150         0.16             8.34          16
+        ES2018         39                0.59          16        0.125             6.86          21
+        ES2019          1                   0           1            0                0           6
+        ES2020         75               0.533          35        0.114             2.73          17
+        ES2021         21                   1           0          NaN              NaN          61
+        ES2022         33               0.879           4         0.75             9.04          28
+        ES2023          2                   1           0          NaN              NaN        23.5
+        ES2024         15                   1           0          NaN              NaN          58
+
+[2b] By era:
+     es_era  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+ES2015-2016        803               0.544         366        0.156             10.1          15
+ES2017-2019        274               0.391         167        0.156              8.2          16
+    ES2020+        146               0.733          39        0.179              3.9          21
+ pre-ES2015       1387               0.795         285       0.0281             2.68          10
+
+[2c] By content kind (non-'code' snippets are likely not JS):
+content_kind  n_scanned  semgrep_error_rate  n_analyzed  defect_rate  issues_per_kloc  median_loc
+        code       2446               0.704         724        0.135             8.23          13
+   html_like          4                   1           0          NaN              NaN           8
+        json        133                   0         133            0                0           7
+  shell_like         27                   1           0          NaN              NaN          10
+
+[3] Strongest positive associations feature -> cwe (q<0.05, OR>1):
+ target                feature es_version  n_both  odds_ratio  odds_ratio_adj_loc     q_bh
+CWE-352         module:express        api      13    3.02e+03                 NaN 3.78e-22
+CWE-352            express_app        api      13         616                 NaN  4.7e-16
+CWE-352       commonjs_require     legacy      13         321                 NaN 3.58e-13
+CWE-352            process_env        api       9        51.1                47.8 8.06e-09
+CWE-352              let_const     ES2015      13        21.4                 NaN  0.00565
+CWE-352         arrow_function     ES2015      12          20                25.8 5.77e-05
+CWE-327             es_modules     ES2015       7        18.6                11.9 0.000135
+CWE-338             es_modules     ES2015       7        18.6                11.9 0.000135
+CWE-327              let_const     ES2015      10        16.5                 NaN   0.0343
+CWE-338              let_const     ES2015      10        16.5                 NaN   0.0343
+CWE-352          destructuring     ES2015       8        11.3                9.64  0.00035
+ CWE-94                 for_of     ES2015      12          11                4.72 2.01e-06
+CWE-352       template_literal     ES2015       9           9                7.59  0.00103
+CWE-352 template_interpolation     ES2015       8        7.88                6.26  0.00244
+ CWE-94         arrow_function     ES2015      41        6.66                3.31 5.63e-10
+ CWE-94              let_const     ES2015      50        5.68                2.65 3.59e-06
+ CWE-94             es_modules     ES2015      16        3.66                 1.8  0.00125
+ CWE-94          destructuring     ES2015      15        2.73               0.933   0.0203
+
+All tables written to feature_analysis/

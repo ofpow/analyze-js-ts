@@ -1,0 +1,356 @@
+running 2222 rules from 17 configs
+Rules:
+<SKIPPED DATA (too many entries; use --max-log-list-entries)>
+               
+               
+┌─────────────┐
+│ Scan Status │
+└─────────────┘
+  Scanning 713 files with 2222 Code rules:
+                                                                                                                        
+  Language      Rules   Files          Origin      Rules                                                                
+ ─────────────────────────────        ───────────────────                                                               
+  js              378     713          Community    2221                                                                
+  <multilang>      68     713          Custom          1                                                                
+                                                                                                                        
+SCA findings adjustment: No SCA rules to adjust
+
+========================================
+Files skipped:
+========================================
+
+  Always skipped by Semgrep:
+
+   • <none>
+
+  Skipped by .gitignore:
+  (Disabled with --no-git-ignore)
+
+   • <none>
+
+  Skipped by .semgrepignore:
+  - https://semgrep.dev/docs/ignoring-files-folders-code/#understand-semgrep-defaults
+
+   • <none>
+
+  Skipped by --include patterns:
+
+   • <none>
+
+  Skipped by --exclude patterns:
+
+   • <none>
+
+  Files that couldn't be accessed:
+
+   • <none>
+
+  Skipped by limiting to files smaller than 1000000 bytes:
+  (Adjust with the --max-target-bytes flag)
+
+   • <none>
+
+  Partially analyzed due to parsing or internal Semgrep errors
+
+   • js_single_aidev_files_E_tempfiles/js_single_aidev_files_E_214.js (~0.9% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 192-194 due to exception "PartialParsing" raised during analysis
+     • lines 202-202 due to exception "PartialParsing" raised during analysis
+
+   • js_single_aidev_files_E_tempfiles/js_single_aidev_files_E_229.js (3 rules failed to run)
+
+     The following 3 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.xss.xss_node.express_xss due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_files_E_tempfiles/js_single_aidev_files_E_245.js (2 rules failed to run, ~7.1% of lines always
+     skipped)
+
+     The following 2 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+     The following lines were skipped for all analysis:
+
+     • lines 55-55 due to exception "PartialParsing" raised during analysis
+     • lines 68-68 due to exception "PartialParsing" raised during analysis
+     • lines 70-71 due to exception "PartialParsing" raised during analysis
+     • lines 79-80 due to exception "PartialParsing" raised during analysis
+     • lines 82-82 due to exception "PartialParsing" raised during analysis
+     • lines 89-89 due to exception "PartialParsing" raised during analysis
+     • lines 91-92 due to exception "PartialParsing" raised during analysis
+     • lines 94-94 due to exception "PartialParsing" raised during analysis
+     • lines 98-98 due to exception "PartialParsing" raised during analysis
+     • lines 100-100 due to exception "PartialParsing" raised during analysis
+     • lines 125-125 due to exception "PartialParsing" raised during analysis
+     • lines 127-127 due to exception "PartialParsing" raised during analysis
+     • lines 140-140 due to exception "PartialParsing" raised during analysis
+     • lines 142-142 due to exception "PartialParsing" raised during analysis
+     • lines 155-155 due to exception "PartialParsing" raised during analysis
+     • lines 157-158 due to exception "PartialParsing" raised during analysis
+     • lines 160-161 due to exception "PartialParsing" raised during analysis
+     • lines 163-163 due to exception "PartialParsing" raised during analysis
+     • lines 229-229 due to exception "PartialParsing" raised during analysis
+     • lines 231-231 due to exception "PartialParsing" raised during analysis
+     • lines 235-235 due to exception "PartialParsing" raised during analysis
+     • lines 264-264 due to exception "PartialParsing" raised during analysis
+     • lines 384-384 due to exception "PartialParsing" raised during analysis
+     • lines 397-397 due to exception "PartialParsing" raised during analysis
+     • lines 401-401 due to exception "PartialParsing" raised during analysis
+     • lines 447-447 due to exception "PartialParsing" raised during analysis
+     • lines 454-454 due to exception "PartialParsing" raised during analysis
+     • lines 455-455 due to exception "PartialParsing" raised during analysis
+     • lines 483-483 due to exception "PartialParsing" raised during analysis
+     • lines 484-484 due to exception "PartialParsing" raised during analysis
+     • lines 485-485 due to exception "PartialParsing" raised during analysis
+     • lines 486-486 due to exception "PartialParsing" raised during analysis
+     • lines 488-489 due to exception "PartialParsing" raised during analysis
+     • lines 491-492 due to exception "PartialParsing" raised during analysis
+     • lines 494-494 due to exception "PartialParsing" raised during analysis
+     • lines 496-496 due to exception "PartialParsing" raised during analysis
+     • lines 513-513 due to exception "PartialParsing" raised during analysis
+     • lines 515-516 due to exception "PartialParsing" raised during analysis
+     • lines 518-519 due to exception "PartialParsing" raised during analysis
+     • lines 521-522 due to exception "PartialParsing" raised during analysis
+     • lines 524-525 due to exception "PartialParsing" raised during analysis
+     • lines 527-528 due to exception "PartialParsing" raised during analysis
+     • lines 530-531 due to exception "PartialParsing" raised during analysis
+     • lines 533-534 due to exception "PartialParsing" raised during analysis
+     • lines 536-537 due to exception "PartialParsing" raised during analysis
+     • lines 539-540 due to exception "PartialParsing" raised during analysis
+     • lines 542-543 due to exception "PartialParsing" raised during analysis
+     • lines 545-546 due to exception "PartialParsing" raised during analysis
+     • lines 548-549 due to exception "PartialParsing" raised during analysis
+     • lines 551-552 due to exception "PartialParsing" raised during analysis
+     • lines 554-555 due to exception "PartialParsing" raised during analysis
+     • lines 557-558 due to exception "PartialParsing" raised during analysis
+     • lines 560-560 due to exception "PartialParsing" raised during analysis
+     • lines 685-685 due to exception "PartialParsing" raised during analysis
+     • lines 1017-1017 due to exception "PartialParsing" raised during analysis
+     • lines 1020-1020 due to exception "PartialParsing" raised during analysis
+     • lines 1027-1027 due to exception "PartialParsing" raised during analysis
+
+   • js_single_aidev_files_E_tempfiles/js_single_aidev_files_E_308.js (~0.2% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 411-411 due to exception "PartialParsing" raised during analysis
+
+   • js_single_aidev_files_E_tempfiles/js_single_aidev_files_E_321.js (2 rules failed to run)
+
+     The following 2 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_files_E_tempfiles/js_single_aidev_files_E_444.js (3 rules failed to run)
+
+     The following 3 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_files_E_tempfiles/js_single_aidev_files_E_492.js (2 rules failed to run)
+
+     The following 2 rules failed to run on this file:
+
+     • Rule ajinabraham.njsscan.dos.regex_dos.regex_dos due to exception "Timeout" raised during analysis
+     • Rule gitlab.nodejs_scan.javascript-dos-rule-regex_dos due to exception "Timeout" raised during analysis
+
+   • js_single_aidev_files_E_tempfiles/js_single_aidev_files_E_504.js (~0.4% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 159-159 due to exception "PartialParsing" raised during analysis
+
+   • js_single_aidev_files_E_tempfiles/js_single_aidev_files_E_601.js (~19.2% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 21-25 due to exception "PartialParsing" raised during analysis
+
+   • js_single_aidev_files_E_tempfiles/js_single_aidev_files_E_607.js (~0.8% of lines always skipped)
+
+     The following lines were skipped for all analysis:
+
+     • lines 606-606 due to exception "PartialParsing" raised during analysis
+     • lines 613-613 due to exception "PartialParsing" raised during analysis
+     • lines 616-619 due to exception "PartialParsing" raised during analysis
+     • lines 710-710 due to exception "PartialParsing" raised during analysis
+     • lines 1001-1001 due to exception "PartialParsing" raised during analysis
+
+   • js_single_aidev_files_E_tempfiles/js_single_aidev_files_E_666.js (1 rule failed to run, ~7.2% of lines always
+     skipped)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.xss.xss_node.express_xss due to exception "Timeout" raised during analysis
+
+     The following lines were skipped for all analysis:
+
+     • lines 68-68 due to exception "PartialParsing" raised during analysis
+     • lines 111-111 due to exception "PartialParsing" raised during analysis
+     • lines 121-121 due to exception "PartialParsing" raised during analysis
+     • lines 133-133 due to exception "PartialParsing" raised during analysis
+     • lines 148-148 due to exception "PartialParsing" raised during analysis
+     • lines 160-160 due to exception "PartialParsing" raised during analysis
+     • lines 173-173 due to exception "PartialParsing" raised during analysis
+     • lines 194-194 due to exception "PartialParsing" raised during analysis
+     • lines 212-212 due to exception "PartialParsing" raised during analysis
+     • lines 224-224 due to exception "PartialParsing" raised during analysis
+     • lines 239-239 due to exception "PartialParsing" raised during analysis
+     • lines 248-248 due to exception "PartialParsing" raised during analysis
+     • lines 269-269 due to exception "PartialParsing" raised during analysis
+     • lines 278-278 due to exception "PartialParsing" raised during analysis
+     • lines 278-279 due to exception "PartialParsing" raised during analysis
+     • lines 288-294 due to exception "PartialParsing" raised during analysis
+     • lines 294-295 due to exception "PartialParsing" raised during analysis
+     • lines 306-307 due to exception "PartialParsing" raised during analysis
+     • lines 359-360 due to exception "PartialParsing" raised during analysis
+     • lines 386-387 due to exception "PartialParsing" raised during analysis
+     • lines 389-389 due to exception "PartialParsing" raised during analysis
+     • lines 398-398 due to exception "PartialParsing" raised during analysis
+     • lines 417-417 due to exception "PartialParsing" raised during analysis
+     • lines 447-447 due to exception "PartialParsing" raised during analysis
+     • lines 456-456 due to exception "PartialParsing" raised during analysis
+     • lines 471-471 due to exception "PartialParsing" raised during analysis
+     • lines 507-507 due to exception "PartialParsing" raised during analysis
+     • lines 516-516 due to exception "PartialParsing" raised during analysis
+     • lines 531-531 due to exception "PartialParsing" raised during analysis
+     • lines 585-585 due to exception "PartialParsing" raised during analysis
+     • lines 594-594 due to exception "PartialParsing" raised during analysis
+     • lines 609-609 due to exception "PartialParsing" raised during analysis
+     • lines 630-630 due to exception "PartialParsing" raised during analysis
+     • lines 639-639 due to exception "PartialParsing" raised during analysis
+     • lines 651-651 due to exception "PartialParsing" raised during analysis
+     • lines 672-672 due to exception "PartialParsing" raised during analysis
+     • lines 681-681 due to exception "PartialParsing" raised during analysis
+     • lines 691-691 due to exception "PartialParsing" raised during analysis
+     • lines 700-700 due to exception "PartialParsing" raised during analysis
+     • lines 712-712 due to exception "PartialParsing" raised during analysis
+     • lines 733-733 due to exception "PartialParsing" raised during analysis
+     • lines 742-742 due to exception "PartialParsing" raised during analysis
+     • lines 752-752 due to exception "PartialParsing" raised during analysis
+
+   • js_single_aidev_files_E_tempfiles/js_single_aidev_files_E_667.js
+   • js_single_aidev_files_E_tempfiles/js_single_aidev_files_E_668.js (1 rule failed to run, ~4.6% of lines always
+     skipped)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.xss.xss_node.express_xss due to exception "Timeout" raised during analysis
+
+     The following lines were skipped for all analysis:
+
+     • lines 85-85 due to exception "PartialParsing" raised during analysis
+     • lines 109-109 due to exception "PartialParsing" raised during analysis
+     • lines 120-120 due to exception "PartialParsing" raised during analysis
+     • lines 129-129 due to exception "PartialParsing" raised during analysis
+     • lines 138-138 due to exception "PartialParsing" raised during analysis
+     • lines 148-148 due to exception "PartialParsing" raised during analysis
+     • lines 284-284 due to exception "PartialParsing" raised during analysis
+     • lines 293-293 due to exception "PartialParsing" raised during analysis
+     • lines 301-301 due to exception "PartialParsing" raised during analysis
+     • lines 344-344 due to exception "PartialParsing" raised during analysis
+     • lines 376-376 due to exception "PartialParsing" raised during analysis
+     • lines 385-385 due to exception "PartialParsing" raised during analysis
+     • lines 397-397 due to exception "PartialParsing" raised during analysis
+     • lines 416-416 due to exception "PartialParsing" raised during analysis
+     • lines 425-425 due to exception "PartialParsing" raised during analysis
+     • lines 439-439 due to exception "PartialParsing" raised during analysis
+     • lines 491-491 due to exception "PartialParsing" raised during analysis
+     • lines 500-500 due to exception "PartialParsing" raised during analysis
+     • lines 510-510 due to exception "PartialParsing" raised during analysis
+     • lines 519-519 due to exception "PartialParsing" raised during analysis
+     • lines 532-532 due to exception "PartialParsing" raised during analysis
+     • lines 552-552 due to exception "PartialParsing" raised during analysis
+     • lines 561-561 due to exception "PartialParsing" raised during analysis
+     • lines 571-571 due to exception "PartialParsing" raised during analysis
+     • lines 580-580 due to exception "PartialParsing" raised during analysis
+     • lines 593-593 due to exception "PartialParsing" raised during analysis
+     • lines 617-617 due to exception "PartialParsing" raised during analysis
+     • lines 626-626 due to exception "PartialParsing" raised during analysis
+     • lines 640-640 due to exception "PartialParsing" raised during analysis
+     • lines 671-671 due to exception "PartialParsing" raised during analysis
+     • lines 680-680 due to exception "PartialParsing" raised during analysis
+     • lines 692-692 due to exception "PartialParsing" raised during analysis
+     • lines 714-714 due to exception "PartialParsing" raised during analysis
+
+   • js_single_aidev_files_E_tempfiles/js_single_aidev_files_E_669.js (1 rule failed to run, ~4.6% of lines always
+     skipped)
+
+     The following 1 rule failed to run on this file:
+
+     • Rule ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf due to exception "Timeout" raised during analysis
+
+     The following lines were skipped for all analysis:
+
+     • lines 76-76 due to exception "PartialParsing" raised during analysis
+     • lines 137-137 due to exception "PartialParsing" raised during analysis
+     • lines 156-156 due to exception "PartialParsing" raised during analysis
+     • lines 167-167 due to exception "PartialParsing" raised during analysis
+     • lines 184-184 due to exception "PartialParsing" raised during analysis
+     • lines 193-193 due to exception "PartialParsing" raised during analysis
+     • lines 211-211 due to exception "PartialParsing" raised during analysis
+     • lines 220-220 due to exception "PartialParsing" raised during analysis
+     • lines 236-236 due to exception "PartialParsing" raised during analysis
+     • lines 326-326 due to exception "PartialParsing" raised during analysis
+     • lines 355-355 due to exception "PartialParsing" raised during analysis
+     • lines 364-364 due to exception "PartialParsing" raised during analysis
+     • lines 378-378 due to exception "PartialParsing" raised during analysis
+     • lines 407-407 due to exception "PartialParsing" raised during analysis
+     • lines 416-416 due to exception "PartialParsing" raised during analysis
+     • lines 431-431 due to exception "PartialParsing" raised during analysis
+     • lines 486-486 due to exception "PartialParsing" raised during analysis
+     • lines 499-499 due to exception "PartialParsing" raised during analysis
+     • lines 511-511 due to exception "PartialParsing" raised during analysis
+     • lines 533-533 due to exception "PartialParsing" raised during analysis
+     • lines 542-542 due to exception "PartialParsing" raised during analysis
+     • lines 555-555 due to exception "PartialParsing" raised during analysis
+     • lines 576-576 due to exception "PartialParsing" raised during analysis
+     • lines 585-585 due to exception "PartialParsing" raised during analysis
+     • lines 595-595 due to exception "PartialParsing" raised during analysis
+     • lines 604-604 due to exception "PartialParsing" raised during analysis
+     • lines 617-617 due to exception "PartialParsing" raised during analysis
+     • lines 639-639 due to exception "PartialParsing" raised during analysis
+     • lines 648-648 due to exception "PartialParsing" raised during analysis
+     • lines 660-660 due to exception "PartialParsing" raised during analysis
+     • lines 682-682 due to exception "PartialParsing" raised during analysis
+     • lines 691-691 due to exception "PartialParsing" raised during analysis
+     • lines 707-707 due to exception "PartialParsing" raised during analysis
+     • lines 755-755 due to exception "PartialParsing" raised during analysis
+     • lines 764-764 due to exception "PartialParsing" raised during analysis
+     • lines 776-776 due to exception "PartialParsing" raised during analysis
+     • lines 798-798 due to exception "PartialParsing" raised during analysis
+
+                
+                
+┌──────────────┐
+│ Scan Summary │
+└──────────────┘
+✅ Scan completed successfully.
+ • Findings: 2996 (2996 blocking)
+ • Rules run: 446
+ • Targets scanned: 713
+ • Parsed lines: ~99.9%
+ • No ignore information available
+Ran 446 rules on 713 files: 2996 findings.
+
+A new version of Semgrep is available. See https://semgrep.dev/docs/upgrading
+
+📢 Too many findings? Try Semgrep Pro for more powerful queries and less noise.
+   See https://sg.run/false-positives.
+Not sending pseudonymous metrics since metrics are configured to OFF, registry usage is True, and login status is False
+Total lines: 713, Total files: 713, Total batches: 1
+Processing batch 1/1
+Running Semgrep analysis on js_single_aidev_files_E_tempfiles and saving results to js_single_aidev_files_E_semgrep_results_batch_1.json...
+Total execution time: 727.13 seconds (12.12 minutes)
+
+Detailed timings per batch:
+Batch 1: Semgrep time: 726.91 s, Batch cleanup time: 0.05 s

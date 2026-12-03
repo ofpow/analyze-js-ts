@@ -1,0 +1,23 @@
+j
+scanned: 713 (100%)
+clean: 336 (47.12%)
+defective: 363 (50.91%)
+errors: 14 (1.96%)
+issues: 652
+
+Final Unified CWE Set (without duplicates): 35
+
+Top 10 CWEs by occurrence (across all severities):
+ 1. CWE-94: IMPROPER CONTROL OF GENERATION OF CODE ('CODE INJECTION'): 253
+ 2. CWE-22: 135
+ 3. CWE-134: Use of Externally-Controlled Format String: 32
+ 4. CWE-185: 27
+ 5. CWE-327: 27
+ 6. CWE-338: 24
+ 7. CWE-918: 22
+ 8. CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'): 21
+ 9. CWE-1333: Inefficient Regular Expression Complexity: 17
+10. CWE-95: 17
+ERROR 61
+INFO 45
+WARNING 546
