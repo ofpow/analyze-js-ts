@@ -73,7 +73,7 @@ lang_count = {}
 def print_stats(metrics_by_field, tokens_by_field):
     writer = csv.writer(sys.stdout)
 
-    writer.writerow(["language", "metric", "avg", "min", "max", "std", "total"])
+    writer.writerow(["language", "metric", "avg", "min", "max", "median", "90_percentile", "99_percentile" "std", "total"])
 
     for field, metrics in metrics_by_field.items():
         keys = [
@@ -85,20 +85,23 @@ def print_stats(metrics_by_field, tokens_by_field):
 
         for key in keys:
             values = [m[key] for m in metrics]
-
+            percentiles = statistics.quantiles(values, n=100)
             writer.writerow([
                 field,
                 key.upper(),
                 round(statistics.mean(values), 2),
                 round(min(values), 2),
                 round(max(values), 2),
+                round(statistics.median(values), 2),
+                round(percentiles[90 - 1], 2),
+                round(percentiles[99 - 1], 2),
                 round(statistics.stdev(values), 2) if len(values) > 1 else 0,
                 ""
             ])
 
-        writer.writerow([field, "UNIQUE_TOKENS", "", "", "", "", len(tokens_by_field[field])])
+        writer.writerow([field, "UNIQUE_TOKENS", "", "", "", "", "", "", "", len(tokens_by_field[field])])
 
-        writer.writerow([field, "NSAMPLES", "", "", "", "", lang_count[field]])
+        writer.writerow([field, "NSAMPLES", "", "", "", "", "", "", "", lang_count[field]])
 
 def main():
     metrics_by_field = defaultdict(list)
