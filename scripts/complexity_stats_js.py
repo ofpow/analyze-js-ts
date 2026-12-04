@@ -73,7 +73,7 @@ lang_count = {}
 def print_stats(metrics_by_field, tokens_by_field):
     writer = csv.writer(sys.stdout)
 
-    writer.writerow(["language", "metric", "avg", "min", "max", "median", "90_percentile", "99_percentile" "std", "total"])
+    writer.writerow(["language", "metric", "avg", "min", "max", "median", "90_percentile", "99_percentile", "std", "total"])
 
     for field, metrics in metrics_by_field.items():
         keys = [
